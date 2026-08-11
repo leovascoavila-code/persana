@@ -21,7 +21,12 @@ import type { InstrumentoPendente, WorkspaceToday } from "@/lib/workspace";
 import type { FichaPaciente } from "@/lib/ficha";
 import type { RoiDashboard, NorthStarMetric } from "@/lib/roi";
 import type { Regra, Cobertura } from "@/lib/automacao";
-import type { ExameDetalhe } from "@/lib/exames";
+import type {
+  ExameDetalhe,
+  PainelGrupo,
+  RefModelo,
+  SolicitacaoModelo,
+} from "@/lib/exames";
 import type { Relatorio, RelatorioItem } from "@/lib/relatorio";
 import type { MetaCatalogo, DesviosResult } from "@/lib/metas";
 import type { MaterialItem, MaterialRendered, ProtocoloPaciente } from "@/lib/material";
@@ -348,6 +353,21 @@ export const api = {
       `/exames/paciente/${pid}`
     ),
   exameDetalhe: (id: string) => req<ExameDetalhe>(`/exames/${id}`),
+  // ── Modelos de referência + grupos + solicitações (042) ──
+  examesModelos: () => req<RefModelo[]>("/exames/referencia/modelos"),
+  examesGrupoPaciente: (slug: string, pid: string, modelo: string) =>
+    req<PainelGrupo>(
+      `/exames/grupos/${slug}/paciente/${pid}?modelo=${encodeURIComponent(modelo)}`
+    ),
+  examesSolicitacoes: (publico?: string) =>
+    req<SolicitacaoModelo[]>(
+      publico ? `/exames/solicitacoes/modelos?publico=${publico}` : "/exames/solicitacoes/modelos"
+    ),
+  examesMapear: (pid: string, modelo: string) =>
+    req<{ total: number; mapeados: number; com_flag_funcional: number; modelo: string; sem_faixa_no_modelo: number }>(
+      `/exames/paciente/${pid}/mapear?modelo=${encodeURIComponent(modelo)}`,
+      { method: "POST" }
+    ),
   // ── Relatório mensal da clínica (S.19) ──
   relatorios: (competencia?: string) =>
     req<RelatorioItem[]>(competencia ? `/relatorios?competencia=${competencia}` : "/relatorios"),
