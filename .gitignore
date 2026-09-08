@@ -42,3 +42,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# auditoria Astra (bundles de fonte, não versionar)
+.audit/
+
+# relatorios de auditoria: mapa de vulnerabilidade de sistema com PHI real — nunca versionar
+AUDITORIA_*.md
+CONSELHO_*.md

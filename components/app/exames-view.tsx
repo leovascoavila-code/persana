@@ -53,7 +53,10 @@ function faixaFmt(fx: (number | null)[] | null): string {
 
 export function ExamesView() {
   const { authed } = useAuth();
-  const [exame, setExame] = React.useState<ExameDetalhe>(MOCK_EXAME);
+  // null = autenticado e sem exame carregado. Dado real de paciente passa por
+  // aqui: falha de API NUNCA pode cair em MOCK, senão o médico lê valor
+  // laboratorial fictício sob o nome do paciente certo.
+  const [exame, setExame] = React.useState<ExameDetalhe | null>(MOCK_EXAME);
   const [mock, setMock] = React.useState(true);
   const [erro, setErro] = React.useState<string | null>(null);
   const [q, setQ] = React.useState("");
@@ -79,8 +82,23 @@ export function ExamesView() {
       setPid(null);
       return;
     }
-    api.examesModelos().then(setModelos).catch(() => setModelos(MOCK_MODELOS));
-    api.examesSolicitacoes().then(setSolicitacoes).catch(() => setSolicitacoes(MOCK_SOLICITACOES));
+    // autenticado: limpa a prévia antes de buscar o real. Sem fallback pra MOCK —
+    // modelo de referência fictício classificaria resultado real contra faixa
+    // inventada, e sem banner, porque `mock` só é ligado por abrir().
+    setMock(false);
+    setExame(null);
+    setPainel(null);
+    api
+      .examesModelos()
+      .then(setModelos)
+      .catch((e) => {
+        setModelos([]);
+        setErro(e instanceof Error ? e.message : "falha ao carregar modelos de referência");
+      });
+    api
+      .examesSolicitacoes()
+      .then(setSolicitacoes)
+      .catch(() => setSolicitacoes([]));
   }, [authed]);
 
   const carregarPainel = React.useCallback(
@@ -123,8 +141,8 @@ export function ExamesView() {
       setErro(null);
     } catch (e) {
       setErro(e instanceof Error ? e.message : "falha ao abrir exame");
-      setExame(MOCK_EXAME);
-      setMock(true);
+      setExame(null);
+      setMock(false);
     }
   }
 
@@ -250,6 +268,17 @@ export function ExamesView() {
         </CardBody>
       </Card>
 
+      {!exame ? (
+        <Card className="mb-4">
+          <CardBody>
+            <p className="text-[13px] text-text-3">
+              {erro
+                ? "Não foi possível carregar o exame. Nenhum resultado é exibido — recarregue ou tente outro paciente."
+                : "Selecione um paciente para ver os exames."}
+            </p>
+          </CardBody>
+        </Card>
+      ) : (
       <Card className="mb-4">
         <CardHeader>
           <CardTitle>
@@ -304,6 +333,7 @@ export function ExamesView() {
           </div>
         </CardBody>
       </Card>
+      )}
 
       {/* 042: painel do grupo Avaliação intestinal */}
       {painel && (
