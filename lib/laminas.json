@@ -1,5 +1,5 @@
 {
-  "_doc": "Ponte lamina tecnica (lamina_mp) <-> protocolo da biblioteca (saas-clinico clinical_protocols.slug). Muitos-para-muitos: um protocolo pode ter varias laminas e uma lamina serve a varios protocolos. 'objetivo' = therapeutic_objectives.slug (vocabulario de platform/diet/taxonomia.py); null = objetivo ainda nao existe no catalogo. Checar com: python scripts/check_laminas.py",
+  "_doc": "GERADO por lamina_mp/publicar.py a partir de lamina_mp/dados/catalogo/*.json -- NAO editar a mao. So entra lamina liberada na tela do gestor (status.json) e ligada a protocolo.",
   "objetivos": {
     "ri_pre_diabetes": "resistencia_insulinica",
     "sindrome_metabolica": "sindrome_metabolica",
@@ -28,19 +28,105 @@
     "depressao_acafrao": null
   },
   "laminas": [
-    { "slug": "resistencia_insulinica_v6", "titulo": "Resistência insulínica · protocolo nutricional", "protocolos": ["ri_pre_diabetes", "sindrome_metabolica"] },
-    { "slug": "figado_masld", "titulo": "Esteatose metabólica (MASLD/MASH) · fígado", "protocolos": ["nafld_masld"] },
-    { "slug": "reset_metabolico_hepatico_v6", "titulo": "Reset metabólico-hepático · esteatose com resistência à insulina", "protocolos": ["nafld_masld"] },
-    { "slug": "glp1_suporte", "titulo": "Uso de análogo de GLP-1 · suporte nutricional", "protocolos": ["obesidade_comorbidade"] },
-    { "slug": "longevidade_metabolica", "titulo": "Triglicerídeos, glicemia e massa muscular · EPA, berberina e creatina", "protocolos": ["longevidade_metabolica", "sindrome_metabolica"] },
-    { "slug": "colesterol_ldl_v3", "titulo": "Colesterol LDL · protocolo de redução com ezetimiba", "protocolos": ["sindrome_metabolica"] },
-    { "slug": "cardio_fitoterapico", "titulo": "Pressão arterial · espinheiro e taurina", "protocolos": ["sindrome_metabolica"] },
-    { "slug": "tireoide_hashimoto_subclinico", "titulo": "Tireoide · Hashimoto e hipotireoidismo subclínico", "protocolos": ["hashimoto_hipotireoidismo_subclinico"] },
-    { "slug": "trh_climaterio", "titulo": "Climatério · terapia hormonal", "protocolos": ["terapia_hormonal_menopausa"] },
-    { "slug": "eixo_hpa_estresse", "titulo": "Eixo HPA · fadiga relacionada ao estresse crônico", "protocolos": ["eixo_hpa_estresse_cronico"] },
-    { "slug": "massa_magra_v6", "titulo": "Ganho de massa magra · protocolo anabólico sem hormônio exógeno", "protocolos": ["hipertrofia_massa_magra"] },
-    { "slug": "vitamina_d3_k2", "titulo": "Vitamina D · deficiência, osso e K2", "protocolos": ["vitamina_d_funcao_muscular"] },
-    { "slug": "clomifeno_v6", "titulo": "Hipogonadismo masculino secundário · citrato de clomifeno", "protocolos": ["trt_hipogonadismo_masculino"] },
-    { "slug": "coq10_fertilidade_feminina", "titulo": "Coenzima Q10 · reserva ovariana baixa antes da FIV/ICSI", "protocolos": ["infertilidade_pre_concepcao"] }
+    {
+      "slug": "cardio_fitoterapico",
+      "titulo": "Pressão arterial · espinheiro e taurina",
+      "protocolos": [
+        "sindrome_metabolica"
+      ]
+    },
+    {
+      "slug": "clomifeno_v6",
+      "titulo": "Hipogonadismo masculino secundário · citrato de clomifeno",
+      "protocolos": [
+        "trt_hipogonadismo_masculino"
+      ]
+    },
+    {
+      "slug": "colesterol_ldl_v3",
+      "titulo": "Colesterol LDL · Protocolo de redução com ezetimiba",
+      "protocolos": [
+        "sindrome_metabolica"
+      ]
+    },
+    {
+      "slug": "coq10_fertilidade_feminina",
+      "titulo": "Coenzima Q10 · reserva ovariana baixa antes da FIV/ICSI",
+      "protocolos": [
+        "infertilidade_pre_concepcao"
+      ]
+    },
+    {
+      "slug": "eixo_hpa_estresse",
+      "titulo": "Eixo HPA · Fadiga relacionada ao estresse crônico",
+      "protocolos": [
+        "eixo_hpa_estresse_cronico"
+      ]
+    },
+    {
+      "slug": "figado_masld",
+      "titulo": "Esteatose metabólica (MASLD/MASH) · fígado",
+      "protocolos": [
+        "nafld_masld"
+      ]
+    },
+    {
+      "slug": "glp1_suporte",
+      "titulo": "Uso de análogo de GLP-1 · suporte nutricional",
+      "protocolos": [
+        "obesidade_comorbidade"
+      ]
+    },
+    {
+      "slug": "longevidade_metabolica",
+      "titulo": "Triglicerídeos, glicemia e massa muscular · EPA, berberina e creatina",
+      "protocolos": [
+        "longevidade_metabolica",
+        "sindrome_metabolica"
+      ]
+    },
+    {
+      "slug": "massa_magra_v6",
+      "titulo": "Ganho de Massa Magra · Protocolo Anabólico sem Hormônio Exógeno",
+      "protocolos": [
+        "hipertrofia_massa_magra"
+      ]
+    },
+    {
+      "slug": "reset_metabolico_hepatico_v6",
+      "titulo": "Reset metabólico-hepático · esteatose com resistência à insulina",
+      "protocolos": [
+        "nafld_masld"
+      ]
+    },
+    {
+      "slug": "resistencia_insulinica_v6",
+      "titulo": "Resistência insulínica · protocolo nutricional",
+      "protocolos": [
+        "ri_pre_diabetes",
+        "sindrome_metabolica"
+      ]
+    },
+    {
+      "slug": "tireoide_hashimoto_subclinico",
+      "titulo": "Tireoide · Hashimoto e hipotireoidismo subclínico",
+      "protocolos": [
+        "hashimoto_hipotireoidismo_subclinico"
+      ]
+    },
+    {
+      "slug": "trh_climaterio",
+      "titulo": "Climatério · terapia hormonal",
+      "protocolos": [
+        "terapia_hormonal_menopausa"
+      ]
+    },
+    {
+      "slug": "vitamina_d3_k2",
+      "titulo": "Vitamina D · deficiência, osso e K2",
+      "protocolos": [
+        "vitamina_d_funcao_muscular"
+      ]
+    }
   ]
 }
