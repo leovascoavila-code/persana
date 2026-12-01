@@ -27,11 +27,7 @@ export function BriefingInstrumento({
   const [oculto, setOculto] = React.useState(false);
 
   React.useEffect(() => {
-    if (!authed || !pid) {
-      setScan(null);
-      setOculto(false);
-      return;
-    }
+    if (!authed || !pid) return;
     let cancelado = false;
     (async () => {
       try {
@@ -59,8 +55,8 @@ export function BriefingInstrumento({
     };
   }, [authed, pid]);
 
-  if (authed && oculto) return null;
-  const s = authed ? scan : MOCK_SCAN;
+  if (authed && pid && oculto) return null;
+  const s = !authed ? MOCK_SCAN : pid ? scan : null;
   if (!s) return null;
 
   const grupos = agruparLeituras(s.leituras);

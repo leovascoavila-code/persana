@@ -38,7 +38,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
   return (
     <Ctx.Provider value={{ authed: email !== null, email, entrar, sair }}>
-      {children}
+      {/* key = sessão: login/logout remonta as telas, que já nascem no estado
+          certo (MOCK deslogado / vazio logado) — sem efeito "reset se !authed". */}
+      <React.Fragment key={email ?? ""}>{children}</React.Fragment>
     </Ctx.Provider>
   );
 }

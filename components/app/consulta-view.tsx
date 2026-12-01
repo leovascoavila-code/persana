@@ -42,7 +42,10 @@ export function ConsultaView() {
     const t = setTimeout(() => {
       api.patients(q || undefined).then((ps) => {
         setLista(ps);
-        if (!pid && ps.length) setPid(ps[0].id);
+        if (!pid && ps.length) {
+            setPid(ps[0].id);
+            setErro(null);
+          }
       }).catch(() => {});
     }, 250);
     return () => clearTimeout(t);
@@ -51,7 +54,6 @@ export function ConsultaView() {
   // ao escolher paciente: pega/cria atendimento + init + workspace
   React.useEffect(() => {
     if (!authed || !pid) return;
-    setErro(null);
     api.atendimentos(pid)
       .then(async (encs) => {
         const e = encs[0]?.id ?? (await api.criarAtendimento(pid)).id;
@@ -148,7 +150,10 @@ export function ConsultaView() {
                 <select
                   className="max-w-40 rounded-md border border-border bg-bg-1 px-2 py-1.5 text-sm text-text-1"
                   value={pid ?? ""}
-                  onChange={(e) => setPid(e.target.value)}
+                  onChange={(e) => {
+                    setPid(e.target.value);
+                    setErro(null);
+                  }}
                 >
                   {lista.map((x) => (
                     <option key={x.id} value={x.id}>{x.nome}</option>

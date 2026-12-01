@@ -37,7 +37,7 @@ export function BillingView() {
   const { authed } = useAuth();
   const [providers, setProviders] = React.useState<ProviderConfig[] | null>(null);
   const [invoices, setInvoices] = React.useState<Invoice[] | null>(null);
-  const [selInv, setSelInv] = React.useState<string | null>(null);
+  const [selInv, setSelInv] = React.useState<string | null>(authed ? null : "mock-inv1");
   const [detalhe, setDetalhe] = React.useState<InvoiceDetalhe | null>(null);
   const [erro, setErro] = React.useState<string | null>(null);
   const [msg, setMsg] = React.useState<string | null>(null);
@@ -54,7 +54,6 @@ export function BillingView() {
 
   const carregar = React.useCallback(() => {
     if (!authed) return;
-    setErro(null);
     api.providerConfigs().then(setProviders).catch((e) => {
       setProviders(null);
       setErro(String(e.message ?? e));
@@ -63,27 +62,23 @@ export function BillingView() {
   }, [authed]);
 
   React.useEffect(() => {
-    if (!authed) {
-      setProviders(null);
-      setInvoices(null);
-      setSelInv("mock-inv1");
-      setErro(null);
-      setMsg(null);
-      return;
-    }
     carregar();
-  }, [authed, carregar]);
+  }, [carregar]);
 
   React.useEffect(() => {
-    setCopiado(false);
-    if (!selInv) return setDetalhe(null);
-    if (!authed) return setDetalhe(selInv === "mock-inv1" ? MOCK_INVOICE_DETALHE : null);
+    if (!authed || !selInv) return;
     api.invoice(selInv).then(setDetalhe).catch(() => setDetalhe(null));
   }, [selInv, authed]);
 
+  // trocar de fatura zera o "copiado"
+  const selecionarInv = (id: string) => {
+    setSelInv(id);
+    setCopiado(false);
+  };
+
   const provs = authed ? providers ?? (erro ? MOCK_PROVIDER_CONFIGS : []) : MOCK_PROVIDER_CONFIGS;
   const invs = authed ? invoices ?? (erro ? MOCK_INVOICES : []) : MOCK_INVOICES;
-  const det = authed ? detalhe : selInv === "mock-inv1" ? MOCK_INVOICE_DETALHE : null;
+  const det = !selInv ? null : authed ? detalhe : selInv === "mock-inv1" ? MOCK_INVOICE_DETALHE : null;
 
   const salvarProvider = () => {
     if (!authed) return;
@@ -105,6 +100,7 @@ export function BillingView() {
       .then(() => {
         setMsg("Provedor configurado.");
         setCfg({ ...cfg, client_id: "", chave_pix: "", cert_senha: "", access_token: "" });
+        setErro(null);
         carregar();
       })
       .catch((e) => setErro(String(e.message ?? e)));
@@ -124,7 +120,8 @@ export function BillingView() {
       })
       .then((r) => {
         setMsg(fat.metodo === "card" ? "Checkout de cartão gerado." : "Cobrança Pix gerada.");
-        setSelInv(r.id);
+        selecionarInv(r.id);
+        setErro(null);
         carregar();
       })
       .catch((e) => setErro(String(e.message ?? e)));
@@ -402,6 +399,7 @@ export function BillingView() {
                     Abrir checkout do cartão →
                   </a>
                 ) : det.pix_qr_b64 ? (
+                  // eslint-disable-next-line @next/next/no-img-element -- QR Pix em data: URI; next/image não otimiza
                   <img
                     src={`data:image/png;base64,${det.pix_qr_b64}`}
                     alt="QR Pix"
@@ -448,7 +446,7 @@ export function BillingView() {
                 invs.map((i) => (
                   <button
                     key={i.id}
-                    onClick={() => setSelInv(i.id)}
+                    onClick={() => selecionarInv(i.id)}
                     className={
                       "flex w-full items-center justify-between gap-3 border-b border-border py-2.5 text-left last:border-b-0 " +
                       (i.id === selInv ? "bg-bg-2" : "transition-colors hover:bg-bg-1")

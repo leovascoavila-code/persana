@@ -32,13 +32,6 @@ export function RelatorioView() {
   const [erro, setErro] = React.useState<string | null>(null);
   const [busy, setBusy] = React.useState(false);
 
-  React.useEffect(() => {
-    if (!authed) {
-      setMock(true);
-      setRel(MOCK_RELATORIO);
-    }
-  }, [authed]);
-
   async function gerar() {
     if (!authed) return;
     setBusy(true);

@@ -74,12 +74,7 @@ export function RoiView() {
   const [mock, setMock] = React.useState(true);
 
   React.useEffect(() => {
-    if (!authed) {
-      setMock(true);
-      setD(MOCK_DASHBOARD);
-      setNs(MOCK_NORTH_STAR);
-      return;
-    }
+    if (!authed) return;
     let vivo = true;
     (async () => {
       try {
