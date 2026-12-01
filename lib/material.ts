@@ -54,6 +54,12 @@ export const MOCK_LISTA: MaterialItem[] = [
   { id: "m2", titulo: "Longevidade muscular — Diego S.", status: "aprovado", origem_ia: true, criado_em: "2026-07-12T09:00:00Z" },
 ];
 
+// prévia deslogada: paciente com 2 protocolos (mostra lâminas somadas sem repetir)
+export const MOCK_PROTOCOLOS: ProtocoloPaciente[] = [
+  { id: "mp1", status: "ativo", protocolo: "ri_pre_diabetes", nome: "Resistência Insulínica / Pré-diabetes", fase_atual: 1, total_fases: 2 },
+  { id: "mp2", status: "sugerido", protocolo: "nafld_masld", nome: "NAFLD/MASLD", fase_atual: 0, total_fases: 2 },
+];
+
 export const MOCK_MATERIAL: MaterialRendered = {
   titulo: "Seu plano de cuidado",
   branding: { nome_exibicao: "Clínica Vitalitá", cor_primaria: "#1F9463", cor_secundaria: "#1C7ED6", logo_url: null },

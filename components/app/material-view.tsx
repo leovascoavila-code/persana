@@ -9,9 +9,11 @@ import { Card, CardBody, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { useAuth } from "@/components/app/auth";
 import { api } from "@/lib/api";
+import { laminaPdf, laminasDosProtocolos } from "@/lib/laminas";
 import {
   MOCK_LISTA,
   MOCK_MATERIAL,
+  MOCK_PROTOCOLOS,
   SECOES,
   STATUS_BADGE,
   type MaterialItem,
@@ -45,8 +47,11 @@ export function MaterialView() {
       setMock(true);
       setLista(MOCK_LISTA);
       setMat(MOCK_MATERIAL);
+      setProtocolos(MOCK_PROTOCOLOS);
     }
   }, [authed]);
+
+  const laminas = laminasDosProtocolos(protocolos.map((p) => p.protocolo));
 
   async function buscar() {
     if (!authed) return;
@@ -206,6 +211,33 @@ export function MaterialView() {
               {lista.length === 0 && <p className="text-[13px] text-text-3">Sem materiais.</p>}
             </div>
           </CardBody>
+          {protocolos.length > 0 && (
+            <>
+              <CardHeader>
+                <CardTitle>Lâminas técnicas</CardTitle>
+                <p className="mt-0.5 text-[12px] text-text-3">Para o prescritor — dos protocolos do paciente.</p>
+              </CardHeader>
+              <CardBody>
+                <ul className="space-y-1">
+                  {laminas.map((l) => (
+                    <li key={l.slug}>
+                      <a
+                        href={laminaPdf(l.slug)}
+                        target="_blank"
+                        rel="noopener"
+                        className="block rounded-md px-2.5 py-2 text-[13px] text-text-2 transition-colors hover:bg-bg-2 hover:text-text-1"
+                      >
+                        {l.titulo} <span className="text-text-3">· PDF</span>
+                      </a>
+                    </li>
+                  ))}
+                  {laminas.length === 0 && (
+                    <li className="text-[13px] text-text-3">Nenhuma lâmina para estes protocolos.</li>
+                  )}
+                </ul>
+              </CardBody>
+            </>
+          )}
         </Card>
 
         {/* preview leigo branded */}
