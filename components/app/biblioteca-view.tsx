@@ -115,8 +115,10 @@ function ClusterRow({
 export function BibliotecaView() {
   const { authed } = useAuth();
   const [fila, setFila] = React.useState<FilaCluster[] | null>(null);
-  const [selId, setSelId] = React.useState<string | null>(null);
+  // deslogado: mock ilustrativo, já com a proposta idêntica aberta
+  const [selId, setSelId] = React.useState<string | null>(authed ? null : "mock-pr1");
   const [detalhe, setDetalhe] = React.useState<PropostaDetalhe | null>(null);
+  const d = !selId ? null : authed ? detalhe : (MOCK_PROPOSTAS[selId] ?? null);
   const [motivo, setMotivo] = React.useState("");
   const [erro, setErro] = React.useState<string | null>(null);
   const [msg, setMsg] = React.useState<string | null>(null);
@@ -124,7 +126,6 @@ export function BibliotecaView() {
 
   const carregar = React.useCallback(() => {
     if (!authed) return;
-    setErro(null);
     api
       .bibliotecaFila()
       .then((fs) => {
@@ -142,27 +143,12 @@ export function BibliotecaView() {
   }, [authed]);
 
   React.useEffect(() => {
-    if (!authed) {
-      // deslogado: mock ilustrativo, já com a proposta idêntica aberta
-      setFila(null);
-      setErro(null);
-      setMsg(null);
-      setSelId("mock-pr1");
-      return;
-    }
     carregar();
-  }, [authed, carregar]);
+  }, [carregar]);
 
-  // carrega o diff da proposta selecionada
+  // carrega o diff da proposta selecionada (deslogado: MOCK, derivado no render)
   React.useEffect(() => {
-    if (!selId) {
-      setDetalhe(null);
-      return;
-    }
-    if (!authed) {
-      setDetalhe(MOCK_PROPOSTAS[selId] ?? null);
-      return;
-    }
+    if (!selId || !authed) return;
     api
       .bibliotecaProposta(selId)
       .then(setDetalhe)
@@ -183,11 +169,11 @@ export function BibliotecaView() {
   };
 
   const aceitar = () => {
-    if (!authed || !detalhe || ocupado) return;
+    if (!authed || !d || ocupado) return;
     setOcupado(true);
     setMsg(null);
     api
-      .bibliotecaAceitar(detalhe.id)
+      .bibliotecaAceitar(d.id)
       .then((r) => {
         setMsg(
           r.golden_item_id
@@ -195,6 +181,7 @@ export function BibliotecaView() {
             : "Decisão registrada (cluster distinto, nada a fundir)."
         );
         setSelId(null);
+        setErro(null);
         carregar();
       })
       .catch((e) => setErro(String(e.message ?? e)))
@@ -202,21 +189,20 @@ export function BibliotecaView() {
   };
 
   const rejeitar = () => {
-    if (!authed || !detalhe || ocupado) return;
+    if (!authed || !d || ocupado) return;
     setOcupado(true);
     setMsg(null);
     api
-      .bibliotecaRejeitar(detalhe.id, motivo || undefined)
+      .bibliotecaRejeitar(d.id, motivo || undefined)
       .then(() => {
         setMsg("Proposta rejeitada.");
         setSelId(null);
+        setErro(null);
         carregar();
       })
       .catch((e) => setErro(String(e.message ?? e)))
       .finally(() => setOcupado(false));
   };
-
-  const d = detalhe;
 
   return (
     <>

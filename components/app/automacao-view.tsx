@@ -13,7 +13,6 @@ import { api } from "@/lib/api";
 import {
   MOCK_COBERTURA,
   MOCK_REGRAS,
-  OUTCOME_LABEL,
   type Cobertura,
   type Regra,
 } from "@/lib/automacao";
@@ -29,20 +28,18 @@ export function AutomacaoView() {
   const [erro, setErro] = React.useState<string | null>(null);
   const [busy, setBusy] = React.useState(false);
 
-  const carregar = React.useCallback(async () => {
-    const [rs, cb] = await Promise.all([api.automacaoRegras(), api.automacaoCobertura()]);
-    setRegras(rs);
-    setCob(cb);
-    setMock(false);
-  }, []);
+  const carregar = React.useCallback(
+    () =>
+      Promise.all([api.automacaoRegras(), api.automacaoCobertura()]).then(([rs, cb]) => {
+        setRegras(rs);
+        setCob(cb);
+        setMock(false);
+      }),
+    []
+  );
 
   React.useEffect(() => {
-    if (!authed) {
-      setMock(true);
-      setRegras(MOCK_REGRAS);
-      setCob(MOCK_COBERTURA);
-      return;
-    }
+    if (!authed) return;
     carregar().catch((e) => {
       setErro(e instanceof Error ? e.message : "falha ao carregar");
       setRegras(MOCK_REGRAS);

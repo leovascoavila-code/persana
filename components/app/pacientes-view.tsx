@@ -42,20 +42,16 @@ export function PacientesView() {
 
   // busca (debounce curto) — meta: achar paciente em <=2s
   React.useEffect(() => {
-    if (!authed) {
-      setLista([]);
-      setPid(null);
-      setReal(null);
-      setScans(null);
-      setErro(null);
-      return;
-    }
+    if (!authed) return;
     const t = setTimeout(() => {
       api
         .patients(q || undefined)
         .then((ps) => {
           setLista(ps);
-          if (!pid && ps.length) setPid(ps[0].id);
+          if (!pid && ps.length) {
+            setPid(ps[0].id);
+            setErro(null);
+          }
         })
         .catch((e) => setErro(String(e.message ?? e)));
     }, 250);
@@ -64,7 +60,6 @@ export function PacientesView() {
 
   React.useEffect(() => {
     if (!authed || !pid) return;
-    setErro(null);
     api
       .ficha(pid)
       .then(setReal)
@@ -118,7 +113,10 @@ export function PacientesView() {
               {lista.length > 0 && (
                 <select
                   value={pid ?? ""}
-                  onChange={(e) => setPid(e.target.value)}
+                  onChange={(e) => {
+                    setPid(e.target.value);
+                    setErro(null);
+                  }}
                   className="max-w-52 rounded-md border border-border bg-bg-1 px-2 py-1.5 text-sm text-text-1"
                 >
                   {lista.map((p) => (

@@ -49,16 +49,7 @@ export function InstrumentoView() {
   const [anterior, setAnterior] = React.useState<ScanDetail | null>(null);
 
   React.useEffect(() => {
-    if (!authed) {
-      setEnt(null);
-      setScan(null);
-      setVazio(false);
-      setErro(null);
-      setSerie(null);
-      setSerieItem(null);
-      setAnterior(null);
-      return;
-    }
+    if (!authed) return;
     let cancelado = false;
     (async () => {
       try {

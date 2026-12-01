@@ -50,13 +50,7 @@ export function BriefingView() {
   const [erro, setErro] = React.useState<string | null>(null);
 
   React.useEffect(() => {
-    if (!authed) {
-      setPacientes([]);
-      setPid(null);
-      setReal(null);
-      setErro(null);
-      return;
-    }
+    if (!authed) return;
     api
       .patients()
       .then((ps) => {
@@ -69,7 +63,6 @@ export function BriefingView() {
 
   React.useEffect(() => {
     if (!authed || !pid) return;
-    setErro(null);
     api
       .briefing(pid)
       .then(setReal)
@@ -110,7 +103,10 @@ export function BriefingView() {
           {authed && pacientes.length > 0 && (
             <select
               value={pid ?? ""}
-              onChange={(e) => setPid(e.target.value)}
+              onChange={(e) => {
+                    setPid(e.target.value);
+                    setErro(null);
+                  }}
               className="rounded-sm border border-border bg-bg-2 px-2.5 py-1.5 text-[12.5px] text-text-1 focus-visible:border-brand-500 focus-visible:outline-none"
               aria-label="Paciente"
             >

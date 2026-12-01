@@ -29,28 +29,27 @@ const btnGhost =
 export function MetasView() {
   const { authed } = useAuth();
   const [cat, setCat] = React.useState<MetaCatalogo[]>(MOCK_CATALOGO);
-  const [alvos, setAlvos] = React.useState<Record<string, string>>({});
+  const [alvos, setAlvos] = React.useState<Record<string, string>>(() =>
+    authed ? {} : Object.fromEntries(MOCK_CATALOGO.map((c) => [c.metrica, String(c.alvo ?? "")]))
+  );
   const [desvios, setDesvios] = React.useState<Desvio[]>(MOCK_DESVIOS.desvios);
   const [comp, setComp] = React.useState(mesAtual());
   const [mock, setMock] = React.useState(true);
   const [erro, setErro] = React.useState<string | null>(null);
   const [busy, setBusy] = React.useState(false);
 
-  const carregar = React.useCallback(async () => {
-    const cs = await api.metas();
-    setCat(cs);
-    setAlvos(Object.fromEntries(cs.map((c) => [c.metrica, c.alvo != null ? String(c.alvo) : ""])));
-    setMock(false);
-  }, []);
+  const carregar = React.useCallback(
+    () =>
+      api.metas().then((cs) => {
+        setCat(cs);
+        setAlvos(Object.fromEntries(cs.map((c) => [c.metrica, c.alvo != null ? String(c.alvo) : ""])));
+        setMock(false);
+      }),
+    []
+  );
 
   React.useEffect(() => {
-    if (!authed) {
-      setMock(true);
-      setCat(MOCK_CATALOGO);
-      setAlvos(Object.fromEntries(MOCK_CATALOGO.map((c) => [c.metrica, String(c.alvo ?? "")])));
-      setDesvios(MOCK_DESVIOS.desvios);
-      return;
-    }
+    if (!authed) return;
     carregar().catch((e) => {
       setErro(e instanceof Error ? e.message : "falha ao carregar");
       setMock(true);

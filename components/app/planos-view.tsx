@@ -20,7 +20,6 @@ import {
   ofertaBadge,
   precoLabel,
   programaBadge,
-  valorBRL,
   type Oferta,
   type Programa,
   type ProgramaDetalhe,
@@ -41,7 +40,7 @@ const btnGhost =
 export function PlanosView() {
   const { authed } = useAuth();
   const [programas, setProgramas] = React.useState<Programa[] | null>(null);
-  const [selTid, setSelTid] = React.useState<string | null>(null);
+  const [selTid, setSelTid] = React.useState<string | null>(authed ? null : "mock-pg1");
   const [detalhe, setDetalhe] = React.useState<ProgramaDetalhe | null>(null);
   const [erro, setErro] = React.useState<string | null>(null);
   const [msg, setMsg] = React.useState<string | null>(null);
@@ -59,7 +58,6 @@ export function PlanosView() {
 
   const carregarProgramas = React.useCallback(() => {
     if (!authed) return;
-    setErro(null);
     api
       .programas()
       .then((ps) => {
@@ -73,20 +71,12 @@ export function PlanosView() {
   }, [authed]);
 
   React.useEffect(() => {
-    if (!authed) {
-      setProgramas(null);
-      setSelTid("mock-pg1");
-      setErro(null);
-      setMsg(null);
-      return;
-    }
     carregarProgramas();
-  }, [authed, carregarProgramas]);
+  }, [carregarProgramas]);
 
   // detalhe (precos) do programa selecionado
   React.useEffect(() => {
-    if (!selTid) return setDetalhe(null);
-    if (!authed) return setDetalhe(selTid === "mock-pg1" ? MOCK_PROGRAMA_DETALHE : null);
+    if (!authed || !selTid) return;
     api.programa(selTid).then(setDetalhe).catch(() => setDetalhe(null));
   }, [selTid, authed]);
 
@@ -115,7 +105,7 @@ export function PlanosView() {
   }, [carregarOfertas]);
 
   const progs = authed ? programas ?? MOCK_PROGRAMAS : MOCK_PROGRAMAS;
-  const det = authed ? detalhe : selTid === "mock-pg1" ? MOCK_PROGRAMA_DETALHE : null;
+  const det = !selTid ? null : authed ? detalhe : selTid === "mock-pg1" ? MOCK_PROGRAMA_DETALHE : null;
   const ofs = authed ? ofertas ?? (erro ? MOCK_OFERTAS : []) : MOCK_OFERTAS;
   const ativos = progs.filter((p) => p.status === "ativo");
 
@@ -126,6 +116,7 @@ export function PlanosView() {
     fn()
       .then(() => {
         setMsg(ok);
+        setErro(null);
         carregarProgramas();
         carregarOfertas();
       })

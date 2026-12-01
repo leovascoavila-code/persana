@@ -56,8 +56,8 @@ export function ExamesView() {
   // null = autenticado e sem exame carregado. Dado real de paciente passa por
   // aqui: falha de API NUNCA pode cair em MOCK, senão o médico lê valor
   // laboratorial fictício sob o nome do paciente certo.
-  const [exame, setExame] = React.useState<ExameDetalhe | null>(MOCK_EXAME);
-  const [mock, setMock] = React.useState(true);
+  const [exame, setExame] = React.useState<ExameDetalhe | null>(authed ? null : MOCK_EXAME);
+  const [mock, setMock] = React.useState(!authed);
   const [erro, setErro] = React.useState<string | null>(null);
   const [q, setQ] = React.useState("");
   const [lista, setLista] = React.useState<{ id: string; nome: string }[]>([]);
@@ -66,28 +66,17 @@ export function ExamesView() {
   // 042: modelo de referência selecionável + painel do grupo + solicitações
   const [modelos, setModelos] = React.useState<RefModelo[]>(MOCK_MODELOS);
   const [modelo, setModelo] = React.useState("lair");
-  const [painel, setPainel] = React.useState<PainelGrupo | null>(MOCK_PAINEL_INTESTINAL);
+  const [painel, setPainel] = React.useState<PainelGrupo | null>(authed ? null : MOCK_PAINEL_INTESTINAL);
   const [solicitacoes, setSolicitacoes] = React.useState<SolicitacaoModelo[]>(MOCK_SOLICITACOES);
   const [solicitacao, setSolicitacao] = React.useState<string>("");
   const [mapeando, setMapeando] = React.useState(false);
   const [aberto, setAberto] = React.useState<string | null>(null);
 
   React.useEffect(() => {
-    if (!authed) {
-      setMock(true);
-      setExame(MOCK_EXAME);
-      setPainel(MOCK_PAINEL_INTESTINAL);
-      setModelos(MOCK_MODELOS);
-      setSolicitacoes(MOCK_SOLICITACOES);
-      setPid(null);
-      return;
-    }
-    // autenticado: limpa a prévia antes de buscar o real. Sem fallback pra MOCK —
+    if (!authed) return;
+    // autenticado: nasce sem a prévia (estado inicial acima). Sem fallback pra MOCK —
     // modelo de referência fictício classificaria resultado real contra faixa
     // inventada, e sem banner, porque `mock` só é ligado por abrir().
-    setMock(false);
-    setExame(null);
-    setPainel(null);
     api
       .examesModelos()
       .then(setModelos)
@@ -114,8 +103,12 @@ export function ExamesView() {
   );
 
   React.useEffect(() => {
-    if (authed && pid) void carregarPainel(pid, modelo);
-  }, [authed, pid, modelo, carregarPainel]);
+    if (!authed || !pid) return;
+    api
+      .examesGrupoPaciente("avaliacao_intestinal", pid, modelo)
+      .then(setPainel)
+      .catch(() => setPainel(null));
+  }, [authed, pid, modelo]);
 
   async function buscar() {
     if (!authed) return;

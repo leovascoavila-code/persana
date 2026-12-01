@@ -126,26 +126,15 @@ export function AgendaView() {
   const [dia, setDia] = React.useState<AgendaAppointment[] | null>(null);
   const [medicos, setMedicos] = React.useState<OcupacaoMedico[] | null>(null);
   const [recursos, setRecursos] = React.useState<RecursoClinica[] | null>(null);
-  const [tituloDia, setTituloDia] = React.useState<string | null>(null);
   const [erro, setErro] = React.useState<string | null>(null);
 
   React.useEffect(() => {
-    if (!authed) {
-      setDia(null);
-      setMedicos(null);
-      setRecursos(null);
-      setTituloDia(null);
-      setErro(null);
-      return;
-    }
+    if (!authed) return;
     const hoje = new Date();
     const segunda = new Date(hoje);
     segunda.setDate(hoje.getDate() - ((hoje.getDay() + 6) % 7));
     const domingo = new Date(segunda);
     domingo.setDate(segunda.getDate() + 6);
-    setTituloDia(
-      `${DIAS_SEMANA[hoje.getDay()]}, ${hoje.getDate()} de ${MESES[hoje.getMonth()]}`
-    );
     Promise.all([
       api.agendaDia(iso(hoje)),
       api.ocupacao(iso(segunda), iso(domingo)),
@@ -159,6 +148,11 @@ export function AgendaView() {
       })
       .catch((e) => setErro(String(e.message ?? e)));
   }, [authed]);
+
+  const agora = new Date();
+  const tituloDia = authed
+    ? `${DIAS_SEMANA[agora.getDay()]}, ${agora.getDate()} de ${MESES[agora.getMonth()]}`
+    : null;
 
   const real = dia !== null;
   const diaView = dia ?? MOCK_DIA;

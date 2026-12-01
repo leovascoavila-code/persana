@@ -90,7 +90,6 @@ export function HojeView() {
 
   const carregar = React.useCallback(() => {
     if (!authed) return;
-    setErro(null);
     api
       .workspaceToday()
       .then(setReal)
@@ -111,12 +110,7 @@ export function HojeView() {
   }, [authed]);
 
   React.useEffect(() => {
-    if (!authed) {
-      setReal(null);
-      setInstr(null);
-      setErro(null);
-      return;
-    }
+    if (!authed) return;
     carregar();
   }, [authed, carregar]);
 

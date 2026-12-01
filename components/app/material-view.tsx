@@ -36,20 +36,11 @@ export function MaterialView() {
   const [mat, setMat] = React.useState<MaterialRendered>(MOCK_MATERIAL);
   const [matId, setMatId] = React.useState<string | null>(null);
   const [pidAtual, setPidAtual] = React.useState<string | null>(null);
-  const [protocolos, setProtocolos] = React.useState<ProtocoloPaciente[]>([]);
+  const [protocolos, setProtocolos] = React.useState<ProtocoloPaciente[]>(authed ? [] : MOCK_PROTOCOLOS);
   const [protoSel, setProtoSel] = React.useState("");
   const [gerando, setGerando] = React.useState(false);
   const [mock, setMock] = React.useState(true);
   const [erro, setErro] = React.useState<string | null>(null);
-
-  React.useEffect(() => {
-    if (!authed) {
-      setMock(true);
-      setLista(MOCK_LISTA);
-      setMat(MOCK_MATERIAL);
-      setProtocolos(MOCK_PROTOCOLOS);
-    }
-  }, [authed]);
 
   const laminas = laminasDosProtocolos(protocolos.map((p) => p.protocolo));
 

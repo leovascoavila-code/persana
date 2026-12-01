@@ -58,13 +58,14 @@ export function PromView() {
   const [res, setRes] = React.useState<PromResultado | null>(null);
   const [serie, setSerie] = React.useState<Serie | null>(null);
   const [erro, setErro] = React.useState<string | null>(null);
+  // trocar paciente/instrumento zera o questionário em andamento
+  const limparRespostas = () => {
+    setResp({});
+    setRes(null);
+  };
 
   React.useEffect(() => {
-    if (!authed) {
-      setInstrs(null);
-      setErro(null);
-      return;
-    }
+    if (!authed) return;
     api.promInstrumentos().then(setInstrs).catch((e) => {
       setInstrs(null);
       setErro(String(e.message ?? e));
@@ -76,7 +77,10 @@ export function PromView() {
     const t = setTimeout(() => {
       api.patients(q || undefined).then((ps) => {
         setLista(ps);
-        if (!pid && ps.length) setPid(ps[0].id);
+        if (!pid && ps.length) {
+          setPid(ps[0].id);
+          limparRespostas();
+        }
       }).catch(() => {});
     }, 250);
     return () => clearTimeout(t);
@@ -92,10 +96,8 @@ export function PromView() {
   }, [authed, pid, inst]);
 
   React.useEffect(() => {
-    setResp({});
-    setRes(null);
     carregarSerie();
-  }, [carregarSerie, slug]);
+  }, [carregarSerie]);
 
   const serieView = authed ? serie ?? (erro ? MOCK_SERIE : null) : MOCK_SERIE;
 
@@ -146,7 +148,10 @@ export function PromView() {
           <select
             className="max-w-40 rounded-md border border-border bg-bg-1 px-2 py-1.5 text-sm text-text-1"
             value={pid ?? ""}
-            onChange={(e) => setPid(e.target.value)}
+            onChange={(e) => {
+              setPid(e.target.value);
+              limparRespostas();
+            }}
           >
             {lista.map((x) => (
               <option key={x.id} value={x.id}>{x.nome}</option>
@@ -156,7 +161,10 @@ export function PromView() {
         <select
           className="rounded-md border border-border bg-bg-1 px-2 py-1.5 text-sm text-text-1"
           value={slug}
-          onChange={(e) => setSlug(e.target.value)}
+          onChange={(e) => {
+            setSlug(e.target.value);
+            limparRespostas();
+          }}
         >
           {instrumentos.map((i) => (
             <option key={i.slug} value={i.slug}>{i.nome}</option>

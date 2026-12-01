@@ -44,7 +44,6 @@ export function CadenciaView() {
 
   const carregar = React.useCallback(() => {
     if (!authed) return;
-    setErro(null);
     api.cadenciaPendentes().then(setPend).catch((e) => {
       setPend(null);
       setErro(String(e.message ?? e));
@@ -53,13 +52,7 @@ export function CadenciaView() {
   }, [authed]);
 
   React.useEffect(() => {
-    if (!authed) {
-      setPend(null);
-      setProvs(null);
-      setErro(null);
-      setMsg(null);
-      return;
-    }
+    if (!authed) return;
     carregar();
   }, [authed, carregar]);
 
@@ -94,6 +87,7 @@ export function CadenciaView() {
           (r.sem_destino ? `, ${r.sem_destino} sem telefone` : "") +
           (r.sem_template ? `, ${r.sem_template} sem template` : "")
       );
+      setErro(null);
       carregar();
     }).catch((e) => setErro(String(e.message ?? e)));
   };

@@ -34,7 +34,6 @@ export function CrmView() {
 
   const carregar = React.useCallback(() => {
     if (!authed) return;
-    setErro(null);
     api.crmPipeline().then(setPipe).catch((e) => {
       setPipe(null);
       setErro(String(e.message ?? e));
@@ -42,12 +41,7 @@ export function CrmView() {
   }, [authed]);
 
   React.useEffect(() => {
-    if (!authed) {
-      setPipe(null);
-      setErro(null);
-      setMsg(null);
-      return;
-    }
+    if (!authed) return;
     carregar();
   }, [authed, carregar]);
 
@@ -77,6 +71,7 @@ export function CrmView() {
         `Risco ${RISK_LABEL[r.risk_band]} (${r.risk_score})` +
           (r.work_item_id ? " — tarefa criada na fila" : "")
       );
+      setErro(null);
       carregar();
     }).catch((e) => setErro(String(e.message ?? e)));
   };
