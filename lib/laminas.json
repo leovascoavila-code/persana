@@ -108,6 +108,13 @@
       ]
     },
     {
+      "slug": "sarcopenia_idoso_v6",
+      "titulo": "Sarcopenia no idoso · massa, força e função",
+      "protocolos": [
+        "sarcopenia_idoso"
+      ]
+    },
+    {
       "slug": "tireoide_hashimoto_subclinico",
       "titulo": "Tireoide · Hashimoto e hipotireoidismo subclínico",
       "protocolos": [
