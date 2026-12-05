@@ -78,6 +78,13 @@
       ]
     },
     {
+      "slug": "iodo_fertilidade_v6",
+      "titulo": "Iodo na pré-concepção · fertilidade",
+      "protocolos": [
+        "infertilidade_pre_concepcao"
+      ]
+    },
+    {
       "slug": "longevidade_metabolica",
       "titulo": "Triglicerídeos, glicemia e massa muscular · EPA, berberina e creatina",
       "protocolos": [
