@@ -25,7 +25,9 @@
     "depressao_estilo_de_vida": null,
     "depressao_omega3_epa": null,
     "depressao_micronutrientes": null,
-    "depressao_acafrao": null
+    "depressao_acafrao": null,
+    "dor_musculoesqueletica": null,
+    "dor_neuropatica": null
   },
   "laminas": [
     {
@@ -54,6 +56,34 @@
       "titulo": "Coenzima Q10 · reserva ovariana baixa antes da FIV/ICSI",
       "protocolos": [
         "infertilidade_pre_concepcao"
+      ]
+    },
+    {
+      "slug": "cureit_v6",
+      "titulo": "Cureit® · curcuminoides na matriz da cúrcuma",
+      "protocolos": [
+        "dor_musculoesqueletica"
+      ]
+    },
+    {
+      "slug": "dor_cronica_artrite_v6",
+      "titulo": "Artrose e dor articular crônica",
+      "protocolos": [
+        "dor_musculoesqueletica"
+      ]
+    },
+    {
+      "slug": "dor_localizada_topica_v6",
+      "titulo": "Dor localizada · via tópica",
+      "protocolos": [
+        "dor_musculoesqueletica"
+      ]
+    },
+    {
+      "slug": "dor_neuropatica_radicular_v6",
+      "titulo": "Dor neuropática e radicular",
+      "protocolos": [
+        "dor_neuropatica"
       ]
     },
     {
@@ -97,6 +127,13 @@
       "titulo": "Ganho de Massa Magra · Protocolo Anabólico sem Hormônio Exógeno",
       "protocolos": [
         "hipertrofia_massa_magra"
+      ]
+    },
+    {
+      "slug": "neuropatia_quimioterapia_v6",
+      "titulo": "Neuropatia periférica da quimioterapia · dor, formigamento e função",
+      "protocolos": [
+        "dor_neuropatica"
       ]
     },
     {
