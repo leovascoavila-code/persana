@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: "/api/poc/:path*", destination: "http://2.25.162.171/:path*" },
+      // PDFs das lâminas SEM protocolo (aba Literatura): moram no VPS (Caddy /laminas/), fora do repo.
+      { source: "/laminas-acervo/:file", destination: "http://2.25.162.171/laminas/:file" },
     ];
   },
 };

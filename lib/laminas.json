@@ -1,5 +1,5 @@
 {
-  "_doc": "GERADO por lamina_mp/publicar.py a partir de lamina_mp/dados/catalogo/*.json -- NAO editar a mao. So entra lamina liberada na tela do gestor (status.json) e ligada a protocolo.",
+  "_doc": "GERADO por lamina_mp/publicar.py a partir de lamina_mp/dados/catalogo/*.json -- NAO editar a mao. Entra toda lamina liberada na tela do gestor (status.json); protocolos vazio = so na aba Literatura (PDF no VPS), com protocolo = tambem no paciente (PDF em public/laminas).",
   "objetivos": {
     "ri_pre_diabetes": "resistencia_insulinica",
     "sindrome_metabolica": "sindrome_metabolica",
@@ -31,10 +31,491 @@
   },
   "laminas": [
     {
+      "slug": "actrisave_v6",
+      "titulo": "Actrisave™ · arroz negro e flor de figo-da-índia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Actrisave",
+        "Arroz negro",
+        "Figo-da-índia"
+      ]
+    },
+    {
+      "slug": "akkermat_v6",
+      "titulo": "Akkermat® · capsaicinoides de pimenta",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Akkermat",
+        "Capsaicinoides",
+        "Pimenta"
+      ]
+    },
+    {
+      "slug": "alloxine_v6",
+      "titulo": "Alloxine™ · ácido alfa-lipoico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Alloxine",
+        "Ácido alfa-lipoico",
+        "ALA"
+      ]
+    },
+    {
+      "slug": "androtase_v6",
+      "titulo": "Androtase™ · β-sitosterol",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Androtase",
+        "Beta-sitosterol",
+        "Fitosterol"
+      ]
+    },
+    {
+      "slug": "anestesia_topica_oral_v6",
+      "titulo": "Anestesia tópica da mucosa oral · bolsa, agulha e mucosite",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal",
+        "Dor"
+      ],
+      "especialidades": [
+        "Odontologia"
+      ],
+      "ativos": [
+        "Lidocaína",
+        "Prilocaína",
+        "Difenidramina",
+        "Anestésico tópico"
+      ]
+    },
+    {
+      "slug": "anestesia_topica_procedimento_v6",
+      "titulo": "Anestesia tópica de procedimento · laser, agulha e sutura",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Angiologia e cirurgia vascular",
+        "Cirurgia plástica",
+        "Odontologia",
+        "Clínica geral",
+        "Pediatria"
+      ],
+      "ativos": [
+        "Lidocaína",
+        "Tetracaína",
+        "Epinefrina",
+        "Dexpantenol",
+        "Alfa-bisabolol",
+        "Aveia coloidal",
+        "Physavie"
+      ]
+    },
+    {
+      "slug": "ativacao_mitocondrial",
+      "titulo": "Ativação mitocondrial · fadiga, neuropatia e força",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Neurologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Coenzima Q10",
+        "NADH",
+        "PQQ",
+        "Ácido alfa-lipoico",
+        "Acetil-L-carnitina",
+        "Creatina"
+      ]
+    },
+    {
+      "slug": "baricitinibe",
+      "titulo": "Baricitinibe · Alopecia areata grave e dermatite atópica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Alergia e imunologia"
+      ],
+      "ativos": [
+        "Baricitinibe"
+      ]
+    },
+    {
+      "slug": "beta_viteit_v6",
+      "titulo": "β-Viteit™ · β-⁠glucana de levedura",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Beta-Viteit",
+        "Beta-glucana",
+        "Glucana"
+      ]
+    },
+    {
+      "slug": "bloome_v6",
+      "titulo": "Bloomé® · Cudrania tricuspidata e Sargassum fusiforme",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Bloomé",
+        "Cudrania",
+        "Sargassum"
+      ]
+    },
+    {
+      "slug": "candidiase_recorrente_v6",
+      "titulo": "Candidíase vulvovaginal recorrente · cultura, flora e manutenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido bórico",
+        "Lactobacillus crispatus",
+        "L. rhamnosus GR-1",
+        "L. reuteri RC-14",
+        "Monolaurina"
+      ]
+    },
+    {
+      "slug": "capilia_longa_v6",
+      "titulo": "Capilia Longa™ · secretoma de células do rizoma de cúrcuma",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Capilia Longa",
+        "Cúrcuma"
+      ]
+    },
+    {
       "slug": "cardio_fitoterapico",
       "titulo": "Pressão arterial · espinheiro e taurina",
       "protocolos": [
         "sindrome_metabolica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Crataegus",
+        "Taurina"
+      ]
+    },
+    {
+      "slug": "cavaq10_v6",
+      "titulo": "CavaQ10™ · coenzima Q10 em γ-ciclodextrina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Neurologia e epilepsia",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Neurologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "CavaQ10",
+        "Coenzima Q10"
+      ]
+    },
+    {
+      "slug": "cbd_dermatologia",
+      "titulo": "Canabidiol tópico em dermatologia · prurido, eczema e pele frágil",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_dor",
+      "titulo": "Canabidiol · Dor crônica e pós-operatória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_ginecologia",
+      "titulo": "Canabidiol em ginecologia · vestíbulo, ciclo e climatério",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_neurologia_epilepsia",
+      "titulo": "Canabidiol isolado · neurologia e epilepsia refratária",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_odontologia",
+      "titulo": "Canabidiol isolado na Odontologia · DTM muscular, bruxismo, dor dentária e aftas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal",
+        "Dor"
+      ],
+      "especialidades": [
+        "Odontologia"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_pediatria",
+      "titulo": "Canabidiol na pediatria · epilepsias refratárias da infância",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_psiquiatria_sono",
+      "titulo": "Canabidiol · psiquiatria e sono",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cbd_visao_geral",
+      "titulo": "Canabidiol isolado · visão geral entre especialidades",
+      "protocolos": [],
+      "tipo": "visao_geral",
+      "area": [
+        "Neurologia e epilepsia",
+        "Saúde mental e sono",
+        "Dor"
+      ],
+      "especialidades": [
+        "Multiespecialidade"
+      ],
+      "ativos": [
+        "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cessacao_tabagismo_v6",
+      "titulo": "Cessação do tabagismo · farmacoterapia oral",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Cardiologia",
+        "Psiquiatria",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Bupropiona",
+        "Naltrexona",
+        "N-acetilcisteína",
+        "NAC",
+        "Nortriptilina"
+      ]
+    },
+    {
+      "slug": "cetogenica_suporte",
+      "titulo": "Cetose terapêutica · TCM e citrato de potássio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Pediatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "TCM",
+        "Citrato de potássio"
+      ]
+    },
+    {
+      "slug": "cicatrizacao_v6",
+      "titulo": "Pele seca, barreira e cicatriz",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Endocrinologia",
+        "Cirurgia plástica",
+        "Geriatria",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Ureia",
+        "Dexpantenol",
+        "Gel de silicone"
+      ]
+    },
+    {
+      "slug": "climaterio_nao_hormonal_v6",
+      "titulo": "Climatério sem hormônio · fogacho, sono e humor",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Desvenlafaxina",
+        "Gabapentina",
+        "Melatonina",
+        "Isoflavonas de soja",
+        "Cimicifuga",
+        "Maca"
       ]
     },
     {
@@ -42,6 +523,99 @@
       "titulo": "Hipogonadismo masculino secundário · citrato de clomifeno",
       "protocolos": [
         "trt_hipogonadismo_masculino"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Clomifeno",
+        "Citrato de clomifeno",
+        "Enclomifeno"
+      ]
+    },
+    {
+      "slug": "clonapure_v6",
+      "titulo": "Clonapure® · creatina com fosfocreatina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Clonapure",
+        "Creatina"
+      ]
+    },
+    {
+      "slug": "cognicao_declinio",
+      "titulo": "Cognição · declínio cognitivo leve e queixa de memória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Geriatria",
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido fólico",
+        "Vitamina B12",
+        "Vitamina B6",
+        "DHA",
+        "Magnésio L-treonato",
+        "Curcumina"
+      ]
+    },
+    {
+      "slug": "colesterol_ldl",
+      "titulo": "Colesterol LDL · Protocolo de redução",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Ezetimiba",
+        "Psyllium",
+        "Berberina"
+      ]
+    },
+    {
+      "slug": "colesterol_ldl_v2",
+      "titulo": "Colesterol LDL · Protocolo de redução sem ezetimiba",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Psyllium",
+        "Fitosterol",
+        "Berberina",
+        "Coenzima Q10"
       ]
     },
     {
@@ -49,6 +623,65 @@
       "titulo": "Colesterol LDL · Protocolo de redução com ezetimiba",
       "protocolos": [
         "sindrome_metabolica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Ezetimiba",
+        "Psyllium",
+        "Berberina",
+        "Coenzima Q10"
+      ]
+    },
+    {
+      "slug": "constipacao_opioide_v6",
+      "titulo": "Constipação por opioide · laxativo do primeiro ao último dia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Oncologia",
+        "Clínica geral",
+        "Dor e reumatologia",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Sene",
+        "Senna alexandrina",
+        "Senosídeos",
+        "Óxido de magnésio",
+        "Bisacodil",
+        "Macrogol 4000",
+        "Polietilenoglicol 4000",
+        "PEG 4000"
+      ]
+    },
+    {
+      "slug": "controle_biofilme_bucal_v6",
+      "titulo": "Controle químico do biofilme · gengivite, cirurgia e alvéolo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Odontologia"
+      ],
+      "ativos": [
+        "Clorexidina",
+        "Digluconato de clorexidina",
+        "Fluoreto de sódio",
+        "Xilitol",
+        "Zinco"
       ]
     },
     {
@@ -56,6 +689,40 @@
       "titulo": "Coenzima Q10 · reserva ovariana baixa antes da FIV/ICSI",
       "protocolos": [
         "infertilidade_pre_concepcao"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Coenzima Q10",
+        "CoQ10",
+        "Ubiquinona"
+      ]
+    },
+    {
+      "slug": "crominex_v6",
+      "titulo": "Crominex® 3+ · cromo trivalente com amla",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Crominex",
+        "Cromo",
+        "Amla",
+        "Ômega-3"
       ]
     },
     {
@@ -63,6 +730,200 @@
       "titulo": "Cureit® · curcuminoides na matriz da cúrcuma",
       "protocolos": [
         "dor_musculoesqueletica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Cureit",
+        "Cúrcuma",
+        "Curcumina"
+      ]
+    },
+    {
+      "slug": "dermatite_atopica_manutencao_v6",
+      "titulo": "Dermatite atópica · manutenção e barreira",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Alergia e imunologia",
+        "Dermatologia",
+        "Pediatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Glicerina",
+        "Vaselina",
+        "Niacinamida",
+        "Aveia coloidal",
+        "Ceramidas",
+        "Alfa-bisabolol",
+        "Tacrolimo",
+        "Cianocobalamina",
+        "Colecalciferol"
+      ]
+    },
+    {
+      "slug": "dermatite_estase_v6",
+      "titulo": "Dermatite de estase · eczema, barreira e causa venosa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Angiologia e cirurgia vascular",
+        "Dermatologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Betametasona",
+        "Ureia",
+        "Ceramidas",
+        "Niacinamida",
+        "Aveia coloidal",
+        "Dexpantenol",
+        "Alfa-bisabolol",
+        "Fomblin",
+        "Pro Barrier Repair",
+        "Physavie",
+        "Diosmina",
+        "Hesperidina",
+        "Castanha-da-índia",
+        "Centella asiatica",
+        "Ruscus aculeatus"
+      ]
+    },
+    {
+      "slug": "detox_hepatico_7_dias_v6",
+      "titulo": "Detox Hepático 7 Dias",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Ácido málico",
+        "Sulfato de magnésio",
+        "Silimarina",
+        "Enzimas digestivas",
+        "Probiótico"
+      ]
+    },
+    {
+      "slug": "detox_parasitario_clark",
+      "titulo": "Detox Parasitário · Protocolo Clark revisado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Silimarina",
+        "Absinto",
+        "Cravo",
+        "Erva-de-santa-maria",
+        "Berberis",
+        "Própolis",
+        "Orégano",
+        "Bardana",
+        "Erva-doce",
+        "Ivermectina",
+        "L-ornitina",
+        "Alho",
+        "Saccharomyces boulardii"
+      ]
+    },
+    {
+      "slug": "dha_algal",
+      "titulo": "DHA de microalga · opção líquida Minas Pharma",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Ginecologia e obstetrícia",
+        "Cardiologia"
+      ],
+      "ativos": [
+        "DHA"
+      ]
+    },
+    {
+      "slug": "dha_pediatrico",
+      "titulo": "DHA de microalga · pediatria · neurodesenvolvimento, TDAH e TEA",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurodesenvolvimento"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "DHA"
+      ]
+    },
+    {
+      "slug": "disfuncao_eretil_ejaculacao_precoce_v6",
+      "titulo": "Disfunção erétil e ejaculação precoce",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Tadalafila",
+        "Sildenafila",
+        "Dapoxetina"
+      ]
+    },
+    {
+      "slug": "dismenorreia_v6",
+      "titulo": "Dismenorreia primária · cólica menstrual",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Gengibre",
+        "Canela",
+        "Ômega-3",
+        "Vitamina E",
+        "Vitamina B1"
       ]
     },
     {
@@ -70,6 +931,28 @@
       "titulo": "Artrose e dor articular crônica",
       "protocolos": [
         "dor_musculoesqueletica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Glucosamina",
+        "Condroitina",
+        "MSM",
+        "Colágeno tipo II",
+        "UC-II",
+        "Cúrcuma",
+        "Curcumina",
+        "Boswellia",
+        "PEA",
+        "Palmitoiletanolamida",
+        "Canabidiol"
       ]
     },
     {
@@ -77,6 +960,23 @@
       "titulo": "Dor localizada · via tópica",
       "protocolos": [
         "dor_musculoesqueletica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Diclofenaco",
+        "Dimetilsulfóxido (DMSO)",
+        "Ibuprofeno",
+        "Levomentol",
+        "Lidocaína",
+        "Mentol"
       ]
     },
     {
@@ -84,6 +984,93 @@
       "titulo": "Dor neuropática e radicular",
       "protocolos": [
         "dor_neuropatica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Neurologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Nortriptilina",
+        "Gabapentina",
+        "Duloxetina",
+        "Ácido alfa-lipoico",
+        "Metilcobalamina",
+        "Vitamina B1",
+        "Vitamina B6"
+      ]
+    },
+    {
+      "slug": "dor_osteomuscular_contratura_v6",
+      "titulo": "Dor osteomuscular · anti-inflamatório protegido",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Meloxicam",
+        "Famotidina",
+        "Tiamina (B1)",
+        "Piridoxina (B6)",
+        "Cianocobalamina (B12)",
+        "Ciclobenzaprina",
+        "Palmitoiletanolamida (PEA)"
+      ]
+    },
+    {
+      "slug": "dpoc_exacerbador_v6",
+      "titulo": "DPOC e bronquite crônica · prevenção de exacerbações",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Geriatria",
+        "Cardiologia",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "N-acetilcisteína",
+        "NAC",
+        "Própolis",
+        "Colecalciferol",
+        "Vitamina D3",
+        "Coenzima Q10",
+        "Creatina"
+      ]
+    },
+    {
+      "slug": "drc_conservadora_v6",
+      "titulo": "Doença renal crônica · acidose e vitamina D",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Nefrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Bicarbonato de sódio",
+        "Inulina",
+        "Colecalciferol",
+        "Vitamina D3",
+        "Menaquinona-7",
+        "Vitamina K2"
       ]
     },
     {
@@ -91,6 +1078,180 @@
       "titulo": "Eixo HPA · Fadiga relacionada ao estresse crônico",
       "protocolos": [
         "eixo_hpa_estresse_cronico"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Psiquiatria",
+        "Endocrinologia"
+      ],
+      "ativos": []
+    },
+    {
+      "slug": "eixo_intestino_pele_v6",
+      "titulo": "Eixo Intestino-Pele · parasitose, barreira e acne inflamatória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Albendazol",
+        "Nitazoxanida",
+        "L-glutamina",
+        "Goma acácia",
+        "Zinco",
+        "Lactobacillus rhamnosus"
+      ]
+    },
+    {
+      "slug": "elibrya_v6",
+      "titulo": "Elibrya™ · Anacyclus pyrethrum",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Odontologia",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Elibrya",
+        "Anacyclus pyrethrum"
+      ]
+    },
+    {
+      "slug": "endometriose_dor_v6",
+      "titulo": "Endometriose · dor pélvica e inflamação (adjuvante)",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Dor e reumatologia"
+      ],
+      "ativos": [
+        "PEA micronizada",
+        "Polidatina",
+        "N-acetilcisteína",
+        "Melatonina",
+        "Curcumina nanomicelar"
+      ]
+    },
+    {
+      "slug": "eriomin_v6",
+      "titulo": "Eriomin® · flavonoides de limão (eriocitrina)",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Eriomin",
+        "Eriocitrina",
+        "Reducose"
+      ]
+    },
+    {
+      "slug": "fadiga_oncologica_v6",
+      "titulo": "Fadiga relacionada ao câncer · suporte durante e após o tratamento",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Oncologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Panax ginseng",
+        "Ginseng vermelho",
+        "Guaraná",
+        "Paullinia cupana",
+        "Zinco",
+        "Coenzima Q10",
+        "Metilcobalamina",
+        "Vitamina B12"
+      ]
+    },
+    {
+      "slug": "femphyllo_v6",
+      "titulo": "FemPhyllo® · filme mucoadesivo vaginal",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "FemPhyllo",
+        "Filme vaginal",
+        "Filme mucoadesivo"
+      ]
+    },
+    {
+      "slug": "ferro_polimaltose_v6",
+      "titulo": "Ferro polimaltose · complexo de hidróxido férrico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Ginecologia e obstetrícia",
+        "Pediatria",
+        "Nefrologia"
+      ],
+      "ativos": [
+        "Ferro polimaltose",
+        "Ferro",
+        "Ferripolimaltose"
+      ]
+    },
+    {
+      "slug": "fertilidade_feminina_v6",
+      "titulo": "Fertilidade feminina · qualidade oocitária antes de engravidar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Mio-inositol",
+        "Melatonina",
+        "Ácido fólico",
+        "Vitamina D3",
+        "Ômega-3",
+        "DHEA",
+        "Coenzima Q10"
       ]
     },
     {
@@ -98,6 +1259,66 @@
       "titulo": "Esteatose metabólica (MASLD/MASH) · fígado",
       "protocolos": [
         "nafld_masld"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Vitamina E",
+        "Silimarina",
+        "Berberina"
+      ]
+    },
+    {
+      "slug": "gestacao_preconcepcao_v6",
+      "titulo": "Pré-concepção e gestação · suplementação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Ácido fólico",
+        "Iodo",
+        "Óleo de microalga",
+        "DHA",
+        "Colina",
+        "Gengibre",
+        "Piridoxina"
+      ]
+    },
+    {
+      "slug": "glaucoma_neuroprotecao_v6",
+      "titulo": "Glaucoma · suporte à célula ganglionar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde ocular"
+      ],
+      "especialidades": [
+        "Oftalmologia"
+      ],
+      "ativos": [
+        "Nicotinamida",
+        "Vitamina B3",
+        "Piruvato de cálcio",
+        "Citicolina",
+        "Homotaurina",
+        "Pirroloquinolina quinona",
+        "PQQ",
+        "Palmitoiletanolamida",
+        "PEA"
       ]
     },
     {
@@ -105,6 +1326,264 @@
       "titulo": "Uso de análogo de GLP-1 · suporte nutricional",
       "protocolos": [
         "obesidade_comorbidade"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Proteína do soro",
+        "Creatina",
+        "Gengibre",
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "gota_hiperuricemia_v6",
+      "titulo": "Gota · urato na meta",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral",
+        "Nefrologia"
+      ],
+      "ativos": [
+        "Indometacina",
+        "Alopurinol",
+        "Cereja ácida Montmorency",
+        "Terminalia bellirica",
+        "Quercetina"
+      ]
+    },
+    {
+      "slug": "h_pylori_v6",
+      "titulo": "Erradicação do H. pylori · quádrupla com bismuto",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Bismuto",
+        "Tetraciclina",
+        "Metronidazol",
+        "Esomeprazol",
+        "Saccharomyces boulardii",
+        "Zinco-carnosina"
+      ]
+    },
+    {
+      "slug": "hemossiderina_pos_escleroterapia_v6",
+      "titulo": "Mancha de hemossiderina · pós-escleroterapia e púrpura pigmentar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Angiologia e cirurgia vascular",
+        "Dermatologia",
+        "Medicina estética"
+      ],
+      "ativos": [
+        "Ácido tioglicólico",
+        "Diosmina",
+        "Hesperidina",
+        "Pinus pinaster",
+        "Centella asiatica",
+        "Rutina",
+        "Vitamina C",
+        "Ácido kójico",
+        "Ácido tranexâmico",
+        "BioSkinup Contour",
+        "Alfa-bisabolol"
+      ]
+    },
+    {
+      "slug": "hipertensao_pulmonar_sildenafila_v6",
+      "titulo": "Hipertensão arterial pulmonar · inibidores da PDE5",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Pediatria"
+      ],
+      "ativos": [
+        "Sildenafila",
+        "Tadalafila"
+      ]
+    },
+    {
+      "slug": "hof_pre_pos_v6",
+      "titulo": "Preparo e Recuperação em HOF e Fios de PDO",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Odontologia"
+      ],
+      "ativos": [
+        "Bromelina",
+        "Arnica",
+        "Arnica montana",
+        "Polypodium leucotomos"
+      ]
+    },
+    {
+      "slug": "hpb_sintomas_urinarios_v6",
+      "titulo": "Hiperplasia prostática benigna · sintomas urinários",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Tadalafila",
+        "Tansulosina",
+        "Finasterida"
+      ]
+    },
+    {
+      "slug": "hpv_verrugas_v6",
+      "titulo": "Verrugas anogenitais · tratamento tópico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Ácido tricloroacético",
+        "Podofilotoxina",
+        "Imiquimode"
+      ]
+    },
+    {
+      "slug": "ic_bioenergetica",
+      "titulo": "Insuficiência cardíaca · suporte bioenergético",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Coenzima Q10",
+        "L-carnitina",
+        "D-ribose",
+        "Magnésio"
+      ]
+    },
+    {
+      "slug": "infertilidade_masculina_v6",
+      "titulo": "Infertilidade masculina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia"
+      ],
+      "ativos": [
+        "Coenzima Q10",
+        "L-carnitina",
+        "Acetil-L-carnitina",
+        "N-acetilcisteína",
+        "Selênio",
+        "Citrato de clomifeno",
+        "Anastrozol",
+        "Gonadotrofina coriônica humana"
+      ]
+    },
+    {
+      "slug": "insuficiencia_adrenal",
+      "titulo": "Insuficiência adrenal · Reposição de glicocorticoide e mineralocorticoide",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Hidrocortisona",
+        "Fludrocortisona"
+      ]
+    },
+    {
+      "slug": "insuficiencia_venosa_v6",
+      "titulo": "Insuficiência venosa crônica · sintomas, edema e pele",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Diosmina micronizada",
+        "Hesperidina",
+        "Aesculus hippocastanum",
+        "Centella asiatica"
+      ]
+    },
+    {
+      "slug": "intolerancia_histamina",
+      "titulo": "Intolerância à histamina · DAO antes da refeição",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral",
+        "Neurologia",
+        "Alergia e imunologia"
+      ],
+      "ativos": [
+        "DAO"
       ]
     },
     {
@@ -112,6 +1591,183 @@
       "titulo": "Iodo na pré-concepção · fertilidade",
       "protocolos": [
         "infertilidade_pre_concepcao"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Nutrição",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Iodo"
+      ]
+    },
+    {
+      "slug": "itu_recorrente_v6",
+      "titulo": "Infecção urinária de repetição na mulher · prevenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Estriol",
+        "Metenamina hipurato",
+        "Cranberry"
+      ]
+    },
+    {
+      "slug": "keranat_v6",
+      "titulo": "Keranat™ · miliacina em lipídios polares de trigo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Keranat",
+        "Miliacina"
+      ]
+    },
+    {
+      "slug": "ldn_estudos",
+      "titulo": "Naltrexona em baixa dose · dossiê de estudos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Neurologia e epilepsia",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Gastroenterologia",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Naltrexona",
+        "LDN"
+      ]
+    },
+    {
+      "slug": "ldn_naltrexona_baixa_dose",
+      "titulo": "Naltrexona em baixa dose · dor crônica e autoimunidade",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Neurologia e epilepsia",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Gastroenterologia",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Naltrexona"
+      ]
+    },
+    {
+      "slug": "lipedema_formula_vascular",
+      "titulo": "Lipedema · fórmula vascular e antioxidante",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Endocrinologia",
+        "Ginecologia e obstetrícia",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Diosmina",
+        "Hesperidina",
+        "Pinus pinaster",
+        "Castanha-da-índia",
+        "Rutina",
+        "Coenzima Q10",
+        "Curcumina",
+        "GliSODin",
+        "Silício",
+        "Siliciumax",
+        "Dente-de-leão",
+        "PEA"
+      ]
+    },
+    {
+      "slug": "lipedema_v6",
+      "titulo": "Lipedema · sintomas, dor e metabolismo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Endocrinologia",
+        "Ginecologia e obstetrícia",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Pinus pinaster",
+        "Diosmina",
+        "Hesperidina",
+        "PEA",
+        "Berberina"
+      ]
+    },
+    {
+      "slug": "liquen_escleroso_v6",
+      "titulo": "Líquen escleroso vulvar · indução e manutenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Propionato de clobetasol",
+        "Furoato de mometasona",
+        "Tacrolimo"
+      ]
+    },
+    {
+      "slug": "litiase_renal_prevencao_v6",
+      "titulo": "Litíase renal · prevenção metabólica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Clínica geral",
+        "Nefrologia"
+      ],
+      "ativos": [
+        "Citrato de potássio",
+        "Hidroclorotiazida",
+        "Alopurinol"
       ]
     },
     {
@@ -120,6 +1776,98 @@
       "protocolos": [
         "longevidade_metabolica",
         "sindrome_metabolica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "EPA",
+        "Berberina",
+        "Creatina"
+      ]
+    },
+    {
+      "slug": "lpa_aterosclerose",
+      "titulo": "Lp(a) elevada e aterosclerose · função endotelial",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Vitamina C",
+        "N-acetilcisteína",
+        "NAC"
+      ]
+    },
+    {
+      "slug": "lumipure_unify_v6",
+      "titulo": "LumiPure Unify · tetrahidromagnolol",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "LumiPure Unify (tetrahidromagnolol)"
+      ]
+    },
+    {
+      "slug": "lupus_hidroxicloroquina_v6",
+      "titulo": "Lúpus · hidroxicloroquina na dose do peso",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Dermatologia",
+        "Alergia e imunologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Hidroxicloroquina",
+        "Colecalciferol",
+        "Ômega-3 (EPA + DHA)",
+        "N-acetilcisteína",
+        "Curcumina",
+        "Piperina",
+        "Citrato de cálcio"
+      ]
+    },
+    {
+      "slug": "magnesio_7_formas",
+      "titulo": "Magnésio · sete formas em uma fórmula",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Neurologia",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Magnésio"
       ]
     },
     {
@@ -127,6 +1875,148 @@
       "titulo": "Ganho de Massa Magra · Protocolo Anabólico sem Hormônio Exógeno",
       "protocolos": [
         "hipertrofia_massa_magra"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Creatina",
+        "Aminoácidos essenciais",
+        "Dileucina",
+        "Peptídeos de fava",
+        "Ashwagandha",
+        "KSM-66",
+        "Shilajit",
+        "Asphaltum",
+        "HMB"
+      ]
+    },
+    {
+      "slug": "mastalgia_v6",
+      "titulo": "Mastalgia cíclica · abordagem oral e tópica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Vitex",
+        "Vitamina E",
+        "Linhaça",
+        "Diclofenaco sódico"
+      ]
+    },
+    {
+      "slug": "mastocitose_cromoglicato_v6",
+      "titulo": "Mastocitose · sintomas digestivos e cutâneos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Alergia e imunologia",
+        "Gastroenterologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cromoglicato dissódico",
+        "Cetirizina",
+        "Famotidina",
+        "Alfa-bisabolol",
+        "Aveia coloidal"
+      ]
+    },
+    {
+      "slug": "metilacao_homocisteina",
+      "titulo": "Homocisteína elevada · metilação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Ginecologia e obstetrícia",
+        "Cardiologia",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Metilfolato",
+        "Metilcobalamina",
+        "Ácido fólico"
+      ]
+    },
+    {
+      "slug": "monolaurina_v6",
+      "titulo": "Monolaurina · monolaurato de glicerila",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Monolaurina",
+        "Monolaurato de glicerila"
+      ]
+    },
+    {
+      "slug": "morosil_v6",
+      "titulo": "Morosil® · extrato do suco de laranja Moro",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Morosil",
+        "Laranja Moro"
+      ]
+    },
+    {
+      "slug": "neurodesenvolvimento_pediatria",
+      "titulo": "Neurodesenvolvimento · TEA: sono e irritabilidade",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurodesenvolvimento",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Neurologia",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Melatonina",
+        "L-teanina",
+        "N-acetilcisteína",
+        "DHA",
+        "Ômega-3",
+        "Vitamina D3"
       ]
     },
     {
@@ -134,6 +2024,397 @@
       "titulo": "Neuropatia periférica da quimioterapia · dor, formigamento e função",
       "protocolos": [
         "dor_neuropatica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Oncologia",
+        "Neurologia",
+        "Dor e reumatologia"
+      ],
+      "ativos": [
+        "Duloxetina",
+        "Crocina",
+        "Açafrão",
+        "Palmitoiletanolamida",
+        "PEA",
+        "Mentol",
+        "Amitriptilina",
+        "Baclofeno",
+        "Cetamina"
+      ]
+    },
+    {
+      "slug": "okralin_v6",
+      "titulo": "Okralin™ · fibra do fruto do quiabo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Okralin",
+        "Quiabo"
+      ]
+    },
+    {
+      "slug": "oleo_ozonizado_feridas",
+      "titulo": "Feridas crônicas · óleo ozonizado tópico adjuvante",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Endocrinologia",
+        "Dermatologia",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Óleo ozonizado"
+      ]
+    },
+    {
+      "slug": "omega_neural_v6",
+      "titulo": "Omega Neural · óleo de peixe concentrado em DHA",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Cardiologia",
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ômega-3",
+        "DHA",
+        "EPA",
+        "Óleo de peixe",
+        "MEG-3"
+      ]
+    },
+    {
+      "slug": "pais_saudaveis_v6",
+      "titulo": "Pais Saudáveis · plano integrado de 3 meses",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Enzimas digestivas",
+        "Betaína",
+        "DAO",
+        "N-acetilcisteína",
+        "PQQ",
+        "Curcumina",
+        "Glutationa",
+        "Quercetina",
+        "Polivitamínico"
+      ]
+    },
+    {
+      "slug": "pancreatite_cronica_v6",
+      "titulo": "Pancreatite crônica · dor, digestão e osso",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Dor"
+      ],
+      "especialidades": [
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Pregabalina",
+        "Selênio",
+        "Vitamina D3"
+      ]
+    },
+    {
+      "slug": "peg4000_pediatria",
+      "titulo": "Polietilenoglicol 4000 · constipação funcional na infância",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Polietilenoglicol 4000",
+        "PEG 4000",
+        "Macrogol"
+      ]
+    },
+    {
+      "slug": "pele_pernas_clareamento",
+      "titulo": "Pele das pernas · clareamento e hidratação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Hidroquinona",
+        "Ácido glicólico",
+        "Pinus pinaster",
+        "Oli-Ola",
+        "Hidroxitirosol",
+        "Coenzima Q10",
+        "Quercetina",
+        "Bromelina",
+        "Vitamina C",
+        "Vitamina E",
+        "Selênio",
+        "Morosil",
+        "Dimpless",
+        "Ureia",
+        "Ácido lático",
+        "Aveia coloidal"
+      ]
+    },
+    {
+      "slug": "pele_rosto_40mais",
+      "titulo": "Pele do rosto depois dos 40",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Estriol",
+        "Tretinoína",
+        "Niacinamida",
+        "Vitamina C",
+        "Ácido ascórbico"
+      ]
+    },
+    {
+      "slug": "peptistrong_v6",
+      "titulo": "PeptiStrong™ · hidrolisado de proteína da fava",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "PeptiStrong",
+        "Peptídeos de fava"
+      ]
+    },
+    {
+      "slug": "periodontite_adjuvante_v6",
+      "titulo": "Periodontite · adjuvantes à raspagem",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Odontologia"
+      ],
+      "ativos": [
+        "Doxiciclina",
+        "Melatonina",
+        "Vitamina C",
+        "Lactobacillus reuteri",
+        "Probiótico"
+      ]
+    },
+    {
+      "slug": "perioperatorio_ortopedico",
+      "titulo": "Cirurgia ortopédica · preparo e recuperação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Aminoácidos essenciais",
+        "Leucina",
+        "Vitamina C",
+        "Colágeno hidrolisado",
+        "Diclofenaco",
+        "Arnica",
+        "DMSO"
+      ]
+    },
+    {
+      "slug": "pos_procedimento_corporal_v6",
+      "titulo": "Recuperação Pós-Procedimento Corporal",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "Diosmina",
+        "Hesperidina",
+        "Fração flavonoica",
+        "Bromelina",
+        "Pinus pinaster",
+        "Pycnogenol"
+      ]
+    },
+    {
+      "slug": "pos_procedimento_intimo_v6",
+      "titulo": "Antes e depois do procedimento íntimo · tecido e cicatrização",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Lidocaína",
+        "Prilocaína",
+        "Ácido hialurônico",
+        "Centella asiatica",
+        "Dexpantenol",
+        "Calêndula"
+      ]
+    },
+    {
+      "slug": "prostatite_cronica_dor_pelvica_v6",
+      "titulo": "Prostatite crônica e dor pélvica crônica masculina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia"
+      ],
+      "ativos": [
+        "Extrato de pólen de centeio",
+        "Quercetina",
+        "Tansulosina"
+      ]
+    },
+    {
+      "slug": "prurido_drc_v6",
+      "titulo": "Prurido na doença renal crônica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Nefrologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Gabapentina",
+        "Capsaicina",
+        "Mentol",
+        "Ureia",
+        "D-pantenol",
+        "Cromoglicato de sódio"
+      ]
+    },
+    {
+      "slug": "queda_capilar_feminina_v6",
+      "titulo": "Alopecia de padrão feminino · queda capilar na mulher",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Minoxidil",
+        "Espironolactona",
+        "Finasterida"
+      ]
+    },
+    {
+      "slug": "queda_capilar_masculina_v6",
+      "titulo": "Alopecia androgenética masculina · bloqueio do DHT e minoxidil",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Finasterida",
+        "Dutasterida",
+        "Minoxidil"
+      ]
+    },
+    {
+      "slug": "reducose_v6",
+      "titulo": "Reducose® · extrato de folha de amoreira-branca",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Reducose",
+        "Amora-branca",
+        "Morus alba",
+        "Berberina"
       ]
     },
     {
@@ -141,6 +2422,24 @@
       "titulo": "Reset metabólico-hepático · esteatose com resistência à insulina",
       "protocolos": [
         "nafld_masld"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Berberina",
+        "Bergamota",
+        "Cynara cardunculus",
+        "Silimarina",
+        "Probiótico",
+        "Lactobacillus rhamnosus GG"
       ]
     },
     {
@@ -149,6 +2448,85 @@
       "protocolos": [
         "ri_pre_diabetes",
         "sindrome_metabolica"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Berberina",
+        "Psyllium",
+        "Canela",
+        "Zinco",
+        "Cromo",
+        "Mio-inositol",
+        "Taurina",
+        "Magnésio",
+        "Reducose"
+      ]
+    },
+    {
+      "slug": "ressecamento_vaginal_v6",
+      "titulo": "Ressecamento vaginal e dispareunia · mucosa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Ácido hialurônico",
+        "Vitamina E",
+        "Vitamina D3",
+        "Estriol",
+        "Lidocaína cloridrato"
+      ]
+    },
+    {
+      "slug": "resvitech_v6",
+      "titulo": "Resvitech™ · trans-resveratrol em micela",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Resvitech",
+        "Resveratrol"
+      ]
+    },
+    {
+      "slug": "rosacea_pele_sensivel",
+      "titulo": "Rosácea e pele sensível",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Oximetazolina",
+        "Ivermectina",
+        "Ácido azelaico",
+        "Azepur",
+        "Syndet"
       ]
     },
     {
@@ -156,6 +2534,285 @@
       "titulo": "Sarcopenia no idoso · massa, força e função",
       "protocolos": [
         "sarcopenia_idoso"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Geriatria",
+        "Nutrição",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Aminoácidos essenciais",
+        "L-leucina",
+        "L-histidina",
+        "Hidrolisado de proteína de fava (Vicia faba)",
+        "Creatina monoidratada",
+        "HMB cálcico",
+        "Testosterona"
+      ]
+    },
+    {
+      "slug": "saude_masculina_fitoterapicos_v6",
+      "titulo": "Saúde masculina · fitoterápicos por alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Maca",
+        "Tongkat ali",
+        "Tribulus terrestris",
+        "Mucuna pruriens",
+        "Ashwagandha"
+      ]
+    },
+    {
+      "slug": "saude_ocular_v6",
+      "titulo": "Saúde ocular · mácula, tela e olho seco",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde ocular",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Oftalmologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "LuzVision",
+        "Luteína",
+        "Zeaxantina",
+        "HydraVis",
+        "Crisântemo",
+        "Vitamina C",
+        "Vitamina E",
+        "Zinco",
+        "Cobre"
+      ]
+    },
+    {
+      "slug": "saude_sexual_masculina_vias_locais_v6",
+      "titulo": "Saúde sexual masculina · vias locais e associações",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia"
+      ],
+      "ativos": [
+        "Tadalafila",
+        "L-arginina",
+        "Cloridrato de ioimbina",
+        "Lidocaína",
+        "Prilocaína",
+        "Alprostadil",
+        "Papaverina",
+        "Fentolamina"
+      ]
+    },
+    {
+      "slug": "sglt2_ic_rim_v6",
+      "titulo": "Inibidores de SGLT2 · insuficiência cardíaca e doença renal crônica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Nefrologia"
+      ],
+      "ativos": [
+        "Dapagliflozina",
+        "Empagliflozina"
+      ]
+    },
+    {
+      "slug": "silk_peptide_27p_v6",
+      "titulo": "Silk Peptide 27P-α · peptídeo bioativo de seda",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Silk Peptide 27P-α (Activated Silk™ 27P-α · Fibroin Oligopeptide-3)"
+      ]
+    },
+    {
+      "slug": "silk_peptide_8a_v6",
+      "titulo": "Silk Peptide 8A-α · tom irregular e manchas difusas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Silk Peptide 8A-α (Activated Silk™ 8A-α · Fibroin Decapeptide-1)",
+        "Niacinamida"
+      ]
+    },
+    {
+      "slug": "sjogren_secura_v6",
+      "titulo": "Síndrome de Sjögren · boca e olho secos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde ocular",
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Oftalmologia",
+        "Dor e reumatologia",
+        "Odontologia"
+      ],
+      "ativos": [
+        "Pilocarpina",
+        "Cloridrato de pilocarpina",
+        "Ácido málico",
+        "Xilitol",
+        "Fluoreto de sódio",
+        "Gel de fluoreto de sódio 1,1%"
+      ]
+    },
+    {
+      "slug": "sono_estresse_integrado_v6",
+      "titulo": "Sono e estresse · protocolo integrado de dia e de noite",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Nutrologia",
+        "Ginecologia"
+      ],
+      "ativos": [
+        "Ashwagandha",
+        "Rhodiola",
+        "L-teanina",
+        "Valeriana",
+        "Maracujá",
+        "5-Hidroxitriptofano"
+      ]
+    },
+    {
+      "slug": "sop_v6",
+      "titulo": "Síndrome dos ovários policísticos · metabolismo, ciclo e androgênios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Mio-inositol",
+        "D-chiro-inositol",
+        "Colecalciferol",
+        "N-acetilcisteína",
+        "Coenzima Q10",
+        "Espironolactona"
+      ]
+    },
+    {
+      "slug": "suporte_oncologico_v6",
+      "titulo": "Suporte ao paciente em tratamento oncológico · intestino, sono e fígado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Oncologia",
+        "Multiespecialidade",
+        "Clínica geral",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Lactobacillus acidophilus",
+        "Lactobacillus rhamnosus",
+        "Bifidobacterium bifidum",
+        "Bifidobacterium lactis",
+        "L-glutamina",
+        "Melatonina",
+        "Silimarina",
+        "Gengibre"
+      ]
+    },
+    {
+      "slug": "tdah_pediatria",
+      "titulo": "TDAH na infância · atenção, comportamento e sono",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurodesenvolvimento",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Neurologia",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Fosfatidilserina",
+        "Açafrão",
+        "Magnésio",
+        "Vitamina D3",
+        "Melatonina",
+        "L-teanina",
+        "Ferro"
+      ]
+    },
+    {
+      "slug": "testosterona_transdermica_sublingual",
+      "titulo": "Testosterona · vias transdérmica e sublingual",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Testosterona",
+        "Ciclodextrina"
       ]
     },
     {
@@ -163,6 +2820,100 @@
       "titulo": "Tireoide · Hashimoto e hipotireoidismo subclínico",
       "protocolos": [
         "hashimoto_hipotireoidismo_subclinico"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Clínica geral",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Selênio",
+        "Vitamina D3",
+        "Mio-inositol",
+        "Ashwagandha"
+      ]
+    },
+    {
+      "slug": "tofacitinibe",
+      "titulo": "Tofacitinibe · Alopecia areata e vitiligo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Tofacitinibe"
+      ]
+    },
+    {
+      "slug": "tosse_cronica_refrataria_v6",
+      "titulo": "Tosse crônica · da via aérea ao reflexo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Otorrinolaringologia",
+        "Alergia e imunologia",
+        "Geriatria",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Lidocaína",
+        "Mentol",
+        "Levodropropizina",
+        "Montelucaste",
+        "Gabapentina",
+        "Amitriptilina"
+      ]
+    },
+    {
+      "slug": "tpm_tdpm_v6",
+      "titulo": "Síndrome pré-menstrual e transtorno disfórico · fase lútea",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Vitex",
+        "Vitamina B6",
+        "Magnésio quelado",
+        "Carbonato de cálcio",
+        "Açafrão",
+        "Fluoxetina"
+      ]
+    },
+    {
+      "slug": "transplante_capilar_v6",
+      "titulo": "Transplante capilar · antes e depois da cirurgia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Finasterida",
+        "Minoxidil",
+        "Ácido salicílico",
+        "Piroctona olamina"
       ]
     },
     {
@@ -170,6 +2921,129 @@
       "titulo": "Climatério · terapia hormonal",
       "protocolos": [
         "terapia_hormonal_menopausa"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Estradiol",
+        "Progesterona",
+        "Testosterona",
+        "Prasterona"
+      ]
+    },
+    {
+      "slug": "ubiqsome_v6",
+      "titulo": "Ubiqsome® · coenzima Q10 em fitossoma",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Ubiqsome",
+        "Coenzima Q10"
+      ]
+    },
+    {
+      "slug": "ulcera_venosa_adjuvante_v6",
+      "titulo": "Úlcera venosa · adjuvantes da cicatrização",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Angiologia e cirurgia vascular",
+        "Dermatologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Pentoxifilina",
+        "Diosmina",
+        "Hesperidina",
+        "Doxiciclina",
+        "Centella asiatica",
+        "Fenitoína",
+        "Ácido hialurônico",
+        "Calêndula",
+        "Alfa-bisabolol",
+        "Metronidazol",
+        "Óxido de zinco",
+        "Fomblin",
+        "Dexpantenol",
+        "Aveia coloidal"
+      ]
+    },
+    {
+      "slug": "urticaria_cronica_v6",
+      "titulo": "Urticária crônica espontânea · além da dose padrão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Alergia e imunologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cetirizina",
+        "Colecalciferol",
+        "Montelucaste",
+        "Famotidina",
+        "Doxepina"
+      ]
+    },
+    {
+      "slug": "vaginose_recorrente_v6",
+      "titulo": "Vaginose bacteriana recorrente · biofilme e microbiota",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Lactobacillus crispatus",
+        "Metronidazol",
+        "Ácido lático",
+        "Ácido bórico"
+      ]
+    },
+    {
+      "slug": "vitamina_b1",
+      "titulo": "Vitamina B1 · Tiamina, benfotiamina e sulbutiamina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Tiamina",
+        "Benfotiamina",
+        "Sulbutiamina"
       ]
     },
     {
@@ -177,6 +3051,64 @@
       "titulo": "Vitamina D · deficiência, osso e K2",
       "protocolos": [
         "vitamina_d_funcao_muscular"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral",
+        "Endocrinologia",
+        "Geriatria",
+        "Ginecologia e obstetrícia",
+        "Nefrologia"
+      ],
+      "ativos": [
+        "Vitamina D3",
+        "Vitamina K2"
+      ]
+    },
+    {
+      "slug": "vitamina_d3_k2_pediatria",
+      "titulo": "Vitamina D3 + K2 · prevenção e reposição na infância",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Vitamina D3",
+        "Colecalciferol",
+        "Vitamina K2",
+        "Menaquinona-7"
+      ]
+    },
+    {
+      "slug": "vulvodinia_v6",
+      "titulo": "Vulvodínia · dor vestibular",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Lidocaína",
+        "Amitriptilina",
+        "Gabapentina",
+        "Estradiol",
+        "Testosterona"
       ]
     }
   ]

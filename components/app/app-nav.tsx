@@ -20,6 +20,7 @@ const TELAS = {
   briefing: { label: "Briefing", href: "/briefing" },
   instrumento: { label: "Instrumental", href: "/instrumento" },
   biblioteca: { label: "Biblioteca", href: "/biblioteca" },
+  literatura: { label: "Literatura", href: "/literatura" },
   planos: { label: "Planos", href: "/planos" },
   cobranca: { label: "Cobrança", href: "/cobranca" },
   crm: { label: "CRM", href: "/crm" },
@@ -40,7 +41,7 @@ const DIRETO_INICIO = it("hoje");
 const DIRETO_FIM = it("modulos");
 
 const GRUPOS: { label: string; itens: Item[] }[] = [
-  { label: "Clínica", itens: (["pacientes", "agenda", "consulta", "exames", "proms", "material", "briefing", "instrumento", "biblioteca"] as AppTab[]).map(it) },
+  { label: "Clínica", itens: (["pacientes", "agenda", "consulta", "exames", "proms", "material", "briefing", "instrumento", "biblioteca", "literatura"] as AppTab[]).map(it) },
   { label: "Comercial", itens: (["planos", "cobranca"] as AppTab[]).map(it) },
   { label: "Jornada", itens: (["crm", "cadencias", "automacoes"] as AppTab[]).map(it) },
   { label: "Gestão", itens: (["dashboard", "relatorios", "metas"] as AppTab[]).map(it) },
