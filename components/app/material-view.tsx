@@ -5,6 +5,7 @@
  * + Aprovar (rascunho→aprovado) + Baixar PDF. Erro: mock + banner. A IA gera
  * rascunho; o médico aprova (invariante). Nunca preço/receita de farmácia (S.16.3). */
 import * as React from "react";
+import Link from "next/link";
 import { Card, CardBody, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { useAuth } from "@/components/app/auth";
@@ -213,7 +214,7 @@ export function MaterialView() {
                   {laminas.map((l) => (
                     <li key={l.slug}>
                       <a
-                        href={laminaPdf(l.slug)}
+                        href={laminaPdf(l)}
                         target="_blank"
                         rel="noopener"
                         className="block rounded-md px-2.5 py-2 text-[13px] text-text-2 transition-colors hover:bg-bg-2 hover:text-text-1"
@@ -226,6 +227,9 @@ export function MaterialView() {
                     <li className="text-[13px] text-text-3">Nenhuma lâmina para estes protocolos.</li>
                   )}
                 </ul>
+                <Link href="/literatura" className="mt-2 inline-block text-[13px] text-brand-300 hover:text-brand-400">
+                  Ver toda a literatura →
+                </Link>
               </CardBody>
             </>
           )}

@@ -322,6 +322,7 @@ export const MODULES: PersanaModule[] = [
     entregue: [
       "Branding clínica + override por médico (resolve_branding)",
       "Gerar → compliance (termos proibidos) → aprovar → render com identidade",
+      "Aba Literatura: toda lâmina liberada (com ou sem protocolo), filtro por especialidade/área + busca por ativo",
     ],
     faltas: ["Render PDF (hoje devolve JSON + branding)", "UI no Persana"],
     frontPersana: "nenhum",
