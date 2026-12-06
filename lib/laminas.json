@@ -154,6 +154,52 @@
       ]
     },
     {
+      "slug": "antiaging_v6",
+      "titulo": "Fotoenvelhecimento facial · retinoide e coadjuvantes",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Ginecologia e obstetrícia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Tretinoína",
+        "Retinol",
+        "Niacinamida",
+        "Colágeno hidrolisado"
+      ]
+    },
+    {
+      "slug": "artrose_capsula_articular_v6",
+      "titulo": "Artrose · cápsula articular",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Colágeno tipo II",
+        "UC-II",
+        "MSM",
+        "Cúrcuma",
+        "Curcumina",
+        "Piperina",
+        "PEA",
+        "Palmitoiletanolamida",
+        "Canabidiol"
+      ]
+    },
+    {
       "slug": "ativacao_mitocondrial",
       "titulo": "Ativação mitocondrial · fadiga, neuropatia e força",
       "protocolos": [],
@@ -261,6 +307,24 @@
       "ativos": [
         "Capilia Longa",
         "Cúrcuma"
+      ]
+    },
+    {
+      "slug": "capsaicina_topica_artrose_v6",
+      "titulo": "Capsaicina tópica · artrose",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Capsaicina",
+        "Capsicum"
       ]
     },
     {
@@ -701,6 +765,25 @@
         "Coenzima Q10",
         "CoQ10",
         "Ubiquinona"
+      ]
+    },
+    {
+      "slug": "coq10_formas_v6",
+      "titulo": "Coenzima Q10 · usos clínicos com evidência e a forma de cada um",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Coenzima Q10",
+        "Lipossomas de coenzima Q10"
       ]
     },
     {
@@ -1255,6 +1338,26 @@
       ]
     },
     {
+      "slug": "fibromialgia_v6",
+      "titulo": "Fibromialgia · dor central, sono e energia em três fórmulas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Palmitoiletanolamida",
+        "Acetil-L-carnitina",
+        "Coenzima Q10",
+        "Melatonina",
+        "Citrato de magnésio"
+      ]
+    },
+    {
       "slug": "figado_masld",
       "titulo": "Esteatose metabólica (MASLD/MASH) · fígado",
       "protocolos": [
@@ -1415,6 +1518,26 @@
       ]
     },
     {
+      "slug": "hepatoprotetores_transaminases_v6",
+      "titulo": "Transaminases elevadas · hepatoprotetores com evidência",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Fosfatidilcolina",
+        "N-acetilcisteína",
+        "Ademetionina",
+        "SAMe",
+        "L-ornitina-L-aspartato"
+      ]
+    },
+    {
       "slug": "hipertensao_pulmonar_sildenafila_v6",
       "titulo": "Hipertensão arterial pulmonar · inibidores da PDE5",
       "protocolos": [],
@@ -1430,6 +1553,26 @@
       "ativos": [
         "Sildenafila",
         "Tadalafila"
+      ]
+    },
+    {
+      "slug": "hipotensao_ortostatica_idoso_v6",
+      "titulo": "Hipotensão ortostática no idoso · quedas e fludrocortisona em dose baixa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Cardiologia",
+        "Neurologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Fludrocortisona"
       ]
     },
     {
@@ -1449,6 +1592,26 @@
         "Arnica",
         "Arnica montana",
         "Polypodium leucotomos"
+      ]
+    },
+    {
+      "slug": "homocisteina_cardio_v6",
+      "titulo": "Homocisteína no paciente cardiovascular · AVC, MTHFR e betaína",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "L-metilfolato",
+        "Metilcobalamina",
+        "Riboflavina",
+        "Betaína"
       ]
     },
     {
@@ -1507,6 +1670,28 @@
         "L-carnitina",
         "D-ribose",
         "Magnésio"
+      ]
+    },
+    {
+      "slug": "imuno_forte_v6",
+      "titulo": "Imuno Forte Complex · sachê efervescente",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Vitamina C",
+        "Zinco quelado",
+        "Echinacea purpurea",
+        "Própolis verde",
+        "Picnogenol",
+        "Timomodulina",
+        "Metilcobalamina"
       ]
     },
     {
@@ -1603,6 +1788,25 @@
       ],
       "ativos": [
         "Iodo"
+      ]
+    },
+    {
+      "slug": "irrigacao_nasal_budesonida_v6",
+      "titulo": "Rinossinusite crônica · irrigação nasal de alto volume com budesonida",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Otorrinolaringologia",
+        "Alergia e imunologia"
+      ],
+      "ativos": [
+        "Budesonida",
+        "Cloreto de sódio",
+        "Bicarbonato de sódio",
+        "Xilitol"
       ]
     },
     {
@@ -1939,6 +2143,42 @@
       ]
     },
     {
+      "slug": "maxsolve_v6",
+      "titulo": "MaxSolve™ · coenzima Q10 em nanoemulsão, em gotas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "MaxSolve™"
+      ]
+    },
+    {
+      "slug": "melasma_v6",
+      "titulo": "Melasma facial · ataque e manutenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Cisteamina",
+        "Ácido tranexâmico",
+        "Niacinamida",
+        "Ácido azelaico"
+      ]
+    },
+    {
       "slug": "metilacao_homocisteina",
       "titulo": "Homocisteína elevada · metilação",
       "protocolos": [],
@@ -1957,6 +2197,66 @@
         "Metilfolato",
         "Metilcobalamina",
         "Ácido fólico"
+      ]
+    },
+    {
+      "slug": "minerais_quelados_v6",
+      "titulo": "Minerais quelados · o que anda junto e o que anda separado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Zinco bisglicinato",
+        "Cobre quelado",
+        "Selênio levedura",
+        "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "minerais_traco_v6",
+      "titulo": "Minerais traço · o que cada um tem de evidência",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Zinco carnosina",
+        "Cálcio citrato malato",
+        "Iodeto de potássio",
+        "Colecalciferol",
+        "Menaquinona-7",
+        "Boro",
+        "Silício",
+        "Manganês",
+        "Molibdênio",
+        "Vanádio"
+      ]
+    },
+    {
+      "slug": "mitburn_v6",
+      "titulo": "Mitburn® · ácido oleanólico no pré-diabetes",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Mitburn®"
       ]
     },
     {
@@ -2047,6 +2347,50 @@
       ]
     },
     {
+      "slug": "obesidade_nutraceuticos_v6",
+      "titulo": "Obesidade · nutracêuticos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Faseolamina",
+        "Phaseolus vulgaris",
+        "Okralin",
+        "Akkermat",
+        "Capsaicina",
+        "Morosil"
+      ]
+    },
+    {
+      "slug": "obesidade_v6",
+      "titulo": "Obesidade · tratamento oral",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Naltrexona",
+        "Bupropiona",
+        "Orlistate",
+        "Metformina"
+      ]
+    },
+    {
       "slug": "okralin_v6",
       "titulo": "Okralin™ · fibra do fruto do quiabo",
       "protocolos": [],
@@ -2107,6 +2451,48 @@
       ]
     },
     {
+      "slug": "osteoporose_v6",
+      "titulo": "Osteoporose · fratura e base mineral",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Endocrinologia",
+        "Geriatria",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Alendronato",
+        "Cálcio elementar",
+        "Colecalciferol",
+        "Menaquinona-7",
+        "Genisteína"
+      ]
+    },
+    {
+      "slug": "otite_externa_v6",
+      "titulo": "Otite externa · gotas otológicas manipuladas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Otorrinolaringologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Ácido acético",
+        "Dexametasona",
+        "Ciprofloxacino",
+        "Clotrimazol"
+      ]
+    },
+    {
       "slug": "pais_saudaveis_v6",
       "titulo": "Pais Saudáveis · plano integrado de 3 meses",
       "protocolos": [],
@@ -2150,6 +2536,28 @@
       ]
     },
     {
+      "slug": "peeling_consultorio_v6",
+      "titulo": "Peelings de consultório · um ácido por alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Cirurgia plástica"
+      ],
+      "ativos": [
+        "Ácido salicílico",
+        "Ácido mandélico",
+        "Resorcina",
+        "Ácido láctico",
+        "Tretinoína",
+        "Ácido tricloroacético"
+      ]
+    },
+    {
       "slug": "peg4000_pediatria",
       "titulo": "Polietilenoglicol 4000 · constipação funcional na infância",
       "protocolos": [],
@@ -2165,6 +2573,27 @@
         "Polietilenoglicol 4000",
         "PEG 4000",
         "Macrogol"
+      ]
+    },
+    {
+      "slug": "pele_idoso_v6",
+      "titulo": "Pele do idoso · pele seca, coceira e lesão por fricção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Dermatologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Ureia",
+        "Ceramida III",
+        "Ceramidas",
+        "Óleo de semente de uva"
       ]
     },
     {
@@ -2510,6 +2939,27 @@
       ]
     },
     {
+      "slug": "rinite_alergica_v6",
+      "titulo": "Rinite alérgica · suporte oral adjuvante ao corticoide nasal",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Otorrinolaringologia",
+        "Alergia e imunologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Lactobacillus paracasei",
+        "Bifidobacterium longum",
+        "Bifidobacterium lactis",
+        "Quercetina",
+        "Spirulina"
+      ]
+    },
+    {
       "slug": "rosacea_pele_sensivel",
       "titulo": "Rosácea e pele sensível",
       "protocolos": [],
@@ -2527,6 +2977,27 @@
         "Ácido azelaico",
         "Azepur",
         "Syndet"
+      ]
+    },
+    {
+      "slug": "saffron_extrato_v6",
+      "titulo": "Açafrão · extrato padronizado de estigma",
+      "protocolos": [
+        "depressao_acafrao"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Neurologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Açafrão"
       ]
     },
     {
@@ -2623,6 +3094,27 @@
         "Alprostadil",
         "Papaverina",
         "Fentolamina"
+      ]
+    },
+    {
+      "slug": "selenio_coq10_idoso_v6",
+      "titulo": "Selênio + coenzima Q10 no idoso · coração, rim e estatina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Selênio",
+        "Coenzima Q10",
+        "Ubiquinona",
+        "Coenzima Q10 fitossomada"
       ]
     },
     {
@@ -2853,6 +3345,28 @@
       ]
     },
     {
+      "slug": "tontura_vestibular_v6",
+      "titulo": "Tontura e vertigem de origem vestibular · triagem, sintomático e profilaxia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Otorrinolaringologia",
+        "Neurologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cinarizina",
+        "Dimenhidrinato",
+        "Flunarizina",
+        "Riboflavina"
+      ]
+    },
+    {
       "slug": "tosse_cronica_refrataria_v6",
       "titulo": "Tosse crônica · da via aérea ao reflexo",
       "protocolos": [],
@@ -2987,6 +3501,27 @@
       ]
     },
     {
+      "slug": "urolitina_a_v6",
+      "titulo": "Urolitina A · mitofagia e função muscular",
+      "protocolos": [
+        "longevidade_metabolica",
+        "sarcopenia_idoso"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Urolitina A"
+      ]
+    },
+    {
       "slug": "urticaria_cronica_v6",
       "titulo": "Urticária crônica espontânea · além da dose padrão",
       "protocolos": [],
@@ -3024,6 +3559,71 @@
         "Metronidazol",
         "Ácido lático",
         "Ácido bórico"
+      ]
+    },
+    {
+      "slug": "vazguard_v6",
+      "titulo": "Vazguard® · bergamota fitossomada no risco cardiometabólico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Vazguard",
+        "Bergamota"
+      ]
+    },
+    {
+      "slug": "verrugas_peeling_v6",
+      "titulo": "Queratose actínica e verrugas · campo e lesão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Medicina de família",
+        "Geriatria",
+        "Podologia"
+      ],
+      "ativos": [
+        "Fluoracila",
+        "Ácido salicílico",
+        "Dimetilsulfóxido"
+      ]
+    },
+    {
+      "slug": "vita_gold_v6",
+      "titulo": "Vita Gold · complementação micronutricional",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Colecalciferol",
+        "Metilcobalamina",
+        "Riboflavina",
+        "Piridoxal-5-fosfato",
+        "Vitamina C",
+        "Vitamina A",
+        "Magnésio dimalato",
+        "Zinco",
+        "Manganês",
+        "Selênio quelado",
+        "Cromo"
       ]
     },
     {
@@ -3109,6 +3709,40 @@
         "Gabapentina",
         "Estradiol",
         "Testosterona"
+      ]
+    },
+    {
+      "slug": "xilitol_otite_pediatria_v6",
+      "titulo": "Otite média aguda na infância · prevenção com xilitol",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Otorrinolaringologia",
+        "Pediatria"
+      ],
+      "ativos": [
+        "Xilitol"
+      ]
+    },
+    {
+      "slug": "zumbido_v6",
+      "titulo": "Zumbido crônico · triagem e reposição de B12",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Otorrinolaringologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Cianocobalamina",
+        "Vitamina B12"
       ]
     }
   ]
