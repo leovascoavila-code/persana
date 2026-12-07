@@ -772,7 +772,8 @@
       "ativos": [
         "Ureia",
         "Dexpantenol",
-        "Gel de silicone"
+        "Gel de silicone",
+        "Clobetasol"
       ]
     },
     {
@@ -3287,6 +3288,134 @@
         "NADH",
         "PQQ",
         "Ácido málico"
+      ]
+    },
+    {
+      "slug": "pediatria_baixo_crescimento_v6",
+      "titulo": "Baixo crescimento na infância · corrigir o que limita a estatura",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Zinco",
+        "Colecalciferol (vitamina D3)",
+        "Ferro (Lipofer)",
+        "Vitamina A",
+        "L-arginina",
+        "L-lisina",
+        "L-glutamina",
+        "L-ornitina"
+      ]
+    },
+    {
+      "slug": "pediatria_colesterol_v6",
+      "titulo": "Colesterol na infância · psyllium como fibra viscosa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Clínica geral",
+        "Endocrinologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "pediatria_coq10_zinco_d_b12_v6",
+      "titulo": "Pediatria · CoQ10, zinco, vitamina D3 e B12",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Coenzima Q10",
+        "Zinco",
+        "Vitamina D3",
+        "Vitamina B12"
+      ]
+    },
+    {
+      "slug": "pediatria_crescimento_apetite_v6",
+      "titulo": "Apetite, crescimento e imunidade · 6 a 12 anos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Nutrologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Buclizina",
+        "Zinco quelado",
+        "Vitamina C",
+        "L-arginina",
+        "L-tirosina",
+        "Complexo B"
+      ]
+    },
+    {
+      "slug": "pediatria_micronutrientes_v6",
+      "titulo": "Micronutrientes na infância · ferro, zinco e vitaminas em xarope",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Ferro quelado",
+        "Zinco quelado",
+        "Magnésio quelado",
+        "Cálcio quelado",
+        "Vitamina C",
+        "Vitamina A",
+        "Vitamina D3",
+        "Riboflavina",
+        "Metilcobalamina",
+        "L-teanina"
+      ]
+    },
+    {
+      "slug": "pediatria_pele_bebe_v6",
+      "titulo": "Pele do bebê · área das fraldas e loção calmante",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Óxido de zinco",
+        "D-pantenol",
+        "Aveia coloidal",
+        "Vitamina A",
+        "Vitamina E"
       ]
     },
     {
