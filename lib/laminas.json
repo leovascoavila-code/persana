@@ -302,6 +302,28 @@
       ]
     },
     {
+      "slug": "azul_metileno_v6",
+      "titulo": "Azul de metileno · quatro frentes de atuação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde bucal",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Oncologia",
+        "Odontologia",
+        "Dermatologia",
+        "Podologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Azul de metileno"
+      ]
+    },
+    {
       "slug": "baricitinibe",
       "titulo": "Baricitinibe · Alopecia areata grave e dermatite atópica",
       "protocolos": [],
