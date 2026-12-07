@@ -413,6 +413,26 @@
       ]
     },
     {
+      "slug": "biest_testosterona_v6",
+      "titulo": "Biest e testosterona transdérmicos · climatério com segurança",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Estradiol",
+        "Estriol",
+        "Testosterona",
+        "Progesterona micronizada"
+      ]
+    },
+    {
       "slug": "blefarite_demodex_v6",
       "titulo": "Blefarite · Demodex e glândula de Meibômio",
       "protocolos": [],
@@ -900,6 +920,25 @@
       ]
     },
     {
+      "slug": "constipacao_cronica_adulto_v6",
+      "titulo": "Constipação crônica do adulto · macrogol, fibra, magnésio e sene",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Macrogol 4000",
+        "Psyllium",
+        "Óxido de magnésio",
+        "Senna alexandrina, extrato seco"
+      ]
+    },
+    {
       "slug": "constipacao_opioide_v6",
       "titulo": "Constipação por opioide · laxativo do primeiro ao último dia",
       "protocolos": [],
@@ -1272,6 +1311,25 @@
       ]
     },
     {
+      "slug": "diarreia_cronica_urgencia_v6",
+      "titulo": "Diarreia crônica e urgência fecal · fibra, freio, urgência e bile",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Psyllium",
+        "Loperamida",
+        "Ondansetrona",
+        "Colestiramina"
+      ]
+    },
+    {
       "slug": "disfuncao_eretil_ejaculacao_precoce_v6",
       "titulo": "Disfunção erétil e ejaculação precoce",
       "protocolos": [],
@@ -1308,6 +1366,28 @@
         "Ômega-3",
         "Vitamina E",
         "Vitamina B1"
+      ]
+    },
+    {
+      "slug": "doenca_hemorroidaria_v6",
+      "titulo": "Doença hemorroidária · crise, manutenção e trombose externa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Diosmina",
+        "Hesperidina",
+        "Aesculus hippocastanum",
+        "Psyllium",
+        "Nifedipina",
+        "Lidocaína",
+        "Phyto Poma"
       ]
     },
     {
@@ -1576,6 +1656,25 @@
       ]
     },
     {
+      "slug": "enxaqueca_combinada_v6",
+      "titulo": "Enxaqueca · profilaxia combinada em dose baixa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Nortriptilina",
+        "Flunarizina",
+        "Tizanidina",
+        "Atenolol"
+      ]
+    },
+    {
       "slug": "enxaqueca_profilaxia_v6",
       "titulo": "Enxaqueca · prevenção das crises",
       "protocolos": [],
@@ -1617,6 +1716,24 @@
         "Eriomin",
         "Eriocitrina",
         "Reducose"
+      ]
+    },
+    {
+      "slug": "estatina_ezetimiba_v6",
+      "titulo": "Estatina + ezetimiba · LDL na meta com dose sob medida",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Rosuvastatina",
+        "Ezetimiba"
       ]
     },
     {
@@ -1763,6 +1880,29 @@
       ]
     },
     {
+      "slug": "fissura_anal_v6",
+      "titulo": "Fissura anal · associações tópicas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Nifedipina",
+        "Lidocaína",
+        "Aloe vera",
+        "Dexpantenol",
+        "Reallagen® GHK-Cu",
+        "Phyto Poma",
+        "Diltiazem",
+        "Metronidazol"
+      ]
+    },
+    {
       "slug": "formas_disfagia_idoso",
       "titulo": "Formas farmacêuticas no idoso com disfagia",
       "protocolos": [],
@@ -1780,6 +1920,22 @@
         "Colecalciferol",
         "Vitamina D3",
         "Inulina"
+      ]
+    },
+    {
+      "slug": "fotoprotecao_oral_v6",
+      "titulo": "Fotoproteção oral · Polypodium leucotomos e extrato de pinheiro-marítimo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Polypodium leucotomos",
+        "Pinus pinaster"
       ]
     },
     {
@@ -2169,6 +2325,24 @@
         "Hesperidina",
         "Aesculus hippocastanum",
         "Centella asiatica"
+      ]
+    },
+    {
+      "slug": "interacoes_cardio_fitoterapicos",
+      "titulo": "Fitoterápicos no paciente cardiopata · interações com digoxina, varfarina e estatinas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Açafrão",
+        "Óleo essencial de lavanda",
+        "Magnésio quelado"
       ]
     },
     {
@@ -2661,7 +2835,8 @@
         "Cisteamina",
         "Ácido tranexâmico",
         "Niacinamida",
-        "Ácido azelaico"
+        "Ácido azelaico",
+        "Clobetasol"
       ]
     },
     {
@@ -2872,6 +3047,25 @@
       ]
     },
     {
+      "slug": "novidade_sop_inositol_v6",
+      "titulo": "Inositol na SOP · novidade em pesquisa: ensaio de três doses",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Mio-inositol",
+        "D-chiro-inositol",
+        "Colecalciferol"
+      ]
+    },
+    {
       "slug": "obesidade_nutraceuticos_v6",
       "titulo": "Obesidade · nutracêuticos",
       "protocolos": [],
@@ -2949,6 +3143,22 @@
       ],
       "ativos": [
         "Óleo ozonizado"
+      ]
+    },
+    {
+      "slug": "omega3_cardio_v6",
+      "titulo": "Ômega-3 no paciente cardiovascular · triglicerídeos, insuficiência cardíaca e pressão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ômega-3 concentrado 50/20"
       ]
     },
     {
@@ -3058,6 +3268,25 @@
         "Pregabalina",
         "Selênio",
         "Vitamina D3"
+      ]
+    },
+    {
+      "slug": "pastilha_mitocondrial_v6",
+      "titulo": "Pastilha Mitocondrial · CoQ10, NADH, PQQ e ácido málico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Ubiqsome®",
+        "NADH",
+        "PQQ",
+        "Ácido málico"
       ]
     },
     {
@@ -3254,6 +3483,28 @@
       ]
     },
     {
+      "slug": "pos_hemorroidectomia_v6",
+      "titulo": "Pós-hemorroidectomia · dor, ferida e evacuação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Metronidazol",
+        "Sucralfato",
+        "Aloe vera",
+        "Dexpantenol",
+        "Nanofactor® bFGF",
+        "Phyto Poma",
+        "Diltiazem",
+        "Diosmina"
+      ]
+    },
+    {
       "slug": "pos_procedimento_corporal_v6",
       "titulo": "Recuperação Pós-Procedimento Corporal",
       "protocolos": [],
@@ -3322,6 +3573,24 @@
       ]
     },
     {
+      "slug": "proctite_actinica_v6",
+      "titulo": "Proctite actínica crônica · sangramento, diarreia e sintomas tardios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Oncologia"
+      ],
+      "ativos": [
+        "Sucralfato",
+        "Metronidazol",
+        "Palmitato de retinol"
+      ]
+    },
+    {
       "slug": "profilaxia_herpes_v6",
       "titulo": "Profilaxia de herpes · procedimentos na face",
       "protocolos": [],
@@ -3359,6 +3628,29 @@
         "Extrato de pólen de centeio",
         "Quercetina",
         "Tansulosina"
+      ]
+    },
+    {
+      "slug": "prurido_anal_v6",
+      "titulo": "Prurido anal crônico · capsaicina, corticoide curto e tacrolimo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Capsaicina",
+        "Hidrocortisona",
+        "Aveia coloidal",
+        "Alfa-bisabolol",
+        "Tacrolimo",
+        "Ceramidas em lipossomas",
+        "Pro Barrier Repair®"
       ]
     },
     {
@@ -4019,6 +4311,41 @@
         "Melatonina",
         "Silimarina",
         "Gengibre"
+      ]
+    },
+    {
+      "slug": "t4_t3_hipotireoidismo_v6",
+      "titulo": "Hipotireoidismo · T4 + T3 para quem segue com sintomas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Liotironina",
+        "Liotironina de liberação lenta"
+      ]
+    },
+    {
+      "slug": "tdah_adulto_v6",
+      "titulo": "TDAH no adulto · titulação fina e alternativas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Lisdexanfetamina",
+        "Bupropiona",
+        "Melatonina"
       ]
     },
     {
