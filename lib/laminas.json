@@ -617,6 +617,26 @@
       ]
     },
     {
+      "slug": "cefaleia_tensional_v6",
+      "titulo": "Cefaleia tensional crônica · prevenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Dor"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral",
+        "Dor e reumatologia"
+      ],
+      "ativos": [
+        "Amitriptilina",
+        "Tizanidina",
+        "Mirtazapina"
+      ]
+    },
+    {
       "slug": "cessacao_tabagismo_v6",
       "titulo": "Cessação do tabagismo · farmacoterapia oral",
       "protocolos": [],
@@ -904,6 +924,27 @@
       "ativos": [
         "Coenzima Q10",
         "Lipossomas de coenzima Q10"
+      ]
+    },
+    {
+      "slug": "creatina_alem_do_treino_v6",
+      "titulo": "Creatina além do treino · mulher, cérebro e rim",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Ginecologia e obstetrícia",
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Clonapure",
+        "Creatina"
       ]
     },
     {
