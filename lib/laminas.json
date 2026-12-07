@@ -1630,6 +1630,22 @@
       ]
     },
     {
+      "slug": "gestrinona",
+      "titulo": "Endometriose e mioma uterino · gestrinona",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Gestrinona"
+      ]
+    },
+    {
       "slug": "glaucoma_neuroprotecao_v6",
       "titulo": "Glaucoma · suporte à célula ganglionar",
       "protocolos": [],
