@@ -31,6 +31,29 @@
   },
   "laminas": [
     {
+      "slug": "acne_v6",
+      "titulo": "Acne vulgar · hormonal e tópica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Espironolactona",
+        "Flutamida",
+        "Adapaleno",
+        "Peróxido de benzoíla",
+        "Clindamicina (fosfato)"
+      ]
+    },
+    {
       "slug": "actrisave_v6",
       "titulo": "Actrisave™ · arroz negro e flor de figo-da-índia",
       "protocolos": [],
@@ -175,6 +198,26 @@
       ]
     },
     {
+      "slug": "antidoping_atleta_v6",
+      "titulo": "Atleta federado · o que a fórmula não pode levar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Endocrinologia",
+        "Dermatologia",
+        "Ginecologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Creatina (Clonapure®)",
+        "Cafeína anidra"
+      ]
+    },
+    {
       "slug": "artrose_capsula_articular_v6",
       "titulo": "Artrose · cápsula articular",
       "protocolos": [],
@@ -223,6 +266,64 @@
       ]
     },
     {
+      "slug": "atleta_endurance_v6",
+      "titulo": "Atleta de endurance · tamponamento e prova longa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Beta-alanina",
+        "Bicarbonato de sódio",
+        "Cafeína"
+      ]
+    },
+    {
+      "slug": "azepur99_v6",
+      "titulo": "Ácido azelaico · pele e couro cabeludo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido azelaico (Azepur99®)"
+      ]
+    },
+    {
+      "slug": "azul_metileno_v6",
+      "titulo": "Azul de metileno · quatro frentes de atuação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde bucal",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Oncologia",
+        "Odontologia",
+        "Dermatologia",
+        "Podologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Azul de metileno"
+      ]
+    },
+    {
       "slug": "baricitinibe",
       "titulo": "Baricitinibe · Alopecia areata grave e dermatite atópica",
       "protocolos": [],
@@ -254,6 +355,25 @@
         "Beta-Viteit",
         "Beta-glucana",
         "Glucana"
+      ]
+    },
+    {
+      "slug": "blefarite_demodex_v6",
+      "titulo": "Blefarite · Demodex e glândula de Meibômio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde ocular"
+      ],
+      "especialidades": [
+        "Oftalmologia"
+      ],
+      "ativos": [
+        "Ivermectina",
+        "Metronidazol",
+        "Doxiciclina",
+        "Terpinen-4-ol",
+        "Ácido hialurônico"
       ]
     },
     {
@@ -494,6 +614,26 @@
       ],
       "ativos": [
         "Canabidiol"
+      ]
+    },
+    {
+      "slug": "cefaleia_tensional_v6",
+      "titulo": "Cefaleia tensional crônica · prevenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Dor"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral",
+        "Dor e reumatologia"
+      ],
+      "ativos": [
+        "Amitriptilina",
+        "Tizanidina",
+        "Mirtazapina"
       ]
     },
     {
@@ -787,6 +927,27 @@
       ]
     },
     {
+      "slug": "creatina_alem_do_treino_v6",
+      "titulo": "Creatina além do treino · mulher, cérebro e rim",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Ginecologia e obstetrícia",
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Clonapure",
+        "Creatina"
+      ]
+    },
+    {
       "slug": "crominex_v6",
       "titulo": "Crominex® 3+ · cromo trivalente com amla",
       "protocolos": [],
@@ -886,6 +1047,34 @@
         "Castanha-da-índia",
         "Centella asiatica",
         "Ruscus aculeatus"
+      ]
+    },
+    {
+      "slug": "desempenho_cognitivo_v6",
+      "titulo": "Desempenho cognitivo · foco, memória, fadiga mental e privação de sono no adulto saudável",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cafeína",
+        "L-teanina",
+        "Alfa-GPC",
+        "Bacopa",
+        "Fosfatidilserina",
+        "Citicolina",
+        "Ginkgo",
+        "Ginseng",
+        "Creatina",
+        "Magnésio treonato",
+        "L-tirosina"
       ]
     },
     {
@@ -1036,6 +1225,26 @@
         "PEA",
         "Palmitoiletanolamida",
         "Canabidiol"
+      ]
+    },
+    {
+      "slug": "dor_inflamacao_cronica_v6",
+      "titulo": "Dor e inflamação crônica · suporte sistêmico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cúrcuma",
+        "Ômega-3",
+        "Bromelina",
+        "PEA",
+        "Palmitoiletanolamida"
       ]
     },
     {
@@ -1195,6 +1404,25 @@
         "Goma acácia",
         "Zinco",
         "Lactobacillus rhamnosus"
+      ]
+    },
+    {
+      "slug": "elibrya_oral_v6",
+      "titulo": "Elibrya™ oral · Anacyclus pyrethrum",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Elibrya",
+        "Anacyclus pyrethrum"
       ]
     },
     {
@@ -1753,6 +1981,30 @@
       ]
     },
     {
+      "slug": "intestino_digestao_flora_v6",
+      "titulo": "Intestino · digestão, flora e barreira",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Betaína",
+        "Silimarina",
+        "Pancreatina",
+        "Berberina",
+        "L-glutamina",
+        "Psyllium",
+        "Colostro bovino",
+        "Enzimas digestivas"
+      ]
+    },
+    {
       "slug": "intolerancia_histamina",
       "titulo": "Intolerância à histamina · DAO antes da refeição",
       "protocolos": [],
@@ -1881,6 +2133,29 @@
       ],
       "ativos": [
         "Naltrexona"
+      ]
+    },
+    {
+      "slug": "libido_feminina_v6",
+      "titulo": "Desejo sexual feminino · abordagem central, androgênica e local",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Flibanserina",
+        "Damilib",
+        "Turnera diffusa",
+        "Feno-grego",
+        "Elibrya",
+        "Anacyclus pyrethrum",
+        "Jam Senses",
+        "Ácido hialurônico"
       ]
     },
     {
@@ -2751,6 +3026,32 @@
       ]
     },
     {
+      "slug": "pre_pos_treino_v6",
+      "titulo": "Pré e pós-treino · treino leve × treino pesado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cafeína",
+        "L-teanina",
+        "Taurina",
+        "Rhodiola",
+        "Beterraba",
+        "Cordyceps",
+        "Beta-alanina",
+        "Arginina",
+        "Creatina",
+        "Tadalafila"
+      ]
+    },
+    {
       "slug": "prostatite_cronica_dor_pelvica_v6",
       "titulo": "Prostatite crônica e dor pélvica crônica masculina",
       "protocolos": [],
@@ -2790,6 +3091,27 @@
       ]
     },
     {
+      "slug": "psoriase_alem_corticoide_v6",
+      "titulo": "Psoríase · além do corticoide",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Roflumilaste",
+        "Capsaicina",
+        "Tofacitinibe (citrato)",
+        "Psodermax",
+        "Modukine"
+      ]
+    },
+    {
       "slug": "queda_capilar_feminina_v6",
       "titulo": "Alopecia de padrão feminino · queda capilar na mulher",
       "protocolos": [],
@@ -2823,6 +3145,26 @@
         "Finasterida",
         "Dutasterida",
         "Minoxidil"
+      ]
+    },
+    {
+      "slug": "recuperacao_doms_v6",
+      "titulo": "Recuperação entre sessões · dor muscular tardia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cereja ácida (Cherrypure®)",
+        "Cúrcuma (curcuminoides)",
+        "Piperina"
       ]
     },
     {
@@ -2936,6 +3278,32 @@
       "ativos": [
         "Resvitech",
         "Resveratrol"
+      ]
+    },
+    {
+      "slug": "retencao_liquido_v6",
+      "titulo": "Retenção de líquido · a causa escolhe a fórmula",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Nutrologia",
+        "Clínica geral",
+        "Medicina de família",
+        "Angiologia e cirurgia vascular",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Diosmina micronizada",
+        "Hesperidina",
+        "Aesculus hippocastanum",
+        "Equisetum arvense",
+        "Magnésio",
+        "Piridoxina"
       ]
     },
     {
@@ -3118,6 +3486,23 @@
       ]
     },
     {
+      "slug": "serratiopeptidase_v6",
+      "titulo": "Serratiopeptidase · enzima proteolítica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal",
+        "Dor"
+      ],
+      "especialidades": [
+        "Odontologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Serratiopeptidase"
+      ]
+    },
+    {
       "slug": "sglt2_ic_rim_v6",
       "titulo": "Inibidores de SGLT2 · insuficiência cardíaca e doença renal crônica",
       "protocolos": [],
@@ -3217,6 +3602,24 @@
       ]
     },
     {
+      "slug": "sono_viagem_atleta_v6",
+      "titulo": "Atleta em viagem · dormir antes da prova e acertar o relógio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Medicina do esporte",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Melatonina"
+      ]
+    },
+    {
       "slug": "sop_v6",
       "titulo": "Síndrome dos ovários policísticos · metabolismo, ciclo e androgênios",
       "protocolos": [],
@@ -3286,6 +3689,26 @@
         "Melatonina",
         "L-teanina",
         "Ferro"
+      ]
+    },
+    {
+      "slug": "tendinopatia_v6",
+      "titulo": "Tendinopatia crônica · o que somar ao programa de carga",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Colágeno hidrolisado",
+        "Gelatina",
+        "Vitamina C",
+        "Diclofenaco"
       ]
     },
     {
@@ -3448,6 +3871,23 @@
         "Progesterona",
         "Testosterona",
         "Prasterona"
+      ]
+    },
+    {
+      "slug": "tudca_v6",
+      "titulo": "TUDCA · ácido tauroursodesoxicólico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "TUDCA",
+        "Ácido tauroursodesoxicólico"
       ]
     },
     {
@@ -3689,6 +4129,27 @@
         "Colecalciferol",
         "Vitamina K2",
         "Menaquinona-7"
+      ]
+    },
+    {
+      "slug": "vitiligo_v6",
+      "titulo": "Vitiligo · face, corpo e doença ativa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Pediatria"
+      ],
+      "ativos": [
+        "Tacrolimo",
+        "Mometasona (furoato)",
+        "Tofacitinibe",
+        "Baricitinibe",
+        "Dexametasona"
       ]
     },
     {
