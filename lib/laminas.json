@@ -3111,6 +3111,41 @@
       ]
     },
     {
+      "slug": "ocitocina_lactacao_v6",
+      "titulo": "Ocitocina · ejeção do leite",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Pediatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ocitocina"
+      ]
+    },
+    {
+      "slug": "ocitocina_spray_v6",
+      "titulo": "Ocitocina · mucosa vaginal e resposta sexual",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ocitocina",
+        "Ácido hialurônico",
+        "Aloe vera"
+      ]
+    },
+    {
       "slug": "okralin_v6",
       "titulo": "Okralin™ · fibra do fruto do quiabo",
       "protocolos": [],
