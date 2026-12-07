@@ -198,6 +198,26 @@
       ]
     },
     {
+      "slug": "antidoping_atleta_v6",
+      "titulo": "Atleta federado · o que a fórmula não pode levar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Endocrinologia",
+        "Dermatologia",
+        "Ginecologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Creatina (Clonapure®)",
+        "Cafeína anidra"
+      ]
+    },
+    {
       "slug": "artrose_capsula_articular_v6",
       "titulo": "Artrose · cápsula articular",
       "protocolos": [],
