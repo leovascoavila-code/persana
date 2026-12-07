@@ -111,6 +111,41 @@
       ]
     },
     {
+      "slug": "alopecia_areata_v6",
+      "titulo": "Alopecia areata · da placa à forma total",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Propionato de clobetasol",
+        "Dexametasona",
+        "Baricitinibe"
+      ]
+    },
+    {
+      "slug": "androtase_capilar_v6",
+      "titulo": "Androtase™ · cabelo e androgênios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Androtase",
+        "Serenoa repens",
+        "Beta-sitosterol"
+      ]
+    },
+    {
       "slug": "androtase_v6",
       "titulo": "Androtase™ · β-sitosterol",
       "protocolos": [],
@@ -215,6 +250,26 @@
       "ativos": [
         "Creatina (Clonapure®)",
         "Cafeína anidra"
+      ]
+    },
+    {
+      "slug": "antifungico_unhas_v6",
+      "titulo": "Onicomicose e tinhas · oral, esmalte e creme",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Endocrinologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Terbinafina (cloridrato)",
+        "Ciclopirox olamina",
+        "Ureia"
       ]
     },
     {
@@ -927,6 +982,23 @@
       ]
     },
     {
+      "slug": "corebiome_v6",
+      "titulo": "CoreBiome® · tributirina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "CoreBiome",
+        "Tributirina",
+        "Butirato"
+      ]
+    },
+    {
       "slug": "creatina_alem_do_treino_v6",
       "titulo": "Creatina além do treino · mulher, cérebro e rim",
       "protocolos": [],
@@ -1047,6 +1119,46 @@
         "Castanha-da-índia",
         "Centella asiatica",
         "Ruscus aculeatus"
+      ]
+    },
+    {
+      "slug": "dermatite_seborreica_v6",
+      "titulo": "Dermatite seborreica · por sítio e fase",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Cetoconazol",
+        "Tacrolimo",
+        "Sulfeto de selênio"
+      ]
+    },
+    {
+      "slug": "dermatite_v6",
+      "titulo": "Dermatites · atópica e seborreica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Pediatria",
+        "Alergia e imunologia"
+      ],
+      "ativos": [
+        "Mometasona (furoato)",
+        "Tacrolimo",
+        "Cetoconazol",
+        "Ciclopirox olamina"
       ]
     },
     {
@@ -1464,6 +1576,30 @@
       ]
     },
     {
+      "slug": "enxaqueca_profilaxia_v6",
+      "titulo": "Enxaqueca · prevenção das crises",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Dor"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral",
+        "Dor e reumatologia"
+      ],
+      "ativos": [
+        "Amitriptilina",
+        "Propranolol",
+        "Flunarizina",
+        "Riboflavina",
+        "Coenzima Q10",
+        "Tiamina",
+        "Magnésio"
+      ]
+    },
+    {
       "slug": "eriomin_v6",
       "titulo": "Eriomin® · flavonoides de limão (eriocitrina)",
       "protocolos": [],
@@ -1481,6 +1617,25 @@
         "Eriomin",
         "Eriocitrina",
         "Reducose"
+      ]
+    },
+    {
+      "slug": "exames_atleta_v6",
+      "titulo": "Exames do atleta · ler o laboratório de quem treina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição",
+        "Endocrinologia",
+        "Cardiologia"
+      ],
+      "ativos": [
+        "Colecalciferol (vitamina D3)",
+        "Cianocobalamina (vitamina B12)"
       ]
     },
     {
@@ -1605,6 +1760,26 @@
         "Vitamina E",
         "Silimarina",
         "Berberina"
+      ]
+    },
+    {
+      "slug": "formas_disfagia_idoso",
+      "titulo": "Formas farmacêuticas no idoso com disfagia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Citrato malato de cálcio",
+        "Colecalciferol",
+        "Vitamina D3",
+        "Inulina"
       ]
     },
     {
@@ -2152,6 +2327,26 @@
       ]
     },
     {
+      "slug": "lesao_muscular_v6",
+      "titulo": "Lesão muscular · preservar e reconstruir até o retorno",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Diclofenaco",
+        "Ômega-3 (EPA + DHA)",
+        "Creatina (Clonapure®)"
+      ]
+    },
+    {
       "slug": "libido_feminina_v6",
       "titulo": "Desejo sexual feminino · abordagem central, androgênica e local",
       "protocolos": [],
@@ -2491,6 +2686,24 @@
       ]
     },
     {
+      "slug": "microbiomex_v6",
+      "titulo": "MicrobiomeX® · extrato cítrico de hesperidina e naringina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "MicrobiomeX",
+        "Hesperidina",
+        "Naringina"
+      ]
+    },
+    {
       "slug": "minerais_quelados_v6",
       "titulo": "Minerais quelados · o que anda junto e o que anda separado",
       "protocolos": [],
@@ -2585,6 +2798,27 @@
       "ativos": [
         "Morosil",
         "Laranja Moro"
+      ]
+    },
+    {
+      "slug": "mulher_atleta_reds_v6",
+      "titulo": "Mulher atleta · ferro, osso e o ciclo como sinal vital",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ferro quelado (ferro elementar)",
+        "Cálcio (citrato malato de cálcio)",
+        "Colecalciferol (vitamina D3)"
       ]
     },
     {
@@ -2867,6 +3101,26 @@
       ]
     },
     {
+      "slug": "pele_atleta_v6",
+      "titulo": "Pele do atleta · o pé que sua, atrita e cheira",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Medicina do esporte",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cloreto de alumínio hexa-hidratado",
+        "Oxibutinina (cloridrato)",
+        "Eritromicina",
+        "Peróxido de benzoíla"
+      ]
+    },
+    {
       "slug": "pele_idoso_v6",
       "titulo": "Pele do idoso · pele seca, coceira e lesão por fricção",
       "protocolos": [],
@@ -3068,6 +3322,29 @@
       ]
     },
     {
+      "slug": "profilaxia_herpes_v6",
+      "titulo": "Profilaxia de herpes · procedimentos na face",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Cirurgia plástica",
+        "Odontologia"
+      ],
+      "ativos": [
+        "Aciclovir",
+        "Hidrocortisona",
+        "Bemotrizinol",
+        "Óxido de zinco",
+        "Própolis",
+        "Melissa"
+      ]
+    },
+    {
       "slug": "prostatite_cronica_dor_pelvica_v6",
       "titulo": "Prostatite crônica e dor pélvica crônica masculina",
       "protocolos": [],
@@ -3128,6 +3405,25 @@
       ]
     },
     {
+      "slug": "psoriase_topica_v6",
+      "titulo": "Psoríase em placas · tratamento tópico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Clobetasol (propionato)",
+        "Ácido salicílico",
+        "Tacrolimo"
+      ]
+    },
+    {
       "slug": "queda_capilar_feminina_v6",
       "titulo": "Alopecia de padrão feminino · queda capilar na mulher",
       "protocolos": [],
@@ -3161,6 +3457,28 @@
         "Finasterida",
         "Dutasterida",
         "Minoxidil"
+      ]
+    },
+    {
+      "slug": "raynaud_vasoespasmo_v6",
+      "titulo": "Fenômeno de Raynaud · espasmo dos dedos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Nifedipina",
+        "Hexanicotinato de inositol",
+        "Tadalafil",
+        "Nitroglicerina",
+        "Ômega-3 (EPA + DHA)"
       ]
     },
     {
@@ -3361,6 +3679,26 @@
         "Ácido azelaico",
         "Azepur",
         "Syndet"
+      ]
+    },
+    {
+      "slug": "rosacea_v6",
+      "titulo": "Rosácea · tratamento por fenótipo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Oftalmologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ivermectina",
+        "Cloridrato de oximetazolina",
+        "Doxiciclina",
+        "Metronidazol"
       ]
     },
     {
