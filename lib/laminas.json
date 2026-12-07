@@ -1050,6 +1050,34 @@
       ]
     },
     {
+      "slug": "desempenho_cognitivo_v6",
+      "titulo": "Desempenho cognitivo · foco, memória, fadiga mental e privação de sono no adulto saudável",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cafeína",
+        "L-teanina",
+        "Alfa-GPC",
+        "Bacopa",
+        "Fosfatidilserina",
+        "Citicolina",
+        "Ginkgo",
+        "Ginseng",
+        "Creatina",
+        "Magnésio treonato",
+        "L-tirosina"
+      ]
+    },
+    {
       "slug": "detox_hepatico_7_dias_v6",
       "titulo": "Detox Hepático 7 Dias",
       "protocolos": [],
@@ -1197,6 +1225,26 @@
         "PEA",
         "Palmitoiletanolamida",
         "Canabidiol"
+      ]
+    },
+    {
+      "slug": "dor_inflamacao_cronica_v6",
+      "titulo": "Dor e inflamação crônica · suporte sistêmico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cúrcuma",
+        "Ômega-3",
+        "Bromelina",
+        "PEA",
+        "Palmitoiletanolamida"
       ]
     },
     {
@@ -1356,6 +1404,25 @@
         "Goma acácia",
         "Zinco",
         "Lactobacillus rhamnosus"
+      ]
+    },
+    {
+      "slug": "elibrya_oral_v6",
+      "titulo": "Elibrya™ oral · Anacyclus pyrethrum",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Elibrya",
+        "Anacyclus pyrethrum"
       ]
     },
     {
@@ -1911,6 +1978,30 @@
         "Hesperidina",
         "Aesculus hippocastanum",
         "Centella asiatica"
+      ]
+    },
+    {
+      "slug": "intestino_digestao_flora_v6",
+      "titulo": "Intestino · digestão, flora e barreira",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Betaína",
+        "Silimarina",
+        "Pancreatina",
+        "Berberina",
+        "L-glutamina",
+        "Psyllium",
+        "Colostro bovino",
+        "Enzimas digestivas"
       ]
     },
     {
