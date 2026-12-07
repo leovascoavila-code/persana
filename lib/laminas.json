@@ -266,6 +266,42 @@
       ]
     },
     {
+      "slug": "atleta_endurance_v6",
+      "titulo": "Atleta de endurance · tamponamento e prova longa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Beta-alanina",
+        "Bicarbonato de sódio",
+        "Cafeína"
+      ]
+    },
+    {
+      "slug": "azepur99_v6",
+      "titulo": "Ácido azelaico · pele e couro cabeludo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido azelaico (Azepur99®)"
+      ]
+    },
+    {
       "slug": "baricitinibe",
       "titulo": "Baricitinibe · Alopecia areata grave e dermatite atópica",
       "protocolos": [],
