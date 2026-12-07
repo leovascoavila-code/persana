@@ -358,6 +358,25 @@
       ]
     },
     {
+      "slug": "blefarite_demodex_v6",
+      "titulo": "Blefarite · Demodex e glândula de Meibômio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde ocular"
+      ],
+      "especialidades": [
+        "Oftalmologia"
+      ],
+      "ativos": [
+        "Ivermectina",
+        "Metronidazol",
+        "Doxiciclina",
+        "Terpinen-4-ol",
+        "Ácido hialurônico"
+      ]
+    },
+    {
       "slug": "bloome_v6",
       "titulo": "Bloomé® · Cudrania tricuspidata e Sargassum fusiforme",
       "protocolos": [],
