@@ -31,6 +31,29 @@
   },
   "laminas": [
     {
+      "slug": "acne_v6",
+      "titulo": "Acne vulgar · hormonal e tópica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Espironolactona",
+        "Flutamida",
+        "Adapaleno",
+        "Peróxido de benzoíla",
+        "Clindamicina (fosfato)"
+      ]
+    },
+    {
       "slug": "actrisave_v6",
       "titulo": "Actrisave™ · arroz negro e flor de figo-da-índia",
       "protocolos": [],
@@ -2813,6 +2836,27 @@
         "Ureia",
         "D-pantenol",
         "Cromoglicato de sódio"
+      ]
+    },
+    {
+      "slug": "psoriase_alem_corticoide_v6",
+      "titulo": "Psoríase · além do corticoide",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Roflumilaste",
+        "Capsaicina",
+        "Tofacitinibe (citrato)",
+        "Psodermax",
+        "Modukine"
       ]
     },
     {
