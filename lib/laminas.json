@@ -2751,6 +2751,32 @@
       ]
     },
     {
+      "slug": "pre_pos_treino_v6",
+      "titulo": "Pré e pós-treino · treino leve × treino pesado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cafeína",
+        "L-teanina",
+        "Taurina",
+        "Rhodiola",
+        "Beterraba",
+        "Cordyceps",
+        "Beta-alanina",
+        "Arginina",
+        "Creatina",
+        "Tadalafila"
+      ]
+    },
+    {
       "slug": "prostatite_cronica_dor_pelvica_v6",
       "titulo": "Prostatite crônica e dor pélvica crônica masculina",
       "protocolos": [],
@@ -2823,6 +2849,26 @@
         "Finasterida",
         "Dutasterida",
         "Minoxidil"
+      ]
+    },
+    {
+      "slug": "recuperacao_doms_v6",
+      "titulo": "Recuperação entre sessões · dor muscular tardia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cereja ácida (Cherrypure®)",
+        "Cúrcuma (curcuminoides)",
+        "Piperina"
       ]
     },
     {
@@ -2936,6 +2982,32 @@
       "ativos": [
         "Resvitech",
         "Resveratrol"
+      ]
+    },
+    {
+      "slug": "retencao_liquido_v6",
+      "titulo": "Retenção de líquido · a causa escolhe a fórmula",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Nutrologia",
+        "Clínica geral",
+        "Medicina de família",
+        "Angiologia e cirurgia vascular",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Diosmina micronizada",
+        "Hesperidina",
+        "Aesculus hippocastanum",
+        "Equisetum arvense",
+        "Magnésio",
+        "Piridoxina"
       ]
     },
     {
@@ -3118,6 +3190,23 @@
       ]
     },
     {
+      "slug": "serratiopeptidase_v6",
+      "titulo": "Serratiopeptidase · enzima proteolítica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal",
+        "Dor"
+      ],
+      "especialidades": [
+        "Odontologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Serratiopeptidase"
+      ]
+    },
+    {
       "slug": "sglt2_ic_rim_v6",
       "titulo": "Inibidores de SGLT2 · insuficiência cardíaca e doença renal crônica",
       "protocolos": [],
@@ -3217,6 +3306,24 @@
       ]
     },
     {
+      "slug": "sono_viagem_atleta_v6",
+      "titulo": "Atleta em viagem · dormir antes da prova e acertar o relógio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Medicina do esporte",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Melatonina"
+      ]
+    },
+    {
       "slug": "sop_v6",
       "titulo": "Síndrome dos ovários policísticos · metabolismo, ciclo e androgênios",
       "protocolos": [],
@@ -3286,6 +3393,26 @@
         "Melatonina",
         "L-teanina",
         "Ferro"
+      ]
+    },
+    {
+      "slug": "tendinopatia_v6",
+      "titulo": "Tendinopatia crônica · o que somar ao programa de carga",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Colágeno hidrolisado",
+        "Gelatina",
+        "Vitamina C",
+        "Diclofenaco"
       ]
     },
     {
@@ -3448,6 +3575,23 @@
         "Progesterona",
         "Testosterona",
         "Prasterona"
+      ]
+    },
+    {
+      "slug": "tudca_v6",
+      "titulo": "TUDCA · ácido tauroursodesoxicólico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "TUDCA",
+        "Ácido tauroursodesoxicólico"
       ]
     },
     {
@@ -3689,6 +3833,27 @@
         "Colecalciferol",
         "Vitamina K2",
         "Menaquinona-7"
+      ]
+    },
+    {
+      "slug": "vitiligo_v6",
+      "titulo": "Vitiligo · face, corpo e doença ativa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Pediatria"
+      ],
+      "ativos": [
+        "Tacrolimo",
+        "Mometasona (furoato)",
+        "Tofacitinibe",
+        "Baricitinibe",
+        "Dexametasona"
       ]
     },
     {
