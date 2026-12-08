@@ -1797,6 +1797,26 @@
       ]
     },
     {
+      "slug": "enzimas_hepaticas_investigacao_v6",
+      "titulo": "Enzimas hepáticas alteradas · a investigação em três passos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ademetionina",
+        "SAMe",
+        "N-acetilcisteína",
+        "Silimarina",
+        "Fosfatidilcolina"
+      ]
+    },
+    {
       "slug": "eriomin_v6",
       "titulo": "Eriomin® · flavonoides de limão (eriocitrina)",
       "protocolos": [],
