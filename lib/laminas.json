@@ -2360,6 +2360,25 @@
       ]
     },
     {
+      "slug": "hepatotoxicos_protecao_v6",
+      "titulo": "Fígado sob fármaco hepatotóxico · proteger e vigiar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Oncologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido fólico",
+        "Silimarina",
+        "N-acetilcisteína"
+      ]
+    },
+    {
       "slug": "hipertensao_pulmonar_sildenafila_v6",
       "titulo": "Hipertensão arterial pulmonar · inibidores da PDE5",
       "protocolos": [],
@@ -5506,6 +5525,23 @@
         "Fluoracila",
         "Ácido salicílico",
         "Dimetilsulfóxido"
+      ]
+    },
+    {
+      "slug": "vesicula_perda_peso_rapida_v6",
+      "titulo": "Vesícula na perda de peso rápida · prevenção do cálculo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido ursodesoxicólico",
+        "UDCA"
       ]
     },
     {
