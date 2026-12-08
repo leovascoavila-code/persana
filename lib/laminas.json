@@ -31,6 +31,36 @@
   },
   "laminas": [
     {
+      "slug": "acido_alfa_lipoico_v6",
+      "titulo": "Ácido alfa-lipoico além da neuropatia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher",
+        "Urologia",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Neurologia",
+        "Ginecologia",
+        "Urologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Ácido alfa-lipoico",
+        "L-carnitina",
+        "Cromo (picolinato)",
+        "Riboflavina",
+        "Magnésio (quelato)",
+        "Coenzima Q10",
+        "NAC",
+        "Mio-inositol",
+        "Acetil-L-carnitina"
+      ]
+    },
+    {
       "slug": "acne_v6",
       "titulo": "Acne vulgar · hormonal e tópica",
       "protocolos": [],
@@ -395,6 +425,32 @@
       ]
     },
     {
+      "slug": "barreira_lipidica_v6",
+      "titulo": "Barreira lipídica · ceramidas e ácidos graxos por alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Oncologia"
+      ],
+      "ativos": [
+        "Ceramida III",
+        "Niacinamida PC",
+        "Ácido linoleico",
+        "Manteiga de karité",
+        "Pro Barrier Repair",
+        "Ceramida IIIA",
+        "Hemisqualano",
+        "Oat Lipid",
+        "D-pantenol",
+        "Alfa-bisabolol"
+      ]
+    },
+    {
       "slug": "beta_viteit_v6",
       "titulo": "β-Viteit™ · β-⁠glucana de levedura",
       "protocolos": [],
@@ -410,6 +466,26 @@
         "Beta-Viteit",
         "Beta-glucana",
         "Glucana"
+      ]
+    },
+    {
+      "slug": "betanecol_detrusor_v6",
+      "titulo": "Hipoatividade do detrusor · retenção urinária não obstrutiva",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Geriatria",
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Betanecol",
+        "Tansulosina",
+        "Metilcobalamina"
       ]
     },
     {
@@ -1103,6 +1179,27 @@
       ]
     },
     {
+      "slug": "d_manose_itu_v6",
+      "titulo": "Infecção urinária de repetição na mulher · D-manose, cranberry e lactobacilos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cranberry",
+        "D-manose",
+        "Lactobacillus rhamnosus",
+        "Lactobacillus reuteri"
+      ]
+    },
+    {
       "slug": "dermatite_atopica_manutencao_v6",
       "titulo": "Dermatite atópica · manutenção e barreira",
       "protocolos": [],
@@ -1738,6 +1835,34 @@
       ]
     },
     {
+      "slug": "etanolamidas_pea_oea_v6",
+      "titulo": "Etanolamidas · PEA e OEA",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Neurodesenvolvimento",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Neurologia",
+        "Pediatria",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Palmitoiletanolamida (PEA) micronizada",
+        "Cúrcuma, extrato seco 95% curcuminoides",
+        "Boswellia serrata, extrato seco",
+        "Luteolina",
+        "Quercetina",
+        "Rutina",
+        "Oleoiletanolamida (OEA)",
+        "Laranja Moro, extrato (Morosil®)",
+        "Cromo (picolinato)"
+      ]
+    },
+    {
       "slug": "exames_atleta_v6",
       "titulo": "Exames do atleta · ler o laboratório de quem treina",
       "protocolos": [],
@@ -1924,6 +2049,55 @@
       ]
     },
     {
+      "slug": "fosfatidilcolina_v6",
+      "titulo": "Fosfatidilcolina · mucosa intestinal e fígado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Neurodesenvolvimento"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Ginecologia e obstetrícia",
+        "Pediatria"
+      ],
+      "ativos": [
+        "Fosfatidilcolina",
+        "Curcumina · Curcuma longa, extrato padronizado",
+        "Silimarina · Silybum marianum, extrato",
+        "Vitamina E · acetato de tocoferol",
+        "Colina (bitartarato)",
+        "DHA · óleo de microalga em pó, em DHA"
+      ]
+    },
+    {
+      "slug": "fosfatidilserina_v6",
+      "titulo": "Fosfatidilserina · cortisol, memória e atenção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Neurodesenvolvimento",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Pediatria",
+        "Geriatria",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Fosfatidilserina",
+        "Ashwagandha · Withania somnifera, extrato da raiz",
+        "L-teanina",
+        "DHA · óleo de microalga em pó, em DHA",
+        "Zinco · quelado, em zinco elementar",
+        "Bacopa · Bacopa monnieri, extrato padronizado",
+        "Hidrolisado de fibroína da seda (Brain Factor-7®)"
+      ]
+    },
+    {
       "slug": "fotoprotecao_oral_v6",
       "titulo": "Fotoproteção oral · Polypodium leucotomos e extrato de pinheiro-marítimo",
       "protocolos": [],
@@ -1937,6 +2111,32 @@
       "ativos": [
         "Polypodium leucotomos",
         "Pinus pinaster"
+      ]
+    },
+    {
+      "slug": "gama_orizanol_v6",
+      "titulo": "Gama-orizanol · do farelo de arroz à prescrição",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Ginecologia",
+        "Dermatologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "γ-orizanol",
+        "Cromo (picolinato)",
+        "Reducose®",
+        "Isoflavonas (aglicona)",
+        "Açafrão, extrato",
+        "Colágeno (Verisol®)",
+        "Hialuronato de sódio oral"
       ]
     },
     {
@@ -1975,6 +2175,32 @@
       ],
       "ativos": [
         "Gestrinona"
+      ]
+    },
+    {
+      "slug": "gla_primula_v6",
+      "titulo": "GLA · óleo de prímula",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Endocrinologia",
+        "Dor e reumatologia",
+        "Ginecologia"
+      ],
+      "ativos": [
+        "Óleo de prímula · Oenothera biennis, fonte de GLA",
+        "Ácido alfa-lipoico",
+        "Benfotiamina",
+        "Ômega-3 50/20 (EPA 500 mg + DHA 200 mg)",
+        "Cúrcuma · Curcuma longa, extrato seco padronizado",
+        "Piperina · Piper nigrum",
+        "Isoflavona de soja · extrato seco 40%",
+        "Vitamina E · acetato de tocoferol"
       ]
     },
     {
@@ -2463,6 +2689,31 @@
       ]
     },
     {
+      "slug": "krill_fosfolipideo_v6",
+      "titulo": "Krill · ômega-3 em fosfolipídeo + astaxantina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Saúde da mulher",
+        "Saúde ocular"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Ginecologia",
+        "Oftalmologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Óleo de krill · fosfolipídeos com EPA, DHA e astaxantina",
+        "Boswellia · Boswellia serrata, extrato seco",
+        "Colágeno tipo II não desnaturado (UC-II)",
+        "Magnésio elementar · quelado",
+        "Vitamina B6 · cloridrato de piridoxina",
+        "Astaxantina · Haematococcus pluvialis"
+      ]
+    },
+    {
       "slug": "ldn_estudos",
       "titulo": "Naltrexona em baixa dose · dossiê de estudos",
       "protocolos": [],
@@ -2542,6 +2793,29 @@
         "Anacyclus pyrethrum",
         "Jam Senses",
         "Ácido hialurônico"
+      ]
+    },
+    {
+      "slug": "linoleico_topico_v6",
+      "titulo": "Ácido linoleico tópico · comedão, mancha e pele sob pressão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Ácido linoleico",
+        "Niacinamida PC",
+        "Ácido salicílico",
+        "Ácido tranexâmico",
+        "Vitamina A oleosa",
+        "Vitamina E oleosa",
+        "Óleo de girassol"
       ]
     },
     {
@@ -3198,6 +3472,42 @@
       ]
     },
     {
+      "slug": "omega3_formas_v6",
+      "titulo": "Ômega-3 · a forma pelo alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Dor",
+        "Saúde mental e sono",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Psiquiatria",
+        "Gastroenterologia",
+        "Dor e reumatologia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ômega-3 50/20 (EPA 1.500 mg + DHA 600 mg)",
+        "Creatina monoidratada",
+        "Leucina",
+        "HMB · β-hidroxi-β-metilbutirato de cálcio",
+        "Vitamina D3 · colecalciferol",
+        "Ômega-3 50/20 (EPA 1.000 mg + DHA 400 mg)",
+        "Açafrão · Crocus sativus, extrato seco",
+        "L-metilfolato",
+        "Ômega-3 30/20 (EPA 1.080 mg + DHA 720 mg)",
+        "Vitamina E · acetato de tocoferol",
+        "Silimarina · Silybum marianum, extrato seco",
+        "Ômega-3 50/20 (EPA 2.000 mg + DHA 800 mg)",
+        "Cúrcuma · Curcuma longa, extrato seco padronizado",
+        "Piperina · Piper nigrum"
+      ]
+    },
+    {
       "slug": "omega_neural_v6",
       "titulo": "Omega Neural · óleo de peixe concentrado em DHA",
       "protocolos": [],
@@ -3647,6 +3957,28 @@
       ]
     },
     {
+      "slug": "policosanol_v6",
+      "titulo": "Policosanol · onde o dado se sustenta",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Angiologia e cirurgia vascular",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Monacolina K, de levedura de arroz vermelho",
+        "Policosanol",
+        "Coenzima Q10",
+        "Magnésio elementar",
+        "Hibisco (Hibiscus sabdariffa), extrato seco",
+        "L-carnitina"
+      ]
+    },
+    {
       "slug": "pos_hemorroidectomia_v6",
       "titulo": "Pós-hemorroidectomia · dor, ferida e evacuação",
       "protocolos": [],
@@ -3734,6 +4066,201 @@
         "Arginina",
         "Creatina",
         "Tadalafila"
+      ]
+    },
+    {
+      "slug": "prebiotico_beta_glucana_v6",
+      "titulo": "Beta-glucanas · levedura e fermentado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Cardiometabólico",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Alergia e imunologia",
+        "Otorrinolaringologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Wellmune (beta-glucana de levedura)",
+        "EpiCor",
+        "Beta-glucana de levedura",
+        "Vitamina C",
+        "Morosil"
+      ]
+    },
+    {
+      "slug": "prebiotico_frutanos_v6",
+      "titulo": "Frutanos · FOS de cadeia curta, inulina de cadeia longa e a mistura",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "FOS (oligofrutose)",
+        "Inulina",
+        "Bifidobacterium lactis",
+        "Psyllium",
+        "Cálcio citrato malato"
+      ]
+    },
+    {
+      "slug": "prebiotico_glucomanano_v6",
+      "titulo": "Glucomanano · LDL, glicemia e cólon",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Nutrologia",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Glucomanano",
+        "Psyllium",
+        "Picolinato de cromo",
+        "Inulina"
+      ]
+    },
+    {
+      "slug": "prebiotico_goma_acacia_v6",
+      "titulo": "Goma acácia (Fibregum™ B) · composição corporal, DM2 e flora",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Fibregum B (goma acácia)",
+        "Psyllium",
+        "L-glutamina",
+        "Bifidobacterium lactis"
+      ]
+    },
+    {
+      "slug": "prebiotico_gos_v6",
+      "titulo": "GOS · galacto-oligossacarídeo: SII, eixo intestino-cérebro e viagem",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "GOS (galacto-oligossacarídeo)",
+        "Psyllium",
+        "L-teanina",
+        "Saccharomyces boulardii"
+      ]
+    },
+    {
+      "slug": "prebiotico_guar_v6",
+      "titulo": "Goma guar · glicemia, LDL e hipotensão pós-prandial",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Geriatria",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Goma guar",
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "prebiotico_pectina_v6",
+      "titulo": "Pectina cítrica · LDL, intestino e esvaziamento gástrico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Cardiologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Pectina cítrica",
+        "Psyllium",
+        "Goma guar"
+      ]
+    },
+    {
+      "slug": "prebiotico_psyllium_v6",
+      "titulo": "Psyllium · glicemia, pressão, continência fecal e retocolite",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Gastroenterologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Psyllium",
+        "Magnésio citrato",
+        "Picolinato de cromo",
+        "Cúrcuma"
+      ]
+    },
+    {
+      "slug": "prebiotico_xos_v6",
+      "titulo": "XOS · xilo-oligossacarídeos (Olix 95%): flora, trânsito e glicemia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Olix 95% (XOS)",
+        "Bifidobacterium lactis",
+        "Psyllium",
+        "Inulina"
       ]
     },
     {
@@ -4513,6 +5040,33 @@
       ]
     },
     {
+      "slug": "tcm_cetonas_v6",
+      "titulo": "TCM · cetonas sem dieta cetogênica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Geriatria",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Triglicerídeos de cadeia média C8/C10",
+        "Citicolina",
+        "Ácido fólico",
+        "Vitamina B12",
+        "Vitamina B6",
+        "Vitamina D3",
+        "L-leucina",
+        "HMB",
+        "EGCG (chá-verde)",
+        "Cafeína anidra"
+      ]
+    },
+    {
       "slug": "tdah_adulto_v6",
       "titulo": "TDAH no adulto · titulação fina e alternativas",
       "protocolos": [],
@@ -4613,6 +5167,37 @@
         "Vitamina D3",
         "Mio-inositol",
         "Ashwagandha"
+      ]
+    },
+    {
+      "slug": "tocotrienois_v6",
+      "titulo": "Tocotrienóis · a outra vitamina E",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo",
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Dermatologia",
+        "Ginecologia"
+      ],
+      "ativos": [
+        "δ-tocotrienol, sem α-tocoferol",
+        "Silimarina",
+        "Curcumina · extrato",
+        "Tocotrienóis de anato",
+        "Vitamina K2 (MK-7)",
+        "Vitamina D3",
+        "Tocotrienóis",
+        "Zinco elementar (quelado)",
+        "Biotina",
+        "Ácido alfa-lipoico",
+        "Benfotiamina"
       ]
     },
     {
