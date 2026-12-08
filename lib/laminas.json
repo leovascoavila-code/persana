@@ -3737,6 +3737,201 @@
       ]
     },
     {
+      "slug": "prebiotico_beta_glucana_v6",
+      "titulo": "Beta-glucanas · levedura e fermentado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Cardiometabólico",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Alergia e imunologia",
+        "Otorrinolaringologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Wellmune (beta-glucana de levedura)",
+        "EpiCor",
+        "Beta-glucana de levedura",
+        "Vitamina C",
+        "Morosil"
+      ]
+    },
+    {
+      "slug": "prebiotico_frutanos_v6",
+      "titulo": "Frutanos · FOS de cadeia curta, inulina de cadeia longa e a mistura",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "FOS (oligofrutose)",
+        "Inulina",
+        "Bifidobacterium lactis",
+        "Psyllium",
+        "Cálcio citrato malato"
+      ]
+    },
+    {
+      "slug": "prebiotico_glucomanano_v6",
+      "titulo": "Glucomanano · LDL, glicemia e cólon",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Nutrologia",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Glucomanano",
+        "Psyllium",
+        "Picolinato de cromo",
+        "Inulina"
+      ]
+    },
+    {
+      "slug": "prebiotico_goma_acacia_v6",
+      "titulo": "Goma acácia (Fibregum™ B) · composição corporal, DM2 e flora",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Fibregum B (goma acácia)",
+        "Psyllium",
+        "L-glutamina",
+        "Bifidobacterium lactis"
+      ]
+    },
+    {
+      "slug": "prebiotico_gos_v6",
+      "titulo": "GOS · galacto-oligossacarídeo: SII, eixo intestino-cérebro e viagem",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "GOS (galacto-oligossacarídeo)",
+        "Psyllium",
+        "L-teanina",
+        "Saccharomyces boulardii"
+      ]
+    },
+    {
+      "slug": "prebiotico_guar_v6",
+      "titulo": "Goma guar · glicemia, LDL e hipotensão pós-prandial",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Geriatria",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Goma guar",
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "prebiotico_pectina_v6",
+      "titulo": "Pectina cítrica · LDL, intestino e esvaziamento gástrico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Cardiologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Pectina cítrica",
+        "Psyllium",
+        "Goma guar"
+      ]
+    },
+    {
+      "slug": "prebiotico_psyllium_v6",
+      "titulo": "Psyllium · glicemia, pressão, continência fecal e retocolite",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Gastroenterologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Psyllium",
+        "Magnésio citrato",
+        "Picolinato de cromo",
+        "Cúrcuma"
+      ]
+    },
+    {
+      "slug": "prebiotico_xos_v6",
+      "titulo": "XOS · xilo-oligossacarídeos (Olix 95%): flora, trânsito e glicemia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Olix 95% (XOS)",
+        "Bifidobacterium lactis",
+        "Psyllium",
+        "Inulina"
+      ]
+    },
+    {
       "slug": "pregnenolona_v6",
       "titulo": "Pregnenolona · dor, humor e sintomas negativos",
       "protocolos": [],
