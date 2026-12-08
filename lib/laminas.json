@@ -5396,6 +5396,24 @@
       ]
     },
     {
+      "slug": "udca_alem_vesicula_v6",
+      "titulo": "Ácido ursodesoxicólico · além da vesícula",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ácido ursodesoxicólico",
+        "UDCA"
+      ]
+    },
+    {
       "slug": "ulcera_venosa_adjuvante_v6",
       "titulo": "Úlcera venosa · adjuvantes da cicatrização",
       "protocolos": [],
