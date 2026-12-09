@@ -853,6 +853,26 @@
       ]
     },
     {
+      "slug": "cirrose_nutricao_v6",
+      "titulo": "Cirrose · nutrição, aminoácidos de cadeia ramificada e cãibras",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "L-leucina",
+        "L-isoleucina",
+        "L-valina",
+        "BCAA",
+        "Taurina"
+      ]
+    },
+    {
       "slug": "climaterio_nao_hormonal_v6",
       "titulo": "Climatério sem hormônio · fogacho, sono e humor",
       "protocolos": [],
