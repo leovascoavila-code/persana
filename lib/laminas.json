@@ -1504,6 +1504,30 @@
       ]
     },
     {
+      "slug": "clorela_v6",
+      "titulo": "Chlorella: lipídios, pressão, fígado e dismenorreia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo",
+        "Saúde da mulher",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Gastroenterologia",
+        "Ginecologia e obstetrícia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Chlorella vulgaris"
+      ]
+    },
+    {
       "slug": "cognicao_declinio",
       "titulo": "Cognição · declínio cognitivo leve e queixa de memória",
       "protocolos": [],
