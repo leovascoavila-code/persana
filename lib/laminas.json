@@ -2180,6 +2180,31 @@
       ]
     },
     {
+      "slug": "gestacao_kit_fases_v6",
+      "titulo": "Gestação por fase · da pré-concepção à amamentação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Ácido fólico",
+        "Metilfolato",
+        "Iodo",
+        "Óleo de microalga",
+        "DHA",
+        "Colina",
+        "Ferro",
+        "Vitamina D",
+        "Vitamina B12",
+        "Vitamina K2"
+      ]
+    },
+    {
       "slug": "gestacao_preconcepcao_v6",
       "titulo": "Pré-concepção e gestação · suplementação",
       "protocolos": [],
@@ -5650,27 +5675,6 @@
       "ativos": [
         "Vitamina D3",
         "Vitamina K2"
-      ]
-    },
-    {
-      "slug": "vitamina_d3_k2_pediatria",
-      "titulo": "Vitamina D3 + K2 · prevenção e reposição na infância",
-      "protocolos": [],
-      "tipo": "lamina",
-      "area": [
-        "Nutrição e suplementação",
-        "Endócrino"
-      ],
-      "especialidades": [
-        "Pediatria",
-        "Nutrição",
-        "Clínica geral"
-      ],
-      "ativos": [
-        "Vitamina D3",
-        "Colecalciferol",
-        "Vitamina K2",
-        "Menaquinona-7"
       ]
     },
     {
