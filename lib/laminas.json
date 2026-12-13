@@ -1625,7 +1625,7 @@
         "Famotidina",
         "Tiamina (B1)",
         "Piridoxina (B6)",
-        "Cianocobalamina (B12)",
+        "Metilcobalamina (B12)",
         "Ciclobenzaprina",
         "Palmitoiletanolamida (PEA)"
       ]
@@ -1918,7 +1918,7 @@
       ],
       "ativos": [
         "Colecalciferol (vitamina D3)",
-        "Cianocobalamina (vitamina B12)"
+        "Metilcobalamina (vitamina B12)"
       ]
     },
     {
@@ -5748,7 +5748,7 @@
         "Geriatria"
       ],
       "ativos": [
-        "Cianocobalamina",
+        "Metilcobalamina",
         "Vitamina B12"
       ]
     }
