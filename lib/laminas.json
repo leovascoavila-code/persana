@@ -5739,6 +5739,23 @@
       ]
     },
     {
+      "slug": "sogiah_v7",
+      "titulo": "SOGIAH — Avaliação funcional em 6 eixos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Multiespecialidade",
+        "Clínica geral",
+        "Endocrinologia",
+        "Nutrologia"
+      ],
+      "ativos": []
+    },
+    {
       "slug": "sono_estresse_integrado_v6",
       "titulo": "Sono e estresse · protocolo integrado de dia e de noite",
       "protocolos": [],
