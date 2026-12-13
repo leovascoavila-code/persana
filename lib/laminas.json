@@ -1504,6 +1504,24 @@
       ]
     },
     {
+      "slug": "clorela_nutricional_v6",
+      "titulo": "Chlorella: B12, antioxidantes e imunidade",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Chlorella vulgaris"
+      ]
+    },
+    {
       "slug": "clorela_v6",
       "titulo": "Chlorella: lipídios, pressão, fígado e dismenorreia",
       "protocolos": [],
