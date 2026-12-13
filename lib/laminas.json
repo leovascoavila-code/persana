@@ -901,7 +901,10 @@
     {
       "slug": "atleta_endurance_v6",
       "titulo": "Atleta de endurance · tamponamento e prova longa",
-      "protocolos": [],
+      "protocolos": [
+        "cafeina_ergogenico_agudo",
+        "desempenho_esportivo_recuperacao"
+      ],
       "tipo": "lamina",
       "area": [
         "Nutrição e suplementação",
@@ -2172,7 +2175,9 @@
     {
       "slug": "dor_inflamacao_cronica_v6",
       "titulo": "Dor e inflamação crônica · suporte sistêmico",
-      "protocolos": [],
+      "protocolos": [
+        "inflamacao_cronica_baixo_grau"
+      ],
       "tipo": "lamina",
       "area": [
         "Dor"
@@ -3368,7 +3373,10 @@
     {
       "slug": "intestino_digestao_flora_v6",
       "titulo": "Intestino · digestão, flora e barreira",
-      "protocolos": [],
+      "protocolos": [
+        "barreira_intestinal_cetico",
+        "sii_ibs_subtipo"
+      ],
       "tipo": "lamina",
       "area": [
         "Digestivo"
@@ -4117,7 +4125,9 @@
     {
       "slug": "novidade_sop_inositol_v6",
       "titulo": "Inositol na SOP · novidade em pesquisa: ensaio de três doses",
-      "protocolos": [],
+      "protocolos": [
+        "ri_sop_inositol"
+      ],
       "tipo": "lamina",
       "area": [
         "Saúde da mulher",
@@ -4865,7 +4875,9 @@
     {
       "slug": "pre_pos_treino_v6",
       "titulo": "Pré e pós-treino · treino leve × treino pesado",
-      "protocolos": [],
+      "protocolos": [
+        "desempenho_esportivo_recuperacao"
+      ],
       "tipo": "lamina",
       "area": [
         "Energia e fadiga",
@@ -5891,7 +5903,10 @@
     {
       "slug": "sop_v6",
       "titulo": "Síndrome dos ovários policísticos · metabolismo, ciclo e androgênios",
-      "protocolos": [],
+      "protocolos": [
+        "ri_sop_inositol",
+        "sop_metabolico_reprodutivo"
+      ],
       "tipo": "lamina",
       "area": [
         "Saúde da mulher",
