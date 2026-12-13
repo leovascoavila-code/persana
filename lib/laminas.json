@@ -2659,6 +2659,32 @@
       ]
     },
     {
+      "slug": "fito_glicemia_peso_v6",
+      "titulo": "Fitoterápicos de glicemia e peso: três plantas, três alvos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Melão-de-são-caetano",
+        "Momordica charantia",
+        "Gynostemma pentaphyllum",
+        "Banaba",
+        "Lagerstroemia speciosa",
+        "Mio-inositol",
+        "Evodia",
+        "Cordia ecalyculata"
+      ]
+    },
+    {
       "slug": "flavonoides_citricos_v6",
       "titulo": "Flavonoides cítricos além da veia",
       "protocolos": [],
