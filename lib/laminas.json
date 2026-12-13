@@ -851,6 +851,31 @@
       ]
     },
     {
+      "slug": "astaxantina_v6",
+      "titulo": "Astaxantina além do antioxidante",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde ocular",
+        "Pele e cabelo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Oftalmologia",
+        "Dermatologia",
+        "Medicina do esporte",
+        "Geriatria",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Astaxantina",
+        "Luteína",
+        "Polypodium leucotomos",
+        "Tocotrienóis",
+        "Zinco quelado"
+      ]
+    },
+    {
       "slug": "ativacao_mitocondrial",
       "titulo": "Ativação mitocondrial · fadiga, neuropatia e força",
       "protocolos": [],
@@ -1353,6 +1378,29 @@
       ]
     },
     {
+      "slug": "cha_verde_egcg_v6",
+      "titulo": "Chá verde e EGCG além do emagrecimento",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Odontologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "EGCG",
+        "Chá verde",
+        "Vitamina D3",
+        "Vitamina B6",
+        "Ácido hialurônico",
+        "Xilitol"
+      ]
+    },
+    {
       "slug": "cicatrizacao_v6",
       "titulo": "Pele seca, barreira e cicatriz",
       "protocolos": [],
@@ -1698,6 +1746,25 @@
         "Cromo",
         "Amla",
         "Ômega-3"
+      ]
+    },
+    {
+      "slug": "cruciferas_dim_sulforafano_v6",
+      "titulo": "Crucíferas além do estrogênio · DIM e indol-3-carbinol",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Otorrinolaringologia"
+      ],
+      "ativos": [
+        "DIM (di-indolilmetano)",
+        "Indol-3-carbinol",
+        "Brocolinol"
       ]
     },
     {
@@ -2592,6 +2659,32 @@
       ]
     },
     {
+      "slug": "flavonoides_citricos_v6",
+      "titulo": "Flavonoides cítricos além da veia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Saúde da mulher",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Neurologia",
+        "Dor e reumatologia",
+        "Oncologia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Diosmina",
+        "Hesperidina",
+        "Rutina",
+        "Troxerrutina",
+        "Bromelina",
+        "Castanha-da-índia"
+      ]
+    },
+    {
       "slug": "formas_disfagia_idoso",
       "titulo": "Formas farmacêuticas no idoso com disfagia",
       "protocolos": [],
@@ -2834,6 +2927,31 @@
         "Creatina",
         "Gengibre",
         "Psyllium"
+      ]
+    },
+    {
+      "slug": "glutationa_v6",
+      "titulo": "Glutationa além da pele",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Endocrinologia",
+        "Cardiologia",
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Glutationa reduzida",
+        "L-cistina",
+        "L-citrulina",
+        "Magnésio quelado",
+        "Vitamina E"
       ]
     },
     {
@@ -4586,6 +4704,33 @@
       ]
     },
     {
+      "slug": "polifenois_frutas_vermelhas_v6",
+      "titulo": "Polifenóis de frutas vermelhas além do antioxidante",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Cardiologia",
+        "Gastroenterologia",
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Mirtilo",
+        "Romã",
+        "Vinogrape",
+        "Ácido elágico",
+        "Silimarina",
+        "Citicolina",
+        "CherryPURE"
+      ]
+    },
+    {
       "slug": "pos_hemorroidectomia_v6",
       "titulo": "Pós-hemorroidectomia · dor, ferida e evacuação",
       "protocolos": [],
@@ -5068,6 +5213,32 @@
       ]
     },
     {
+      "slug": "quercetina_v6",
+      "titulo": "Quercetina além do antialérgico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Dor",
+        "Urologia"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Dor e reumatologia",
+        "Urologia",
+        "Medicina do esporte",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Quercetina",
+        "Quercetina lipossomal",
+        "Terminuric",
+        "Magnésio quelado",
+        "Cúrcuma",
+        "Bromelina"
+      ]
+    },
+    {
       "slug": "raynaud_vasoespasmo_v6",
       "titulo": "Fenômeno de Raynaud · espasmo dos dedos",
       "protocolos": [],
@@ -5202,6 +5373,33 @@
         "Vitamina D3",
         "Estriol",
         "Lidocaína cloridrato"
+      ]
+    },
+    {
+      "slug": "resveratrol_formas_v6",
+      "titulo": "Resveratrol · formas e alvos além do coração",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Cardiometabólico",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Endocrinologia",
+        "Dermatologia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Resveratrol",
+        "Vinogrape",
+        "Nano Pearl Resveratrol",
+        "Mio-inositol",
+        "Vitamina K2",
+        "Picolinato de cromo",
+        "Niacinamida"
       ]
     },
     {
