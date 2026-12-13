@@ -31,6 +31,529 @@
   },
   "laminas": [
     {
+      "slug": "aa_arginina_v6",
+      "titulo": "L-arginina além do pré-treino · úlcera, gestação, ereção e pressão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Urologia",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Urologia",
+        "Ginecologia e obstetrícia",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "L-arginina",
+        "Vitamina C",
+        "Zinco quelado",
+        "Cálcio citrato malato",
+        "Pinus pinaster · extrato de casca",
+        "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "aa_betaina_hcl_v6",
+      "titulo": "Betaína · cloridrato no estômago, trimetilglicina no metabolismo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrologia",
+        "Medicina do esporte"
+      ],
+      "ativos": [
+        "Betaína HCl",
+        "Pepsina",
+        "Trimetilglicina (betaína anidra)",
+        "L-metilfolato",
+        "Piridoxal-5-fosfato",
+        "Metilcobalamina",
+        "Creatina mono-hidratada"
+      ]
+    },
+    {
+      "slug": "aa_carnitina_v6",
+      "titulo": "Carnitinas além do emagrecimento",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Saúde da mulher",
+        "Saúde mental e sono",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Ginecologia",
+        "Psiquiatria",
+        "Neurologia"
+      ],
+      "ativos": [
+        "L-carnitina",
+        "Acetil-L-carnitina",
+        "Coenzima Q10",
+        "Selênio",
+        "Picolinato de cromo",
+        "L-metilfolato"
+      ]
+    },
+    {
+      "slug": "aa_carnosina_v6",
+      "titulo": "Carnosina além do esporte",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Geriatria",
+        "Neurologia",
+        "Medicina do esporte"
+      ],
+      "ativos": [
+        "L-carnosina",
+        "Ácido alfa-lipoico",
+        "Tiamina (vitamina B1)",
+        "Zinco-carnosina (polaprezinc)",
+        "Beta-alanina",
+        "Creatina mono-hidratada",
+        "Anserina"
+      ]
+    },
+    {
+      "slug": "aa_citrulina_v6",
+      "titulo": "L-citrulina além do pré-treino · pressão, endotélio, diabetes e ereção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Urologia"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Urologia"
+      ],
+      "ativos": [
+        "L-citrulina",
+        "L-arginina",
+        "Magnésio quelado",
+        "Trans-resveratrol"
+      ]
+    },
+    {
+      "slug": "aa_creatina_v6",
+      "titulo": "Creatina além do músculo · fadiga pós-COVID, glicemia e joelho",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Dor",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Medicina do esporte",
+        "Dor e reumatologia",
+        "Endocrinologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Creatina mono-hidratada",
+        "D-ribose",
+        "Magnésio quelado",
+        "Colágeno tipo II não desnaturado"
+      ]
+    },
+    {
+      "slug": "aa_d_aspartico_v6",
+      "titulo": "Ácido D-aspártico · fertilidade e eixo androgênico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Ácido D-aspártico",
+        "Ubiquinol",
+        "Zinco quelado",
+        "Eurycoma longifolia · extrato",
+        "Withania somnifera · extrato da raiz"
+      ]
+    },
+    {
+      "slug": "aa_fenilalanina_v6",
+      "titulo": "L-fenilalanina · vitiligo, luz e repigmentação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "L-fenilalanina",
+        "Ginkgo biloba · extrato seco",
+        "Gel base"
+      ]
+    },
+    {
+      "slug": "aa_gaba_v6",
+      "titulo": "GABA oral · sono, estresse e pressão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Cardiologia"
+      ],
+      "ativos": [
+        "GABA (ácido gama-aminobutírico)",
+        "L-teanina",
+        "Hidrolisado de caseína do leite (alfa-casozepina)",
+        "Magnolia officinalis · extrato",
+        "Phellodendron amurense · extrato",
+        "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "aa_glicina_v6",
+      "titulo": "Glicina · sono, glicemia, glutationa e ácido úrico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Endocrinologia",
+        "Nutrologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Glicina",
+        "L-teanina",
+        "Magnésio quelado",
+        "Taurina",
+        "N-acetilcisteína",
+        "L-triptofano"
+      ]
+    },
+    {
+      "slug": "aa_glutamina_v6",
+      "titulo": "L-glutamina · além do intestino",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Saúde bucal",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Oncologia",
+        "Odontologia"
+      ],
+      "ativos": [
+        "L-glutamina",
+        "Própolis"
+      ]
+    },
+    {
+      "slug": "aa_histidina_v6",
+      "titulo": "L-histidina além do essencial",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Pele e cabelo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Dermatologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "L-histidina",
+        "Mio-inositol",
+        "Vitamina D3",
+        "L-leucina",
+        "L-valina",
+        "L-isoleucina",
+        "L-lisina",
+        "L-fenilalanina",
+        "L-treonina",
+        "L-metionina",
+        "L-triptofano"
+      ]
+    },
+    {
+      "slug": "aa_isoleucina_valina_v6",
+      "titulo": "Isoleucina e valina · BCAA além do treino",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nefrologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "L-leucina",
+        "L-valina",
+        "L-isoleucina",
+        "L-ornitina L-aspartato",
+        "Zinco quelado",
+        "HMB cálcico"
+      ]
+    },
+    {
+      "slug": "aa_leucina_v6",
+      "titulo": "Leucina · três formas, três alvos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Nutrologia",
+        "Geriatria",
+        "Medicina do esporte",
+        "Nutrição"
+      ],
+      "ativos": [
+        "L-leucina",
+        "L-valina",
+        "L-isoleucina",
+        "L-lisina",
+        "L-fenilalanina",
+        "L-treonina",
+        "L-metionina",
+        "L-triptofano",
+        "Dileucina",
+        "HMB cálcico",
+        "Vitamina D3",
+        "L-arginina",
+        "L-glutamina"
+      ]
+    },
+    {
+      "slug": "aa_lisina_v6",
+      "titulo": "L-lisina · do lábio ao osso",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Nutrologia",
+        "Geriatria",
+        "Clínica geral",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "L-lisina",
+        "Zinco quelado",
+        "L-arginina",
+        "HMB cálcico",
+        "Vitamina D3",
+        "Cálcio citrato malato"
+      ]
+    },
+    {
+      "slug": "aa_metionina_v6",
+      "titulo": "Metionina e SAMe além do fígado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Saúde mental e sono",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Psiquiatria",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "SAMe (S-adenosil-L-metionina)",
+        "Colágeno tipo II não desnaturado",
+        "L-metilfolato",
+        "Lactobacillus plantarum HEAL9",
+        "L-metionina",
+        "Selenometionina",
+        "Ácido ascórbico",
+        "d-alfa-tocoferol",
+        "Betacaroteno"
+      ]
+    },
+    {
+      "slug": "aa_ornitina_v6",
+      "titulo": "L-ornitina além do treino · sono, fadiga, convalescença e fígado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Energia e fadiga",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Geriatria",
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "L-ornitina (cloridrato)",
+        "L-teanina",
+        "Rhodiola rosea · extrato seco da raiz",
+        "Ornitina alfacetoglutarato (OKG)",
+        "L-ornitina-L-aspartato (LOLA)",
+        "Zinco quelado"
+      ]
+    },
+    {
+      "slug": "aa_taurina_v6",
+      "titulo": "Taurina além do desempenho físico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Taurina",
+        "Coenzima Q10",
+        "Zinco quelado",
+        "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "aa_teanina_v6",
+      "titulo": "L-teanina além do relaxamento",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "L-teanina",
+        "Cafeína anidra",
+        "Alfa-GPC (glicerofosfocolina)",
+        "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "aa_tirosina_v6",
+      "titulo": "L-tirosina · estresse, vigília e frio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Psiquiatria",
+        "Medicina do esporte",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "L-tirosina",
+        "L-teanina",
+        "Cafeína anidra"
+      ]
+    },
+    {
+      "slug": "aa_treonina_v6",
+      "titulo": "Treonina além da proteína",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Nutrologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "L-treonina",
+        "L-leucina",
+        "L-valina",
+        "L-isoleucina",
+        "L-lisina",
+        "L-fenilalanina",
+        "L-metionina",
+        "L-histidina",
+        "L-triptofano"
+      ]
+    },
+    {
+      "slug": "aa_triptofano_v6",
+      "titulo": "Triptofano e 5-HTP além do sono",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Ginecologia",
+        "Nutrologia",
+        "Dor e reumatologia"
+      ],
+      "ativos": [
+        "L-triptofano",
+        "5-hidroxitriptofano (5-HTP)",
+        "Crocus sativus · estigma, extrato seco",
+        "Solanum tuberosum · extrato (inibidor de protease PI2)",
+        "Magnésio quelado"
+      ]
+    },
+    {
       "slug": "acido_alfa_lipoico_v6",
       "titulo": "Ácido alfa-lipoico além da neuropatia",
       "protocolos": [],
