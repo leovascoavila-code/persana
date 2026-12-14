@@ -1172,6 +1172,32 @@
       ]
     },
     {
+      "slug": "autoimune_adjuvante_v6",
+      "titulo": "Autoimunidade · suporte adjuvante à terapia de base",
+      "protocolos": [
+        "modulacao_imune_autoimune_adjuvante"
+      ],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Endocrinologia",
+        "Alergia e imunologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Colecalciferol",
+        "Vitamina D3",
+        "Ômega-3",
+        "EPA",
+        "DHA",
+        "Cúrcuma"
+      ]
+    },
+    {
       "slug": "azepur99_v6",
       "titulo": "Ácido azelaico · pele e couro cabeludo",
       "protocolos": [],
@@ -1310,6 +1336,26 @@
       ]
     },
     {
+      "slug": "biotina_v6",
+      "titulo": "Biotina · vitamina B7",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Dermatologia",
+        "Nutrição",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Biotina (vitamina B7)",
+        "Picolinato de cromo"
+      ]
+    },
+    {
       "slug": "blefarite_demodex_v6",
       "titulo": "Blefarite · Demodex e glândula de Meibômio",
       "protocolos": [],
@@ -1343,6 +1389,93 @@
         "Bloomé",
         "Cudrania",
         "Sargassum"
+      ]
+    },
+    {
+      "slug": "bloomease_v6",
+      "titulo": "BloomEase® · milefólio e magnésio marinho no ciclo menstrual",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "BloomEase (milefólio + magnésio marinho)",
+        "Vitamina B6",
+        "Zinco quelado",
+        "Cálcio citrato malato"
+      ]
+    },
+    {
+      "slug": "boro_v6",
+      "titulo": "Boro · quelado oral e ácido bórico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Nutrição e suplementação",
+        "Dor"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Clínica geral",
+        "Dor e reumatologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Boro quelado",
+        "Ácido bórico"
+      ]
+    },
+    {
+      "slug": "bromelina_v6",
+      "titulo": "Bromelina · enzima proteolítica em associação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Cirurgia plástica",
+        "Angiologia e cirurgia vascular",
+        "Odontologia",
+        "Gastroenterologia",
+        "Medicina estética"
+      ],
+      "ativos": [
+        "Bromelina",
+        "Rutina",
+        "Melilotus officinalis",
+        "Curcumina",
+        "Castanha-da-índia"
+      ]
+    },
+    {
+      "slug": "calcio_formas_v6",
+      "titulo": "Cálcio por forma",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição",
+        "Ginecologia e obstetrícia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Citrato de cálcio",
+        "Carbonato de cálcio",
+        "Citrato malato de cálcio"
       ]
     },
     {
@@ -1850,6 +1983,24 @@
       ]
     },
     {
+      "slug": "cobre_manganes_molibdenio_v6",
+      "titulo": "Cobre, manganês e molibdênio: os oligoelementos de enzimas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição",
+        "Nutrologia",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "Cobre quelado (glicinato)"
+      ]
+    },
+    {
       "slug": "cognicao_declinio",
       "titulo": "Cognição · declínio cognitivo leve e queixa de memória",
       "protocolos": [],
@@ -2095,6 +2246,25 @@
       ]
     },
     {
+      "slug": "cromo_vanadio_formas_v6",
+      "titulo": "Cromo e vanádio: a forma e a dose de cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Clínica geral",
+        "Nutrição",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Picolinato de cromo"
+      ]
+    },
+    {
       "slug": "cruciferas_dim_sulforafano_v6",
       "titulo": "Crucíferas além do estrogênio · DIM e indol-3-carbinol",
       "protocolos": [],
@@ -2153,6 +2323,28 @@
         "D-manose",
         "Lactobacillus rhamnosus",
         "Lactobacillus reuteri"
+      ]
+    },
+    {
+      "slug": "dao_v6",
+      "titulo": "Diamino oxidase (DAO) · histamina da refeição e seus alvos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Dor"
+      ],
+      "especialidades": [
+        "Alergia e imunologia",
+        "Gastroenterologia",
+        "Neurologia",
+        "Dor e reumatologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Diamino oxidase (extrato de rim suíno)",
+        "Riboflavina (vitamina B2)",
+        "Magnésio quelado"
       ]
     },
     {
@@ -2797,6 +2989,31 @@
       ]
     },
     {
+      "slug": "envelhecimento_celular_v6",
+      "titulo": "Envelhecimento celular · telômero, mitocôndria e célula-tronco",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Geriatria",
+        "Clínica geral",
+        "Medicina do esporte",
+        "Neurologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Vitamina D3",
+        "Telogen (cicloastragenol + trans-resveratrol)",
+        "Urolitina A",
+        "NMN",
+        "PQQ dissódica",
+        "NADH"
+      ]
+    },
+    {
       "slug": "enxaqueca_combinada_v6",
       "titulo": "Enxaqueca · profilaxia combinada em dose baixa",
       "protocolos": [],
@@ -2857,6 +3074,26 @@
         "N-acetilcisteína",
         "Silimarina",
         "Fosfatidilcolina"
+      ]
+    },
+    {
+      "slug": "enzimas_pancreaticas_v6",
+      "titulo": "Enzimas pancreáticas · insuficiência exócrina além do pâncreas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Pancreatina (extrato suíno)",
+        "Vitamina D3",
+        "Vitamina E"
       ]
     },
     {
@@ -3037,6 +3274,27 @@
       ]
     },
     {
+      "slug": "farm_bupropiona_v6",
+      "titulo": "Bupropiona · além do tabagismo e da depressão",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Ginecologia",
+        "Oncologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Bupropiona",
+        "Açafrão",
+        "Guaraná"
+      ]
+    },
+    {
       "slug": "farm_cafeina_v6",
       "titulo": "Cafeína além do estimulante",
       "protocolos": [],
@@ -3168,6 +3426,50 @@
       ]
     },
     {
+      "slug": "farm_minoxidil_v6",
+      "titulo": "Minoxidil · barba, sobrancelha e dose oral baixa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Clínica geral",
+        "Oncologia"
+      ],
+      "ativos": [
+        "Minoxidil",
+        "Auxina tricógena",
+        "Oat Lipid",
+        "Bimatoprosta",
+        "Nanofactor IGF"
+      ]
+    },
+    {
+      "slug": "farm_nortriptilina_v6",
+      "titulo": "Nortriptilina · além da monoterapia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Dor"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Dor e reumatologia",
+        "Otorrinolaringologia",
+        "Clínica geral",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Nortriptilina",
+        "Topiramato",
+        "Gabapentina"
+      ]
+    },
+    {
       "slug": "farm_orlistat_v6",
       "titulo": "Orlistate além do peso",
       "protocolos": [],
@@ -3266,6 +3568,26 @@
         "FemPhyllo",
         "Filme vaginal",
         "Filme mucoadesivo"
+      ]
+    },
+    {
+      "slug": "ferro_formas_v6",
+      "titulo": "Ferro: a forma e o ritmo certos para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição",
+        "Ginecologia e obstetrícia",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Ferro bisglicinato (ferro quelado)",
+        "Sulfato ferroso"
       ]
     },
     {
@@ -3462,6 +3784,23 @@
         "Vitamina E",
         "Silimarina",
         "Berberina"
+      ]
+    },
+    {
+      "slug": "fimose_betametasona_hialuronidase_v6",
+      "titulo": "Fimose na infância · betametasona 0,2% tópica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Pediatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Betametasona (valerato)"
       ]
     },
     {
@@ -4692,6 +5031,28 @@
       ]
     },
     {
+      "slug": "folato_formas_v6",
+      "titulo": "Folato · ácido fólico, L-metilfolato e ácido folínico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde mental e sono",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Psiquiatria",
+        "Neurologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Ácido fólico",
+        "L-metilfolato (5-MTHF), sal de cálcio",
+        "Folinato de cálcio"
+      ]
+    },
+    {
       "slug": "formas_disfagia_idoso",
       "titulo": "Formas farmacêuticas no idoso com disfagia",
       "protocolos": [],
@@ -4912,6 +5273,26 @@
         "PQQ",
         "Palmitoiletanolamida",
         "PEA"
+      ]
+    },
+    {
+      "slug": "glisodin_v6",
+      "titulo": "GliSODin® · SOD de melão no esforço intenso e no oxigênio hiperbárico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Medicina do esporte",
+        "Clínica geral",
+        "Nutrologia",
+        "Cardiologia"
+      ],
+      "ativos": [
+        "GliSODin (SOD de melão)",
+        "Coenzima Q10"
       ]
     },
     {
@@ -5435,6 +5816,27 @@
       ],
       "ativos": [
         "DAO"
+      ]
+    },
+    {
+      "slug": "intolerancias_enzimas_v6",
+      "titulo": "Enzimas da refeição · lactose, leguminosas e proteína",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Lactase",
+        "Alfa-galactosidase",
+        "Betaína cloridrato",
+        "Actinidina"
       ]
     },
     {
@@ -6201,6 +6603,27 @@
         "Ferro quelado (ferro elementar)",
         "Cálcio (citrato malato de cálcio)",
         "Colecalciferol (vitamina D3)"
+      ]
+    },
+    {
+      "slug": "nattoquinase_v6",
+      "titulo": "Nattoquinase · enzima fibrinolítica em associação",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Angiologia e cirurgia vascular",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Nattoquinase",
+        "Magnésio quelado",
+        "Picnogenol",
+        "Vitamina K2 (MK-7)"
       ]
     },
     {
@@ -7027,6 +7450,27 @@
       ]
     },
     {
+      "slug": "potassio_formas_v6",
+      "titulo": "Potássio: o sal certo para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação",
+        "Urologia"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Nefrologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Cloreto de potássio",
+        "Citrato de potássio"
+      ]
+    },
+    {
       "slug": "pre_operatorio_plastica_v6",
       "titulo": "Pré-operatório em cirurgia plástica",
       "protocolos": [],
@@ -7289,6 +7733,256 @@
       ],
       "ativos": [
         "Pregnenolona"
+      ]
+    },
+    {
+      "slug": "probio_antibiotico_h_pylori_v6",
+      "titulo": "Antibiótico e H. pylori · probióticos que protegem o tratamento",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Saccharomyces boulardii",
+        "Lactobacillus acidophilus",
+        "Lacticaseibacillus casei",
+        "Limosilactobacillus reuteri"
+      ]
+    },
+    {
+      "slug": "probio_ferro_v6",
+      "titulo": "Absorção de ferro · probiótico e ferro oral",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrologia",
+        "Ginecologia e obstetrícia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Ferro quelado (bisglicinato)",
+        "Lactiplantibacillus plantarum",
+        "Vitamina C",
+        "Ácido fólico"
+      ]
+    },
+    {
+      "slug": "probio_gestacao_pos_parto_v6",
+      "titulo": "Gestação e pós-parto · microbiota materna",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Pediatria",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Mio-inositol",
+        "Lacticaseibacillus rhamnosus",
+        "Ácido fólico",
+        "Ligilactobacillus salivarius",
+        "Limosilactobacillus fermentum"
+      ]
+    },
+    {
+      "slug": "probio_imunidade_ivas_v6",
+      "titulo": "Infecções respiratórias · probióticos e vitamina D no inverno",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Pediatria",
+        "Alergia e imunologia",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Lactiplantibacillus plantarum",
+        "Lacticaseibacillus paracasei",
+        "Bifidobacterium animalis subsp. lactis",
+        "Vitamina D3",
+        "Lactobacillus acidophilus"
+      ]
+    },
+    {
+      "slug": "probio_metabolico_v6",
+      "titulo": "Gordura visceral e glicemia · probióticos metabólicos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Bifidobacterium breve",
+        "Lactobacillus gasseri",
+        "Akkermat (capsaicinoides de pimenta)",
+        "Bifidobacterium longum",
+        "Lactobacillus acidophilus",
+        "Lacticaseibacillus casei",
+        "Akkermansia muciniphila"
+      ]
+    },
+    {
+      "slug": "probio_osso_v6",
+      "titulo": "Massa óssea na pós-menopausa · eixo intestino-osso",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Ginecologia",
+        "Geriatria",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Lacticaseibacillus paracasei",
+        "Lactiplantibacillus plantarum",
+        "Vitamina K2 (MK-7)",
+        "Limosilactobacillus reuteri"
+      ]
+    },
+    {
+      "slug": "probio_pele_v6",
+      "titulo": "Probióticos na pele · dermatite atópica, prevenção do eczema e barreira cutânea",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Pediatria",
+        "Alergia e imunologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Bifidobacterium animalis subsp. lactis",
+        "Bifidobacterium longum",
+        "Lacticaseibacillus casei",
+        "Ligilactobacillus salivarius",
+        "Lactobacillus acidophilus",
+        "Lactiplantibacillus plantarum",
+        "Lacticaseibacillus rhamnosus",
+        "Lacticaseibacillus paracasei"
+      ]
+    },
+    {
+      "slug": "probio_psicobioticos_v6",
+      "titulo": "Eixo intestino-cérebro · psicobióticos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Neurologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Lactobacillus helveticus",
+        "Bifidobacterium longum",
+        "Lactiplantibacillus plantarum",
+        "Açafrão (extrato de estigmas)",
+        "Lacticaseibacillus paracasei",
+        "L-teanina"
+      ]
+    },
+    {
+      "slug": "probio_sii_constipacao_v6",
+      "titulo": "SII e constipação · probióticos por cepa e por sintoma",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral",
+        "Nutrologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Bifidobacterium bifidum",
+        "Bifidobacterium longum subsp. infantis",
+        "Lactiplantibacillus plantarum",
+        "Bifidobacterium animalis subsp. lactis",
+        "Bacillus coagulans",
+        "Lactobacillus acidophilus"
+      ]
+    },
+    {
+      "slug": "probio_vaginal_v6",
+      "titulo": "Microbiota vaginal · candidíase, infecção urinária e HPV",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Ginecologia e obstetrícia",
+        "Urologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Lacticaseibacillus rhamnosus",
+        "Limosilactobacillus reuteri",
+        "Lactobacillus acidophilus",
+        "Lactoferrina bovina",
+        "Estriol",
+        "Lactobacillus crispatus"
+      ]
+    },
+    {
+      "slug": "probio_variacoes_mapa_v6",
+      "titulo": "Probióticos · cepa, forma e dose: a receita que reproduz o ensaio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral",
+        "Nutrologia",
+        "Multiespecialidade"
+      ],
+      "ativos": [
+        "Saccharomyces boulardii",
+        "Bacillus coagulans",
+        "Bifidobacterium animalis subsp. lactis inativado",
+        "Akkermansia muciniphila pasteurizada"
       ]
     },
     {
@@ -7974,6 +8668,89 @@
       ]
     },
     {
+      "slug": "selenio_formas_v6",
+      "titulo": "Selênio: a forma e a dose para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Nutrição e suplementação",
+        "Saúde ocular"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Oftalmologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Levedura enriquecida com selênio (Exselen)"
+      ]
+    },
+    {
+      "slug": "semente_abobora_oleo_v6",
+      "titulo": "Óleo de semente de abóbora · cabelo, pressão e próstata",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Urologia",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Urologia",
+        "Ginecologia",
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Óleo de semente de abóbora"
+      ]
+    },
+    {
+      "slug": "semente_abobora_po_v6",
+      "titulo": "Semente de abóbora moída · próstata e glicemia após a refeição",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Endocrinologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Semente de abóbora moída"
+      ]
+    },
+    {
+      "slug": "serratiopeptidase_associacoes_v6",
+      "titulo": "Serratiopeptidase · associações antiedematosas e mucolíticas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia",
+        "Saúde bucal",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Odontologia",
+        "Otorrinolaringologia",
+        "Ginecologia e obstetrícia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Serratiopeptidase",
+        "Bromelina",
+        "N-acetilcisteína"
+      ]
+    },
+    {
       "slug": "serratiopeptidase_v6",
       "titulo": "Serratiopeptidase · enzima proteolítica",
       "protocolos": [],
@@ -8006,6 +8783,27 @@
       "ativos": [
         "Dapagliflozina",
         "Empagliflozina"
+      ]
+    },
+    {
+      "slug": "silicio_formas_v6",
+      "titulo": "Silício: a forma certa para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Medicina estética",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Ácido ortossilícico estabilizado em colina (Nutricolin)",
+        "Monometilsilanotriol (SiliciuMax)",
+        "Ácido ortossilícico em colágeno marinho (Exsynutriment)"
       ]
     },
     {
@@ -8744,6 +9542,29 @@
       ]
     },
     {
+      "slug": "vitamina_a_carotenoides_v6",
+      "titulo": "Vitamina A e carotenoides: a forma certa para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde ocular",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição",
+        "Oftalmologia",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Vitamina A (acetato de retinila)",
+        "Betacaroteno",
+        "Luteína",
+        "Licopeno"
+      ]
+    },
+    {
       "slug": "vitamina_b1",
       "titulo": "Vitamina B1 · Tiamina, benfotiamina e sulbutiamina",
       "protocolos": [],
@@ -8783,6 +9604,107 @@
       ],
       "ativos": [
         "Metilcobalamina (vitamina B12)"
+      ]
+    },
+    {
+      "slug": "vitamina_b2_v6",
+      "titulo": "Vitamina B2 · riboflavina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral",
+        "Nutrição",
+        "Cardiologia"
+      ],
+      "ativos": [
+        "Riboflavina (vitamina B2)"
+      ]
+    },
+    {
+      "slug": "vitamina_b3_formas_v6",
+      "titulo": "Vitamina B3 · nicotinamida e NAD+",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral",
+        "Nutrição",
+        "Oncologia"
+      ],
+      "ativos": [
+        "Nicotinamida (niacinamida)"
+      ]
+    },
+    {
+      "slug": "vitamina_b5_v6",
+      "titulo": "Vitamina B5 · pantotenato e dexpantenol",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Otorrinolaringologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Pantotenato de cálcio",
+        "Dexpantenol",
+        "Oximetazolina"
+      ]
+    },
+    {
+      "slug": "vitamina_b6_formas_v6",
+      "titulo": "Vitamina B6 · piridoxina e P5P",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Saúde da mulher",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Ginecologia e obstetrícia",
+        "Nutrição",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Cloridrato de piridoxina",
+        "Piridoxal-5'-fosfato (P5P)",
+        "Riboflavina (vitamina B2)"
+      ]
+    },
+    {
+      "slug": "vitamina_c_formas_v6",
+      "titulo": "Vitamina C · ácido ascórbico e ascorbatos",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral",
+        "Nutrologia",
+        "Medicina do esporte",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Ácido ascórbico",
+        "Ascorbato de cálcio"
       ]
     },
     {
@@ -8828,6 +9750,46 @@
         "Colecalciferol",
         "Vitamina K2",
         "Menaquinona-7"
+      ]
+    },
+    {
+      "slug": "vitamina_e_formas_v6",
+      "titulo": "Vitamina E · tocoferol e tocotrienóis",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral",
+        "Gastroenterologia",
+        "Ginecologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Acetato de dl-alfa-tocoferila",
+        "Tocotrienol de urucum"
+      ]
+    },
+    {
+      "slug": "vitamina_k_formas_v6",
+      "titulo": "Vitamina K · filoquinona e menaquinonas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral",
+        "Endocrinologia",
+        "Cardiologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Vitamina K2 (menaquinona-7)"
       ]
     },
     {
@@ -8905,6 +9867,29 @@
       ],
       "ativos": [
         "Xilitol"
+      ]
+    },
+    {
+      "slug": "zinco_formas_v6",
+      "titulo": "Zinco: a forma certa para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Nutrição",
+        "Clínica geral",
+        "Dermatologia",
+        "Nutrologia",
+        "Otorrinolaringologia"
+      ],
+      "ativos": [
+        "Zinco quelado (glicinato)",
+        "Gluconato de zinco",
+        "Zinco-carnosina (polaprezinc)",
+        "Cobre quelado"
       ]
     },
     {
