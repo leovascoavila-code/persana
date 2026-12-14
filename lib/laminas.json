@@ -715,6 +715,30 @@
       ]
     },
     {
+      "slug": "acetilcisteina_alem_do_muco_v6",
+      "titulo": "Acetilcisteína além do muco",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Geriatria",
+        "Clínica geral",
+        "Multiespecialidade"
+      ],
+      "ativos": [
+        "N-acetilcisteína",
+        "L-teanina",
+        "Coenzima Q10",
+        "Zinco",
+        "EpiCor",
+        "Vitamina E"
+      ]
+    },
+    {
       "slug": "acido_alfa_lipoico_v6",
       "titulo": "Ácido alfa-lipoico além da neuropatia",
       "protocolos": [],
@@ -866,6 +890,45 @@
         "Glucosamina",
         "Condroitina",
         "Cúrcuma"
+      ]
+    },
+    {
+      "slug": "anabolizantes_indicacoes_clinicas_v6",
+      "titulo": "Esteroides anabolizantes · indicações clínicas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Alergia e imunologia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Oxandrolona",
+        "Estanozolol",
+        "Oximetolona"
+      ]
+    },
+    {
+      "slug": "anastrozol_relacao_te2_v6",
+      "titulo": "Anastrozol · relação testosterona/estradiol no homem",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Anastrozol",
+        "Clomifeno",
+        "Coenzima Q10",
+        "Zinco"
       ]
     },
     {
@@ -2302,6 +2365,30 @@
       ]
     },
     {
+      "slug": "dhea_prasterona_v6",
+      "titulo": "DHEA · prasterona oral",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Dor e reumatologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Prasterona",
+        "Coenzima Q10",
+        "Açafrão",
+        "Cálcio",
+        "Vitamina D3",
+        "Colágeno Verisol"
+      ]
+    },
+    {
       "slug": "diarreia_cronica_urgencia_v6",
       "titulo": "Diarreia crônica e urgência fecal · fibra, freio, urgência e bile",
       "protocolos": [],
@@ -2318,6 +2405,26 @@
         "Loperamida",
         "Ondansetrona",
         "Colestiramina"
+      ]
+    },
+    {
+      "slug": "dim_metabolismo_estrogenio_v6",
+      "titulo": "Metabolismo do estrogênio · indol-3-carbinol e DIM",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Endocrinologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Indol-3-carbinol",
+        "Di-indolilmetano (DIM)",
+        "D-glucarato de cálcio",
+        "Silimarina"
       ]
     },
     {
@@ -2773,6 +2880,29 @@
       ]
     },
     {
+      "slug": "espironolactona_dermatologia_v6",
+      "titulo": "Espironolactona na dermatologia · além da acne",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Endocrinologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Espironolactona",
+        "Finasterida",
+        "Bicalutamida",
+        "Zinco quelado",
+        "Niacinamida"
+      ]
+    },
+    {
       "slug": "estatina_ezetimiba_v6",
       "titulo": "Estatina + ezetimiba · LDL na meta com dose sob medida",
       "protocolos": [],
@@ -2788,6 +2918,31 @@
       "ativos": [
         "Rosuvastatina",
         "Ezetimiba"
+      ]
+    },
+    {
+      "slug": "estrogenios_topicos_pele_couro_v6",
+      "titulo": "Estrogênios tópicos · couro cabeludo e pele",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia",
+        "Geriatria",
+        "Medicina estética",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Alfaestradiol",
+        "Estradiol",
+        "Minoxidil",
+        "Procapil",
+        "Genisteína",
+        "Dexpantenol"
       ]
     },
     {
@@ -4917,6 +5072,28 @@
       ]
     },
     {
+      "slug": "hidrocortisona_topica_v6",
+      "titulo": "Hidrocortisona tópica · potência, sítio e prazo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Pediatria",
+        "Oncologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Hidrocortisona",
+        "Glicerina",
+        "Aveia coloidal",
+        "Hidroquinona",
+        "Tretinoína"
+      ]
+    },
+    {
       "slug": "hipertensao_pulmonar_sildenafila_v6",
       "titulo": "Hipertensão arterial pulmonar · inibidores da PDE5",
       "protocolos": [],
@@ -4994,6 +5171,27 @@
       ]
     },
     {
+      "slug": "hormonios_vias_administracao_v6",
+      "titulo": "Hormônios bioidênticos · a via muda o resultado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Endocrinologia",
+        "Oncologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Estradiol",
+        "Progesterona",
+        "Testosterona",
+        "Lidocaína"
+      ]
+    },
+    {
       "slug": "hpb_sintomas_urinarios_v6",
       "titulo": "Hiperplasia prostática benigna · sintomas urinários",
       "protocolos": [],
@@ -5029,6 +5227,27 @@
         "Ácido tricloroacético",
         "Podofilotoxina",
         "Imiquimode"
+      ]
+    },
+    {
+      "slug": "humor_adjuvantes_v6",
+      "titulo": "Depressão · adjuvantes com evidência clínica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Neurologia",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Açafrão",
+        "EPA",
+        "Ômega-3",
+        "L-metilfolato"
       ]
     },
     {
@@ -5093,6 +5312,29 @@
         "Citrato de clomifeno",
         "Anastrozol",
         "Gonadotrofina coriônica humana"
+      ]
+    },
+    {
+      "slug": "insonia_sem_benzodiazepinico_v6",
+      "titulo": "Insônia crônica · prescrição sem benzodiazepínico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Geriatria",
+        "Neurologia"
+      ],
+      "ativos": [
+        "Doxepina",
+        "Melatonina",
+        "Ashwagandha",
+        "Açafrão",
+        "L-teanina",
+        "Magnésio"
       ]
     },
     {
@@ -5193,6 +5435,30 @@
       ],
       "ativos": [
         "DAO"
+      ]
+    },
+    {
+      "slug": "iodo_alem_da_fertilidade_v6",
+      "titulo": "Iodo além da fertilidade · mama, pele, lactação e tireoide",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Saúde da mulher",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Ginecologia e obstetrícia",
+        "Dermatologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Iodo",
+        "Iodeto de potássio",
+        "Iodo molecular",
+        "Vitamina E",
+        "Metilcobalamina"
       ]
     },
     {
@@ -5350,6 +5616,26 @@
         "Diclofenaco",
         "Ômega-3 (EPA + DHA)",
         "Creatina (Clonapure®)"
+      ]
+    },
+    {
+      "slug": "letrozol_cabergolina_eixo_ovariano_v6",
+      "titulo": "Eixo ovariano · letrozol e cabergolina",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Letrozol",
+        "Acetato de noretisterona",
+        "Cabergolina",
+        "Metformina"
       ]
     },
     {
@@ -5695,6 +5981,32 @@
       ]
     },
     {
+      "slug": "melatonina_alem_do_sono_v6",
+      "titulo": "Melatonina além do sono",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Neurologia e epilepsia",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Gastroenterologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Melatonina",
+        "Magnésio",
+        "Palmitoiletanolamida",
+        "Omeprazol",
+        "Glutamina",
+        "Minoxidil",
+        "Capixyl"
+      ]
+    },
+    {
       "slug": "metilacao_homocisteina",
       "titulo": "Homocisteína elevada · metilação",
       "protocolos": [],
@@ -5713,6 +6025,23 @@
         "Metilfolato",
         "Metilcobalamina",
         "Ácido fólico"
+      ]
+    },
+    {
+      "slug": "metilfolato_depressao_v6",
+      "titulo": "Depressão com resposta insuficiente · L-metilfolato em dose terapêutica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Neurologia"
+      ],
+      "ativos": [
+        "L-metilfolato"
       ]
     },
     {
@@ -7004,6 +7333,29 @@
       ]
     },
     {
+      "slug": "progesterona_micronizada_v6",
+      "titulo": "Progesterona micronizada · funções e vias",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Saúde mental e sono",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Ginecologia",
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Neurologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Progesterona",
+        "L-teanina",
+        "Magnésio"
+      ]
+    },
+    {
       "slug": "prostata_integrada_v6",
       "titulo": "Próstata: o fluxo, o tecido e o eixo hormonal",
       "protocolos": [],
@@ -7859,6 +8211,26 @@
       "ativos": [
         "Liotironina",
         "Liotironina de liberação lenta"
+      ]
+    },
+    {
+      "slug": "tamoxifeno_serm_v6",
+      "titulo": "Tamoxifeno · modulação seletiva do receptor de estrogênio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino",
+        "Urologia"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Urologia"
+      ],
+      "ativos": [
+        "Tamoxifeno",
+        "Ácido fólico"
       ]
     },
     {
