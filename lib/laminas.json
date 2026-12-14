@@ -31,6 +31,28 @@
   },
   "laminas": [
     {
+      "slug": "aa_alanina_v6",
+      "titulo": "L-alanina além do conhecido",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Urologia"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Urologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "L-alanina",
+        "Glicose anidra",
+        "Prunus africana · extrato da casca",
+        "Glicina",
+        "Ácido L-glutâmico"
+      ]
+    },
+    {
       "slug": "aa_arginina_v6",
       "titulo": "L-arginina além do pré-treino · úlcera, gestação, ereção e pressão",
       "protocolos": [],
@@ -53,6 +75,23 @@
         "Cálcio citrato malato",
         "Pinus pinaster · extrato de casca",
         "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "aa_asparagina_v6",
+      "titulo": "L-asparagina · deficiência de asparagina sintetase",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurodesenvolvimento",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Pediatria"
+      ],
+      "ativos": [
+        "L-asparagina"
       ]
     },
     {
@@ -130,6 +169,33 @@
         "Beta-alanina",
         "Creatina mono-hidratada",
         "Anserina"
+      ]
+    },
+    {
+      "slug": "aa_cisteina_v6",
+      "titulo": "Família da cisteína · NAC, cistina e glutationa por alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde da mulher",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Ginecologia",
+        "Dermatologia"
+      ],
+      "ativos": [
+        "N-acetilcisteína",
+        "Memantina",
+        "Mio-inositol",
+        "L-cistina",
+        "Vitamina B1",
+        "Pantotenato de cálcio",
+        "Colágeno",
+        "PABA",
+        "Glutationa reduzida"
       ]
     },
     {
@@ -417,6 +483,23 @@
       ]
     },
     {
+      "slug": "aa_norvalina_v6",
+      "titulo": "L-norvalina · arginase e óxido nítrico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "L-citrulina",
+        "L-norvalina"
+      ]
+    },
+    {
       "slug": "aa_ornitina_v6",
       "titulo": "L-ornitina além do treino · sono, fadiga, convalescença e fígado",
       "protocolos": [],
@@ -439,6 +522,84 @@
         "Ornitina alfacetoglutarato (OKG)",
         "L-ornitina-L-aspartato (LOLA)",
         "Zinco quelado"
+      ]
+    },
+    {
+      "slug": "aa_prolina_v6",
+      "titulo": "L-prolina · reparo tecidual",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde bucal",
+        "Dor"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Odontologia",
+        "Dor e reumatologia",
+        "Angiologia e cirurgia vascular"
+      ],
+      "ativos": [
+        "L-prolina",
+        "Glicina",
+        "L-lisina",
+        "L-leucina",
+        "L-arginina",
+        "L-glutamina",
+        "HMB cálcico",
+        "Hialuronato de sódio",
+        "N-acetil-L-hidroxiprolina (oxaceprol)",
+        "Colágeno tipo II não desnaturado"
+      ]
+    },
+    {
+      "slug": "aa_seda_v6",
+      "titulo": "Aminoácidos da seda · condicionador do fio e da loção capilar",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia"
+      ],
+      "ativos": [
+        "Aminoácidos da seda",
+        "Ceramidas lipossomadas",
+        "Silanol",
+        "Minoxidil"
+      ]
+    },
+    {
+      "slug": "aa_serina_v6",
+      "titulo": "Serina · nervo, memória, cortisol e artéria",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Neurodesenvolvimento",
+        "Saúde mental e sono",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Pediatria",
+        "Geriatria",
+        "Psiquiatria",
+        "Endocrinologia",
+        "Cardiologia",
+        "Nutrologia",
+        "Medicina do esporte"
+      ],
+      "ativos": [
+        "L-serina",
+        "Fosfatidilserina",
+        "Bacopa · Bacopa monnieri, extrato padronizado",
+        "Hidrolisado de fibroína da seda (Brain Factor-7®)",
+        "Ashwagandha · Withania somnifera, extrato da raiz",
+        "L-teanina",
+        "Taurina"
       ]
     },
     {
@@ -679,6 +840,32 @@
         "Propionato de clobetasol",
         "Dexametasona",
         "Baricitinibe"
+      ]
+    },
+    {
+      "slug": "aminoacucares_v6",
+      "titulo": "Aminoaçúcares além da articulação · pele, manchas, ATM e intestino",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Dor",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Dor e reumatologia",
+        "Odontologia",
+        "Gastroenterologia"
+      ],
+      "ativos": [
+        "N-acetilglucosamina",
+        "Ácido hialurônico",
+        "Astaxantina",
+        "Niacinamida",
+        "Glucosamina",
+        "Condroitina",
+        "Cúrcuma"
       ]
     },
     {
@@ -1150,6 +1337,29 @@
       ]
     },
     {
+      "slug": "carboidratos_funcionais_v6",
+      "titulo": "Carboidratos com função · cirurgia, glicemia e bochecho",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrição",
+        "Medicina do esporte",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Maltodextrina",
+        "L-glutamina",
+        "Palatinose",
+        "Psyllium",
+        "Cafeína"
+      ]
+    },
+    {
       "slug": "cardio_fitoterapico",
       "titulo": "Pressão arterial · espinheiro e taurina",
       "protocolos": [
@@ -1401,6 +1611,34 @@
         "Vitamina B6",
         "Ácido hialurônico",
         "Xilitol"
+      ]
+    },
+    {
+      "slug": "cicatriz_queloide_v6",
+      "titulo": "Cicatriz hipertrófica e queloide",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Cirurgia plástica",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Gel de silicone",
+        "Tretinoína",
+        "Clobetasol",
+        "Nanofactor EGF",
+        "Nanofactor bFGF",
+        "Hyaxel",
+        "Pro Barrier Repair",
+        "Fucogel",
+        "Asiaticosídeo",
+        "TGP-2 Peptídeo",
+        "Lidocaína",
+        "Tetracaína"
       ]
     },
     {
@@ -2313,6 +2551,27 @@
       ]
     },
     {
+      "slug": "edema_equimose_pos_operatorio_v6",
+      "titulo": "Hematoma e edema no pós-operatório da face",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Cirurgia plástica",
+        "Dermatologia",
+        "Otorrinolaringologia"
+      ],
+      "ativos": [
+        "Bromelina",
+        "Arnica montana",
+        "Nodema",
+        "Vitamina K",
+        "Ácido tranexâmico"
+      ]
+    },
+    {
       "slug": "eixo_hpa_estresse",
       "titulo": "Eixo HPA · Fadiga relacionada ao estresse crônico",
       "protocolos": [
@@ -2408,6 +2667,26 @@
         "N-acetilcisteína",
         "Melatonina",
         "Curcumina nanomicelar"
+      ]
+    },
+    {
+      "slug": "enos_arginina_citrulina_v6",
+      "titulo": "eNOS, arginina e citrulina · endotélio, coronária e pós-COVID",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Angiologia e cirurgia vascular",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "L-citrulina",
+        "L-arginina",
+        "Vitamina C lipossomal",
+        "Metilfolato (5-MTHF)"
       ]
     },
     {
@@ -2582,6 +2861,242 @@
       ]
     },
     {
+      "slug": "farm_ac_retinoico_v6",
+      "titulo": "Ácido retinoico · melasma, estrias e couro cabeludo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Tretinoína (ácido retinoico)",
+        "Hidroquinona",
+        "Fluocinolona acetonida",
+        "Ácido glicólico",
+        "Minoxidil"
+      ]
+    },
+    {
+      "slug": "farm_cafeina_v6",
+      "titulo": "Cafeína além do estimulante",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Neurologia e epilepsia",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Dermatologia",
+        "Odontologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cafeína",
+        "Ibuprofeno"
+      ]
+    },
+    {
+      "slug": "farm_cetotifeno_v6",
+      "titulo": "Cetotifeno além da alergia respiratória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Pele e cabelo",
+        "Urologia",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Nefrologia",
+        "Dermatologia",
+        "Alergia e imunologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cetotifeno",
+        "Palmitoiletanolamida (PEA)",
+        "Gabapentina",
+        "Montelucaste"
+      ]
+    },
+    {
+      "slug": "farm_domperidona_v6",
+      "titulo": "Domperidona · lactação e crise de enxaqueca",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Dor",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Domperidona",
+        "Paracetamol"
+      ]
+    },
+    {
+      "slug": "farm_dutasterida_v6",
+      "titulo": "Dutasterida · próstata, cirurgia e couro cabeludo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Dutasterida",
+        "Tadalafila",
+        "Tansulosina",
+        "Minoxidil"
+      ]
+    },
+    {
+      "slug": "farm_famotidina_v6",
+      "titulo": "Famotidina · dispepsia, dor óssea e AAS diário",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico",
+        "Dor"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Oncologia",
+        "Cardiologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Famotidina",
+        "Gengibre",
+        "Alcachofra",
+        "Loratadina",
+        "Ácido acetilsalicílico"
+      ]
+    },
+    {
+      "slug": "farm_lidocaina_v6",
+      "titulo": "Lidocaína · via nasal na enxaqueca e no trigêmeo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Clínica geral",
+        "Dor e reumatologia",
+        "Odontologia"
+      ],
+      "ativos": [
+        "Lidocaína",
+        "Cetorolaco de trometamina"
+      ]
+    },
+    {
+      "slug": "farm_orlistat_v6",
+      "titulo": "Orlistate além do peso",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Digestivo",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Psiquiatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Orlistate",
+        "Psyllium",
+        "Metformina",
+        "L-carnitina"
+      ]
+    },
+    {
+      "slug": "farm_pizotifeno_v6",
+      "titulo": "Pizotifeno além da enxaqueca",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Nutrição e suplementação",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Pizotifeno",
+        "Melatonina",
+        "Zinco"
+      ]
+    },
+    {
+      "slug": "farm_tadalafil_v6",
+      "titulo": "Tadalafila · cálculo ureteral e cateter duplo J",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Nefrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Tadalafila",
+        "Tansulosina"
+      ]
+    },
+    {
+      "slug": "farm_tizanidina_v6",
+      "titulo": "Tizanidina além da espasticidade",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Neurologia e epilepsia",
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Dor e reumatologia",
+        "Odontologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Tizanidina",
+        "Ibuprofeno",
+        "Amitriptilina"
+      ]
+    },
+    {
       "slug": "femphyllo_v6",
       "titulo": "FemPhyllo® · filme mucoadesivo vaginal",
       "protocolos": [],
@@ -2638,6 +3153,118 @@
         "Ômega-3",
         "DHEA",
         "Coenzima Q10"
+      ]
+    },
+    {
+      "slug": "fibra_cmc_v6",
+      "titulo": "Carboximetilcelulose · saliva artificial na boca seca",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Odontologia",
+        "Oncologia",
+        "Dor e reumatologia",
+        "Geriatria",
+        "Endocrinologia",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Carboximetilcelulose sódica",
+        "Ácido málico",
+        "Xilitol",
+        "Fluoreto de sódio",
+        "Pilocarpina"
+      ]
+    },
+    {
+      "slug": "fibra_fibrex_v6",
+      "titulo": "Fibrex · glicose pós-refeição, LDL e DM2",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Fibrex (fibra de beterraba)",
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "fibra_goma_xantana_v6",
+      "titulo": "Goma xantana · sede na hemodiálise, boca seca e glicemia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Nefrologia",
+        "Dor e reumatologia",
+        "Odontologia",
+        "Endocrinologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Goma xantana",
+        "Ácido málico",
+        "Xilitol",
+        "Fluoreto de sódio",
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "fibra_quitosana_v6",
+      "titulo": "Quitosana · glicemia, peso e LDL",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Cardiologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Quitosana",
+        "Picolinato de cromo",
+        "Morosil®",
+        "Psyllium"
+      ]
+    },
+    {
+      "slug": "fibra_slim_fiber_v6",
+      "titulo": "Slim Fiber · saciedade e pico de glicose na refeição",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Slim Fiber",
+        "Glucomanana",
+        "Slendesta",
+        "Psyllium"
       ]
     },
     {
@@ -2706,6 +3333,696 @@
       ]
     },
     {
+      "slug": "fito_alcachofra_v6",
+      "titulo": "Alcachofra: do estômago ao fígado, na dose de extrato de folha dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Alcachofra",
+        "Boldo",
+        "Zedoária",
+        "Silimarina"
+      ]
+    },
+    {
+      "slug": "fito_algas_pardas_v6",
+      "titulo": "Algas pardas: glicemia e composição corporal no extrato polifenólico dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Algas pardas",
+        "InSea2",
+        "Fucus",
+        "Cromo",
+        "Quitosana"
+      ]
+    },
+    {
+      "slug": "fito_aloe_v6",
+      "titulo": "Aloe vera: refluxo, glicemia e mucosa oral",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Endócrino",
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Endocrinologia",
+        "Odontologia",
+        "Clínica geral",
+        "Nutrologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Aloe vera (gel da folha)",
+        "Espinheira-santa (Maytenus ilicifolia)",
+        "Trimetilglicina (betaína)",
+        "Berberina (Phellodendron)",
+        "Gastroshield (Cudrania tricuspidata)"
+      ]
+    },
+    {
+      "slug": "fito_arnica_v6",
+      "titulo": "Arnica: artrose das mãos e equimose pós-procedimento, em uso externo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Dermatologia",
+        "Medicina estética",
+        "Cirurgia plástica",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Arnica (Arnica montana)",
+        "Confrei (Symphytum officinale)",
+        "Nodema"
+      ]
+    },
+    {
+      "slug": "fito_ashwagandha_v6",
+      "titulo": "Ashwagandha · Withania somnifera, raiz",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Endócrino",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Endocrinologia",
+        "Medicina do esporte",
+        "Ginecologia e obstetrícia",
+        "Urologia"
+      ],
+      "ativos": [
+        "Ashwagandha"
+      ]
+    },
+    {
+      "slug": "fito_bacopa_v6",
+      "titulo": "Bacopa: memória, estresse e anedonia no extrato padronizado dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Neurologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Bacopa",
+        "Fosfatidilserina",
+        "Rhodiola",
+        "L-teanina",
+        "Açafrão"
+      ]
+    },
+    {
+      "slug": "fito_cafe_verde_v6",
+      "titulo": "Café verde: peso, pressão arterial e glicemia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Cardiologia",
+        "Nutrologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Café verde (Coffea, grão não torrado)",
+        "Morosil (laranja Moro)",
+        "Magnésio quelado",
+        "Picolinato de cromo"
+      ]
+    },
+    {
+      "slug": "fito_calendula_v6",
+      "titulo": "Calêndula: feridas, episiotomia e candidíase vaginal",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Calêndula (Calendula officinalis)",
+        "Dexpantenol",
+        "Centella asiatica"
+      ]
+    },
+    {
+      "slug": "fito_camomila_v6",
+      "titulo": "Camomila: ansiedade, sono e fase pré-menstrual na dose do extrato",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Neurologia",
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Camomila",
+        "L-teanina",
+        "Melatonina",
+        "Vitamina B6"
+      ]
+    },
+    {
+      "slug": "fito_capsicum_oral_v6",
+      "titulo": "Capsicum oral: saciedade, deglutição e lipídios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Geriatria",
+        "Gastroenterologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Capsicum (capsaicinoides)",
+        "Cafeína",
+        "Gengibre"
+      ]
+    },
+    {
+      "slug": "fito_cardo_mariano_v6",
+      "titulo": "Cardo-mariano: a silimarina além do fígado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nefrologia",
+        "Dermatologia",
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Cardo-mariano (silimarina)",
+        "Picolinato de cromo",
+        "Niacinamida",
+        "Zinco quelado"
+      ]
+    },
+    {
+      "slug": "fito_castanha_india_v6",
+      "titulo": "Castanha-da-índia: da perna à varicocele",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Urologia",
+        "Dor"
+      ],
+      "especialidades": [
+        "Angiologia e cirurgia vascular",
+        "Urologia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Castanha-da-índia",
+        "Diosmina",
+        "Hesperidina",
+        "Coenzima Q10",
+        "Bromelina",
+        "Troxerrutina"
+      ]
+    },
+    {
+      "slug": "fito_centella_v6",
+      "titulo": "Centella asiatica: microcirculação, pele por via oral e ferida do diabético",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Pele e cabelo",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Angiologia e cirurgia vascular",
+        "Dermatologia",
+        "Medicina estética",
+        "Endocrinologia",
+        "Podologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Centella asiatica",
+        "Melilotus",
+        "Rutina",
+        "Pinus pinaster"
+      ]
+    },
+    {
+      "slug": "fito_cha_verde_v6",
+      "titulo": "Chá verde: catequinas e teanina além do emagrecer",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde mental e sono",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Clínica geral",
+        "Psiquiatria",
+        "Alergia e imunologia",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Chá verde (Camellia sinensis)",
+        "GreenSelect® (fitossoma)",
+        "Piperina",
+        "Morosil®",
+        "L-teanina",
+        "Cafeína"
+      ]
+    },
+    {
+      "slug": "fito_cimicifuga_v6",
+      "titulo": "Cimicífuga: o climatério, o humor e o sono",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Psiquiatria",
+        "Clínica geral",
+        "Ginecologia"
+      ],
+      "ativos": [
+        "Cimicífuga",
+        "Hipérico",
+        "Valeriana",
+        "Rhodiola",
+        "Isoflavonas de soja",
+        "Maca"
+      ]
+    },
+    {
+      "slug": "fito_cogumelos_v6",
+      "titulo": "Cogumelos medicinais: memória e rim",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Geriatria",
+        "Nefrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Juba-de-leão",
+        "Cordyceps"
+      ]
+    },
+    {
+      "slug": "fito_compendio_tradicionais_v6",
+      "titulo": "Fitoterápicos tradicionais: o que os ensaios mostram",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher",
+        "Urologia",
+        "Dor"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Medicina de família",
+        "Angiologia e cirurgia vascular",
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Urologia",
+        "Cardiologia",
+        "Endocrinologia",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Semente de uva",
+        "Crataegus",
+        "Alho",
+        "Cavalinha",
+        "Amora",
+        "Pata-de-vaca",
+        "Astrágalo",
+        "Coleus forskohlii",
+        "Zedoária",
+        "Dente-de-leão",
+        "Salgueiro",
+        "Tanaceto",
+        "Coentro",
+        "Unha-de-gato",
+        "Cissus quadrangularis",
+        "Perilla",
+        "Hamamélis",
+        "Sálvia",
+        "Lúpulo",
+        "Funcho",
+        "Epimedium",
+        "Dong quai",
+        "Quebra-pedra",
+        "Semente de abóbora",
+        "Catuaba",
+        "Marapuama",
+        "Mulungu",
+        "Alecrim",
+        "Ginseng siberiano",
+        "Boldo"
+      ]
+    },
+    {
+      "slug": "fito_cranberry_v6",
+      "titulo": "Cranberry: a bexiga depois da sonda e da radioterapia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Ginecologia e obstetrícia",
+        "Oncologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Cranberry"
+      ]
+    },
+    {
+      "slug": "fito_curcuma_v6",
+      "titulo": "Cúrcuma (Curcuma longa) · extrato padronizado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Saúde mental e sono",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Psiquiatria",
+        "Gastroenterologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Cúrcuma",
+        "Curcumina",
+        "Boswellia",
+        "Açafrão",
+        "Silimarina"
+      ]
+    },
+    {
+      "slug": "fito_dor_articular_v6",
+      "titulo": "Fitoterápicos da dor articular: boswellia e garra-do-diabo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Dor",
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Dor e reumatologia",
+        "Gastroenterologia",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Boswellia",
+        "Garra-do-diabo",
+        "Cúrcuma"
+      ]
+    },
+    {
+      "slug": "fito_equinacea_v6",
+      "titulo": "Equinácea e andrographis: prevenir a recorrência e encurtar a infecção respiratória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Otorrinolaringologia",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Otorrinolaringologia",
+        "Alergia e imunologia",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Equinácea",
+        "Kalmune",
+        "Beta-glucana",
+        "Vitamina C",
+        "Zinco"
+      ]
+    },
+    {
+      "slug": "fito_espirulina_v6",
+      "titulo": "Espirulina: pressão, lipídios e hemoglobina em gramas",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Espirulina",
+        "Psyllium",
+        "Hibisco",
+        "Magnésio quelado",
+        "Vitamina C"
+      ]
+    },
+    {
+      "slug": "fito_faseolamina_v6",
+      "titulo": "Faseolamina: do peso ao pico de glicose, na dose e na forma dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Faseolamina",
+        "Carolean",
+        "Picolinato de cromo"
+      ]
+    },
+    {
+      "slug": "fito_feno_grego_v6",
+      "titulo": "Feno-grego: glicemia, vitalidade masculina e climatério",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Urologia",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Urologia",
+        "Ginecologia e obstetrícia",
+        "Nutrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Feno-grego",
+        "Feno-grego (Testofen)",
+        "Psyllium",
+        "Tongkat ali",
+        "Pinus pinaster"
+      ]
+    },
+    {
+      "slug": "fito_garcinia_v6",
+      "titulo": "Garcinia: a saciedade, os lipídios e o fígado",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Digestivo",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Gastroenterologia",
+        "Clínica geral",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Garcinia cambogia",
+        "Garcinia indica (Livinol)",
+        "Glucomanano",
+        "5-HTP",
+        "Picolinato de cromo",
+        "Curcuminoides",
+        "Piperina"
+      ]
+    },
+    {
+      "slug": "fito_gengibre_v6",
+      "titulo": "Gengibre: a náusea, a crise de enxaqueca e a artrose",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo",
+        "Neurologia e epilepsia",
+        "Dor",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Oncologia",
+        "Neurologia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Gengibre",
+        "Piridoxina",
+        "Cúrcuma",
+        "Boswellia"
+      ]
+    },
+    {
+      "slug": "fito_ginkgo_v6",
+      "titulo": "Ginkgo: demência, vertigem e discinesia tardia",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Neurologia e epilepsia",
+        "Saúde mental e sono",
+        "Otorrinolaringologia"
+      ],
+      "especialidades": [
+        "Neurologia",
+        "Geriatria",
+        "Psiquiatria",
+        "Otorrinolaringologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ginkgo biloba",
+        "Fosfatidilserina",
+        "Vimpocetina"
+      ]
+    },
+    {
+      "slug": "fito_ginseng_coreano_v6",
+      "titulo": "Ginseng coreano: da energia ao climatério e à memória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Saúde da mulher",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Ginecologia e obstetrícia",
+        "Geriatria",
+        "Neurologia",
+        "Medicina de família",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Ginseng coreano",
+        "Rhodiola",
+        "Cimicífuga",
+        "Ginkgo"
+      ]
+    },
+    {
       "slug": "fito_glicemia_peso_v6",
       "titulo": "Fitoterápicos de glicemia e peso: três plantas, três alvos",
       "protocolos": [],
@@ -2729,6 +4046,468 @@
         "Mio-inositol",
         "Evodia",
         "Cordia ecalyculata"
+      ]
+    },
+    {
+      "slug": "fito_guarana_v6",
+      "titulo": "Guaraná: foco agudo e fadiga da quimioterapia, na dose de cada ensaio",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Oncologia",
+        "Medicina do esporte",
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Guaraná",
+        "Ginseng coreano"
+      ]
+    },
+    {
+      "slug": "fito_gymnema_v6",
+      "titulo": "Gimnema: vontade de doce na língua e glicemia em cápsula",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Nutrologia",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Gimnema (Gymnema sylvestre)",
+        "Picolinato de cromo"
+      ]
+    },
+    {
+      "slug": "fito_hibisco_v6",
+      "titulo": "Hibisco: pressão arterial, colesterol e rim",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Nefrologia",
+        "Endocrinologia",
+        "Clínica geral",
+        "Nutrologia",
+        "Nutrição"
+      ],
+      "ativos": [
+        "Hibisco (Hibiscus sabdariffa)",
+        "Chá de hibisco instantâneo",
+        "Chá verde instantâneo",
+        "Policosanol",
+        "Magnésio quelado"
+      ]
+    },
+    {
+      "slug": "fito_hiperico_v6",
+      "titulo": "Hipérico: da depressão ao climatério e à TPM",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Ginecologia e obstetrícia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Hipérico",
+        "Passiflora",
+        "Cimicífuga",
+        "Vitamina B6"
+      ]
+    },
+    {
+      "slug": "fito_lavanda_v6",
+      "titulo": "Lavanda oral: ansiedade e humor",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Lavanda",
+        "L-teanina",
+        "Açafrão"
+      ]
+    },
+    {
+      "slug": "fito_laxantes_antraquinonicos_v6",
+      "titulo": "Laxantes antraquinônicos: sene e cáscara com segurança",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Digestivo"
+      ],
+      "especialidades": [
+        "Gastroenterologia",
+        "Clínica geral",
+        "Oncologia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Sene",
+        "Senna alexandrina",
+        "Senosídeos",
+        "Cáscara-sagrada",
+        "Óxido de magnésio",
+        "Bisacodil"
+      ]
+    },
+    {
+      "slug": "fito_maca_v6",
+      "titulo": "Maca: o desejo, o antidepressivo e o climatério",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Saúde mental e sono",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Psiquiatria",
+        "Ginecologia e obstetrícia",
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Maca",
+        "Feno-grego (Testofen)",
+        "Açafrão",
+        "Isoflavonas de soja",
+        "Cimicifuga"
+      ]
+    },
+    {
+      "slug": "fito_melaleuca_v6",
+      "titulo": "Melaleuca: tinha, unha, caspa e acne na concentração dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Podologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Melaleuca (Melaleuca alternifolia)",
+        "Piroctona olamina",
+        "Niacinamida"
+      ]
+    },
+    {
+      "slug": "fito_melissa_v6",
+      "titulo": "Melissa: da ansiedade ao coração e à memória",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Cardiometabólico",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Cardiologia",
+        "Neurologia",
+        "Geriatria",
+        "Clínica geral",
+        "Ginecologia e obstetrícia"
+      ],
+      "ativos": [
+        "Melissa",
+        "Valeriana",
+        "Magnésio quelado",
+        "Ginkgo"
+      ]
+    },
+    {
+      "slug": "fito_oliveira_v6",
+      "titulo": "Folha de oliveira: pressão, osso e articulação na dose de oleuropeína dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Saúde da mulher",
+        "Dor"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Endocrinologia",
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Dor e reumatologia",
+        "Geriatria",
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Oliveira",
+        "Hibisco",
+        "Vitamina D3",
+        "Boswellia"
+      ]
+    },
+    {
+      "slug": "fito_passiflora_v6",
+      "titulo": "Passiflora: do dia a dia ao centro cirúrgico",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Odontologia",
+        "Medicina de família",
+        "Multiespecialidade"
+      ],
+      "ativos": [
+        "Passiflora",
+        "Ashwagandha KSM-66",
+        "L-teanina"
+      ]
+    },
+    {
+      "slug": "fito_pinus_picnogenol_v6",
+      "titulo": "Pinheiro-marítimo · extrato de casca",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Pele e cabelo",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Angiologia e cirurgia vascular",
+        "Dermatologia",
+        "Ginecologia e obstetrícia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Pinheiro-marítimo",
+        "Castanha-da-índia",
+        "Centella asiatica",
+        "Ácido tranexâmico",
+        "Polypodium leucotomos",
+        "Cimicifuga racemosa"
+      ]
+    },
+    {
+      "slug": "fito_propolis_v6",
+      "titulo": "Própolis: glicemia, humor e rim",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Endócrino",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Endocrinologia",
+        "Psiquiatria",
+        "Nefrologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Própolis",
+        "Própolis verde",
+        "Açafrão"
+      ]
+    },
+    {
+      "slug": "fito_pygeum_v6",
+      "titulo": "Pígeo: sintomas urinários da próstata e queda capilar na dose dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Dermatologia",
+        "Geriatria",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Pígeo",
+        "Urtiga",
+        "Serenoa",
+        "L-cistina",
+        "Zinco"
+      ]
+    },
+    {
+      "slug": "fito_rhodiola_v6",
+      "titulo": "Rhodiola rosea (rodiola) · extrato de raiz",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Energia e fadiga",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Clínica geral",
+        "Nutrologia",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Rhodiola rosea",
+        "Açafrão",
+        "Ginseng siberiano",
+        "Schisandra",
+        "L-teanina",
+        "Magnésio"
+      ]
+    },
+    {
+      "slug": "fito_roma_v6",
+      "titulo": "Romã: pressão, fotoproteção oral e artrite reumatoide no extrato dos ensaios",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Pele e cabelo",
+        "Dor"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Dermatologia",
+        "Dor e reumatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Romã",
+        "Oliveira",
+        "Polypodium leucotomos",
+        "Cúrcuma"
+      ]
+    },
+    {
+      "slug": "fito_serenoa_v6",
+      "titulo": "Serenoa repens: da próstata ao folículo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Urologia",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Urologia",
+        "Dermatologia",
+        "Clínica geral",
+        "Endocrinologia"
+      ],
+      "ativos": [
+        "Serenoa repens (saw palmetto)",
+        "Licopeno",
+        "Selênio (Exselen®)",
+        "L-cistina",
+        "Pygeum africanum",
+        "Zinco quelado",
+        "Minoxidil",
+        "Auxina tricógena®",
+        "Zinco PCA"
+      ]
+    },
+    {
+      "slug": "fito_soja_isoflavona_v6",
+      "titulo": "Isoflavonas de soja: fogacho, osso e pele após a menopausa",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Endocrinologia",
+        "Dermatologia",
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Isoflavonas de soja",
+        "Cimicifuga",
+        "Maca",
+        "Cálcio",
+        "Vitamina D3",
+        "Vitamina K2",
+        "Colágeno (Verisol)"
+      ]
+    },
+    {
+      "slug": "fito_tribulus_v6",
+      "titulo": "Tríbulo: o desejo feminino, a ereção e o metabolismo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Urologia",
+        "Cardiometabólico"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Urologia",
+        "Endocrinologia",
+        "Clínica geral",
+        "Nutrologia"
+      ],
+      "ativos": [
+        "Tribulus terrestris",
+        "Ginseng",
+        "Maca",
+        "Picolinato de cromo"
+      ]
+    },
+    {
+      "slug": "fito_valeriana_v6",
+      "titulo": "Valeriana: o sono, a cólica e o fogacho",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde mental e sono",
+        "Saúde da mulher"
+      ],
+      "especialidades": [
+        "Psiquiatria",
+        "Ginecologia e obstetrícia",
+        "Ginecologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Valeriana",
+        "Lúpulo",
+        "Gengibre",
+        "Cimicífuga"
       ]
     },
     {
@@ -3999,6 +5778,29 @@
       ]
     },
     {
+      "slug": "mio_inositol_alem_sop_v6",
+      "titulo": "Mio-inositol além da SOP · gestação, tireoide, pânico e metabolismo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde da mulher",
+        "Endócrino",
+        "Saúde mental e sono"
+      ],
+      "especialidades": [
+        "Ginecologia e obstetrícia",
+        "Endocrinologia",
+        "Psiquiatria"
+      ],
+      "ativos": [
+        "Mio-inositol",
+        "Ácido fólico",
+        "Selênio",
+        "L-teanina",
+        "Magnésio"
+      ]
+    },
+    {
       "slug": "mitburn_v6",
       "titulo": "Mitburn® · ácido oleanólico no pré-diabetes",
       "protocolos": [],
@@ -4374,6 +6176,29 @@
         "Dexametasona",
         "Ciprofloxacino",
         "Clotrimazol"
+      ]
+    },
+    {
+      "slug": "oxido_nitrico_v6",
+      "titulo": "Óxido nítrico · as duas vias · pressão, claudicação e ereção",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Urologia"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Angiologia e cirurgia vascular",
+        "Urologia"
+      ],
+      "ativos": [
+        "Beta vulgaris · extrato a 20% de nitrato",
+        "L-citrulina",
+        "Vinitrox®",
+        "Tadalafila",
+        "L-arginina",
+        "Vitamina C"
       ]
     },
     {
@@ -4870,6 +6695,30 @@
         "Centella asiatica",
         "Dexpantenol",
         "Calêndula"
+      ]
+    },
+    {
+      "slug": "pre_operatorio_plastica_v6",
+      "titulo": "Pré-operatório em cirurgia plástica",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação"
+      ],
+      "especialidades": [
+        "Cirurgia plástica",
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Ferro quelado",
+        "Bioferrin",
+        "Aminoácidos essenciais",
+        "Hidrolisado de fava",
+        "Melatonina",
+        "Lactium",
+        "Maltodextrina",
+        "Ácido tranexâmico"
       ]
     },
     {
@@ -5551,6 +7400,29 @@
       ]
     },
     {
+      "slug": "ribose_d_v6",
+      "titulo": "D-ribose · energia do coração e do músculo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Energia e fadiga"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Medicina do esporte",
+        "Clínica geral",
+        "Geriatria"
+      ],
+      "ativos": [
+        "D-ribose",
+        "Ubiquinol",
+        "Coenzima Q10",
+        "Creatina",
+        "Nicotinamida"
+      ]
+    },
+    {
       "slug": "rinite_alergica_v6",
       "titulo": "Rinite alérgica · suporte oral adjuvante ao corticoide nasal",
       "protocolos": [],
@@ -5817,6 +7689,27 @@
       "ativos": [
         "Silk Peptide 8A-α (Activated Silk™ 8A-α · Fibroin Decapeptide-1)",
         "Niacinamida"
+      ]
+    },
+    {
+      "slug": "sincope_vasovagal_v6",
+      "titulo": "Síncope vasovagal · do reflexo à receita por perfil",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Cardiometabólico",
+        "Neurologia e epilepsia"
+      ],
+      "especialidades": [
+        "Cardiologia",
+        "Neurologia",
+        "Clínica geral",
+        "Medicina de família"
+      ],
+      "ativos": [
+        "Fludrocortisona",
+        "Atomoxetina",
+        "Paroxetina"
       ]
     },
     {
@@ -6523,6 +8416,27 @@
       ]
     },
     {
+      "slug": "vitamina_d3_k2_pediatria",
+      "titulo": "Vitamina D3 + K2 · prevenção e reposição na infância",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Endócrino"
+      ],
+      "especialidades": [
+        "Pediatria",
+        "Nutrição",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Vitamina D3",
+        "Colecalciferol",
+        "Vitamina K2",
+        "Menaquinona-7"
+      ]
+    },
+    {
       "slug": "vitiligo_v6",
       "titulo": "Vitiligo · face, corpo e doença ativa",
       "protocolos": [],
@@ -6561,6 +8475,26 @@
         "Gabapentina",
         "Estradiol",
         "Testosterona"
+      ]
+    },
+    {
+      "slug": "xilitol_boca_vias_aereas_v6",
+      "titulo": "Xilitol além da otite · transmissão mãe-filho, cárie do escolar e boca seca",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Odontologia",
+        "Pediatria",
+        "Ginecologia e obstetrícia",
+        "Geriatria"
+      ],
+      "ativos": [
+        "Xilitol",
+        "Fluoreto de sódio",
+        "Ácido málico"
       ]
     },
     {
