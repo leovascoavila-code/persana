@@ -8764,6 +8764,28 @@
       ]
     },
     {
+      "slug": "vitamina_b12_formas_v6",
+      "titulo": "Vitamina B12 · a forma certa para cada alvo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Nutrição e suplementação",
+        "Neurologia e epilepsia",
+        "Digestivo",
+        "Saúde bucal"
+      ],
+      "especialidades": [
+        "Clínica geral",
+        "Nutrição",
+        "Neurologia",
+        "Gastroenterologia",
+        "Odontologia"
+      ],
+      "ativos": [
+        "Metilcobalamina (vitamina B12)"
+      ]
+    },
+    {
       "slug": "vitamina_d3_k2",
       "titulo": "Vitamina D · deficiência, osso e K2",
       "protocolos": [
