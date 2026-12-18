@@ -3253,6 +3253,25 @@
       ]
     },
     {
+      "slug": "farm_5_fluorulacila_v6",
+      "titulo": "Fluoruracila · campo em 4 dias, braços e vitiligo",
+      "protocolos": [],
+      "tipo": "lamina",
+      "area": [
+        "Pele e cabelo"
+      ],
+      "especialidades": [
+        "Dermatologia",
+        "Clínica geral"
+      ],
+      "ativos": [
+        "Fluoruracila",
+        "Calcipotriol",
+        "Tretinoína",
+        "Mupirocina"
+      ]
+    },
+    {
       "slug": "farm_ac_retinoico_v6",
       "titulo": "Ácido retinoico · melasma, estrias e couro cabeludo",
       "protocolos": [],
